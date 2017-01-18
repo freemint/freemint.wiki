@@ -10,6 +10,6 @@ This is a guide written by Vincent in 2015 when EmuTOS moved from CVS to Git. I 
 
 [[See differences with Git]]
 
-[[Commit changes with the command ]]
+[[Commit changes with the command line]]
 
 Any questions about the commit process can be asked on the [FreeMiNT mailing list](http://mail.atariforge.org/mailman/listinfo/freemint-list).
