@@ -8,12 +8,6 @@ This is a guide written by Vincent in 2015 when EmuTOS moved from CVS to Git. I 
 
 [[Install Git locally]]
 
-[[Install Git locally - compiling]]
-
-[[Install Git locally - commit and push]]
-
-[[Install Git locally - editors]]
-
 [[See differences with Git]]
 
 [[Commit changes with the command ]]
