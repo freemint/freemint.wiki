@@ -85,7 +85,7 @@ On Windows *only*, if you use mix Cygwin and MSysGit like me, ignore file permis
 
 `git config core.fileMode false`
 
-### Use your Git tools on EmuTOS sources!
+### Use your Git tools on FreeMiNT sources!
 `cd freemint`
 
 Command-line tool.
