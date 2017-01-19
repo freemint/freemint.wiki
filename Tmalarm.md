@@ -35,6 +35,6 @@ tags:
 |                  |                                                                                                                                                                                                                                                  |
 | **Comments**     | If no **SIGALRM** signal handler has been set up when the alarm is triggered, the process will be killed.                                                                                                                                        |
 |                  |                                                                                                                                                                                                                                                  |
-| **See Also**     | **[[Talarm|Talarm]]()**, **[Pause](Pause "wikilink")(), [Psignal](Psignal "wikilink")()**                                                                                                                                              |
+| **See Also**     | **[[Talarm|Talarm]]()**, **[[Pause|Pause]](), [[Psignal|Psignal]]()**                                                                                                                                              |
 
 

@@ -13,14 +13,14 @@ Some useful tools are included in the FreeMiNT archive.
 -   [[Fsetter|Fsetter]] - filesystem settings.
 -   [[GlueSTiK|GlueSTiK]] - STiK/STiNG emulation layer for
     [[MiNTnet|MiNTnet]].
--   [mgw](mgw "wikilink") - Draconis emulation layer for
+-   [[mgw|mgw]] - Draconis emulation layer for
     [[MiNTnet|MiNTnet]].
--   [lpflush](lpflush "wikilink") - clears the /dev/lp buffer
--   [mkfatfs](mkfatfs "wikilink") - initialize FAT/FAT32 partitions.
--   [mke2fs](mke2fs "wikilink") - initialize ext2 partitions.
--   [minit](minit "wikilink") - initialize minix partitions.
--   [mktbl](mktbl "wikilink") - create keyboard layout files.
--   [sysctl](sysctl "wikilink") - configure kernel parameters at runtime
--   [ifconfig](ifconfig "wikilink") - configure network interface.
--   [route](route "wikilink") - manipulate network routing tables.
+-   [[lpflush|lpflush]] - clears the /dev/lp buffer
+-   [[mkfatfs|mkfatfs]] - initialize FAT/FAT32 partitions.
+-   [[mke2fs|mke2fs]] - initialize ext2 partitions.
+-   [[minit|minit]] - initialize minix partitions.
+-   [[mktbl|mktbl]] - create keyboard layout files.
+-   [[sysctl|sysctl]] - configure kernel parameters at runtime
+-   [[ifconfig|ifconfig]] - configure network interface.
+-   [[route|route]] - manipulate network routing tables.
 

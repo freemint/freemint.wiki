@@ -20,7 +20,7 @@ functionality not available in any other TOS-compatible operating
 system.
 
 -   [[The origins of FreeMiNT|The_origins_of_FreeMiNT]]
--   Read more about [compatibility](compatibility "wikilink")
+-   Read more about [[compatibility|compatibility]]
 -   [[Features|Features]]
 
 **The current release is FreeMiNT 1.18.0. See the

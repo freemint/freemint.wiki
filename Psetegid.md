@@ -38,6 +38,6 @@ tags:
 |                  |                                                                                                                     |
 | **Comments**     | This call is often used by daemon processes to *downgrade* their privileges to user level.                          |
 |                  |                                                                                                                     |
-| **See Also**     | **[[Pseteuid|Pseteuid]]()**, **[Psetgid](Psetgid "wikilink")()**, **[Psetregid](Psetregid "wikilink")()** |
+| **See Also**     | **[[Pseteuid|Pseteuid]]()**, **[[Psetgid|Psetgid]]()**, **[[Psetregid|Psetregid]]()** |
 
 

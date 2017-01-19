@@ -34,7 +34,7 @@ also replace most of
 [XBIOS](http://removers.free.fr/wikipendium/wakka.php?wiki=XBIOS). The
 ROM AES can be replaced by the FreeMiNT kernel module
 [[XaAES|XaAES]] or by some other AES like
-[[N.AES|N.AES]] or [MyAES](MyAES "wikilink").
+[[N.AES|N.AES]] or [[MyAES|MyAES]].
 
 FreeMiNT implements all features from TOS. It also adds a lot of it's
 own, like networking, multiuser support, process control and most
@@ -78,7 +78,7 @@ following directories are present in this filesystem by default:
 -   **ram** - FreeMiNT's internal RAM-disk.
 
 The main purpose of the unified filesystem is to make it easier to port
-unix applications. [mintlib](mintlib "wikilink") emulates the unix root
+unix applications. [[mintlib|mintlib]] emulates the unix root
 directory on top of the unified filesystem.
 
 Memory protection
@@ -124,7 +124,7 @@ The **MiNT** System Folder
 --------------------------
 
 FreeMiNT expects to find a folder named "**mint**" in the root of your
-[boot-drive](boot-drive "wikilink"). This folder contains the various
+[[boot-drive|boot-drive]]. This folder contains the various
 config-files, modules and tools required by MiNT.
 
 By default, this is be located in subfolders named after the kernel
@@ -182,11 +182,11 @@ pressing the key next to the menu entry.
 7.  Debug/trace level: Applies only to [debug kernels](debug_kernels "wikilink"). Sets debug level.
 8.  Debug output dev.: Applies only to [debug kernels](debug_kernels "wikilink"). Select debug output device.
 9.  Remember settings: If set to **yes**, the selections you've made in
-    the boot menu will be saved to [mint.ini](mint.ini "wikilink").
+    the boot menu will be saved to [[mint.ini|mint.ini]].
 
 The boot delay (the amount of time FreeMiNT waits for the user to enter
 the boot menu) can not be set in the boot menu. If you want to change
-this delay, you must edit [mint.ini](mint.ini "wikilink") with a text
+this delay, you must edit [[mint.ini|mint.ini]] with a text
 editor.
 
 ### The Configuration Files
@@ -196,17 +196,17 @@ in the [system folder](system_folder "wikilink"). These files are only
 read when the system starts, so for any changes to take effect the
 system must be restarted.
 
-**[mint.ini](mint.ini "wikilink")**
+**[[mint.ini|mint.ini]]**
 This file is automatically created by FreeMiNT, and contains the
 settings in the boot menu. It can be manually edited, but any comments
 will be deleted the next time FreeMiNT saves it's boot-settings.
 
-**[mint.cnf](mint.cnf "wikilink")**
+**[[mint.cnf|mint.cnf]]**
 This file contains a set of commands and variables that determines how
 FreeMiNT will behave when started. If you want to tune your system this
 file is where you start.
 
-**xaaes\\[xaaes.cnf](xaaes.cnf "wikilink")**
+**xaaes\\[[xaaes.cnf|xaaes.cnf]]**
 Similar to **mint.cnf**, this file contains settings relevant to
 [[XaAES|XaAES]].
 
@@ -219,7 +219,7 @@ layout of your keyboard. Traditionally this has been done by a small
 auto folder [[TSR|TSR]] that installs a new keymap. This will
 also work with FreeMiNT, but a safer way of remapping the keyboard is to
 let FreeMiNT do it by loading a keyboard layout file during boot. If the
-file **[keyboard.tbl](keyboard.tbl "wikilink")** is present in the
+file **[[keyboard.tbl|keyboard.tbl]]** is present in the
 [system folder](system_folder "wikilink"), it will be used as the
 default keyboard layout in FreeMiNT.
 
@@ -229,12 +229,12 @@ This has a few advantages over the traditional TSR-solution:
 -   The ALT-key can be used as a modifier.
 -   On the [[Milan|Milan]] and under
     [[ARAnyM|ARAnyM]], the AltGr-key can also be used as a
-    [modifier](modifier "wikilink").
+    [[modifier|modifier]].
 -   [Deadkeys](http://en.wikipedia.org/wiki/Dead_key) are supported,
     very handy if your language has more than a handful of accented
     characters.
 
-Keyboard tables can be generated with the **[mktbl](mktbl "wikilink")**
+Keyboard tables can be generated with the **[[mktbl|mktbl]]**
 utility. If you prefer a GEM-tool, [KeyEdit](http://atari.nvg.org/) can
 create, edit and install FreeMiNT keyboard tables.
 
@@ -253,12 +253,12 @@ system.
 
 Currently supported filesystems:
 
--   ext2 ([ext2.xfs](ext2.xfs "wikilink"))
--   minix ([minix.xfs](minix.xfs "wikilink"))
+-   ext2 ([[ext2.xfs|ext2.xfs]])
+-   minix ([[minix.xfs|minix.xfs]])
 -   fat/vfat/fat32 (integrated into the kernel)
--   nfs ([nfs.xfs](nfs.xfs "wikilink"))
--   Aranym & Host fs ([aranym.xfs](aranym.xfs "wikilink")
-    [host.xfs](host.xfs "wikilink"))
+-   nfs ([[nfs.xfs|nfs.xfs]])
+-   Aranym & Host fs ([[aranym.xfs|aranym.xfs]]
+    [[host.xfs|host.xfs]])
 
 When you partition a hard drive for use with GEM, all partitions are
 usually set up with the [[FAT|FAT]] filesystem. If you want to
@@ -279,14 +279,14 @@ integrated in the kernel, no separate driver is necessary.
 [VFAT](http://en.wikipedia.org/wiki/File_Allocation_Table#Long_file_names)
 is an extension to the FAT filesystem that allows long filenames to be
 used. This can be used on all existing FAT partitions, one needs to
-allow VFAT extension for each drive in [mint.cnf](mint.cnf "wikilink")
+allow VFAT extension for each drive in [[mint.cnf|mint.cnf]]
 though. It's not recommended to use VFAT-aware drives later in TOS as
 this can lead to filesystem corruption.
 
 [FAT32](http://en.wikipedia.org/wiki/File_Allocation_Table#FAT32) is
 similar to FAT (FAT12/FAT16), but can handle much bigger files and
 partitions. You need to initialize at least one partition using
-[mkfatfs](mkfatfs "wikilink") or
+[[mkfatfs|mkfatfs]] or
 [HD-Driver](http://www.seimet.de/atari/en/hddriver.html). The partition
 type must be set to **F32** using a partitioning tool to use this
 filesystem. FAT32 partitions can not be accessed from TOS.
@@ -316,10 +316,10 @@ partition type is required if you intend to install SpareMiNT (RPM),
 GentooMiNT, or build software that uses advanced make and configure
 scripts. To use this filesystem perform the following steps:
 
-1.  Copy [ext2.xfs](ext2.xfs "wikilink") to the system folder.
+1.  Copy [[ext2.xfs|ext2.xfs]] to the system folder.
 2.  Use a partitioning tool to set the partition type for the desired
     partition to **LNX** or **RAW**.
-3.  Create the filesystem with [mke2fs](mke2fs "wikilink"). Simple
+3.  Create the filesystem with [[mke2fs|mke2fs]]. Simple
     Example: `mke2fs -L label /d (where d is the Disk Letter)`
 4.  Reboot.
 
@@ -341,10 +341,10 @@ filenames to be in uppercase 8.3 formats (like Hisoft Debugger). It also
 supports long file name and the use of lowercase. This filesystem is
 made obsolete by *ext2*.
 
-1.  Copy [minix.xfs](minix.xfs "wikilink") to the system folder.
+1.  Copy [[minix.xfs|minix.xfs]] to the system folder.
 2.  Use a partitioning tool to set the partition type for the desired
     partition to **MIX** or **RAW**.
-3.  Create the filesystem with [minit](minit "wikilink").
+3.  Create the filesystem with [[minit|minit]].
 4.  Reboot.
 
 **Limits**
@@ -357,7 +357,7 @@ made obsolete by *ext2*.
 
 ### nfs
 
-A networking filesystem. Copy [nfs.xfs](nfs.xfs "wikilink") to the
+A networking filesystem. Copy [[nfs.xfs|nfs.xfs]] to the
 system folder to enable it. This filesystem is used to mount NFS or
 Samba shared folders over a network.
 
@@ -373,28 +373,28 @@ folder. Currently there are two types of hardware drivers:
 
 These drivers are recognized by their \*.xdd filename extension. One
 driver usually supports one specific piece of hardware, and installs a
-[device](device "wikilink") for it in the **u:\\dev** directory. This
+[[device|device]] for it in the **u:\\dev** directory. This
 device can then be accessed by user programs. It is advisable to only
 enable the drivers for installed hardware. To disable a driver, rename
 the filename extension to something else than .xdd.
 
 The following device drivers are a part of the FreeMiNT project:
 
--   [audiodev.xdd](audiodev.xdd "wikilink") - /dev/audio for all Ataris.
--   [dsp56k.xdd](dsp56k.xdd "wikilink") - Falcon DSP Device driver.
+-   [[audiodev.xdd|audiodev.xdd]] - /dev/audio for all Ataris.
+-   [[dsp56k.xdd|dsp56k.xdd]] - Falcon DSP Device driver.
 -   [flop\_raw.xdd](flop_raw.xdd "wikilink") - Raw floppy access.
--   [lp.xdd](lp.xdd "wikilink") - Parallel interface driver.
--   [mfp.xdd](mfp.xdd "wikilink") - MFP Serial Port driver, for systems
+-   [[lp.xdd|lp.xdd]] - Parallel interface driver.
+-   [[mfp.xdd|mfp.xdd]] - MFP Serial Port driver, for systems
     having MFP serial ports (ST, Mega ST, Mega STE, Hades, FireBee).
--   [scc.xdd](scc.xdd "wikilink") - SCC Serial Port driver, for systems
+-   [[scc.xdd|scc.xdd]] - SCC Serial Port driver, for systems
     having SCC serial ports (Mega STE, Falcon, TT).
--   [uart.xdd](uart.xdd "wikilink") - 16550 UART Serial port driver
+-   [[uart.xdd|uart.xdd]] - 16550 UART Serial port driver
     (Milan).
--   [xconout2.xdd](xconout2.xdd "wikilink") - implements
+-   [[xconout2.xdd|xconout2.xdd]] - implements
     u:/dev/xconout2. This must be installed if you use
     [[TosWin2|TosWin2]]'s console window.
 -   dummy.xdd - Just a test driver, no need to install.
--   [[inet4.xdd](inet4.xdd "wikilink") - [TCP/IP|TCP/IP]]
+-   [[[inet4.xdd|inet4.xdd]] - [TCP/IP|TCP/IP]]
     interface. This is an exception from the other drivers. It does not
     provide a hardware driver directly, but implements the
     [[TCP/IP|TCP/IP]] networking protocol.
@@ -402,7 +402,7 @@ The following device drivers are a part of the FreeMiNT project:
 ### Network hardware drivers
 
 These drivers are recognized by their .xif filename extension. They are
-loaded by the [inet4.xdd](inet4.xdd "wikilink") hardware driver, and
+loaded by the [[inet4.xdd|inet4.xdd]] hardware driver, and
 provides driver routines for various networking hardware. It is
 advisable to only enable the drivers for installed hardware. To disable
 a driver, rename the filename extension to something else than .xif.
@@ -410,26 +410,26 @@ a driver, rename the filename extension to something else than .xif.
 The following network hardware drivers are included in the FreeMiNT
 project:
 
--   [fec.xif](fec.xif "wikilink") - Network driver for the Firebee
+-   [[fec.xif|fec.xif]] - Network driver for the Firebee
     built-in ethernet port.
--   [ethernat.xif](ethernat.xif "wikilink") - Network Driver for
+-   [[ethernat.xif|ethernat.xif]] - Network Driver for
     EtherNAT hardware.
--   [de600.xif](de600.xif "wikilink") - Driver for the DE600 ROMport
+-   [[de600.xif|de600.xif]] - Driver for the DE600 ROMport
     ethernet adapter.
--   [lance.xif](lance.xif "wikilink")
--   [pamsdma.xif](pamsdma.xif "wikilink")
+-   [[lance.xif|lance.xif]]
+-   [[pamsdma.xif|pamsdma.xif]]
 -   [[biodma.xif|BioDMA]] - Driver for the BioData ACSI
     ethernet adapter.
 -   [riebl\*.xif](riebl.xif "wikilink") - Suite of drivers for the
     various Riebl ethernet adapters.
--   [rtl8012.xif](rtl8012.xif "wikilink") - Driver for the Genius
+-   [[rtl8012.xif|rtl8012.xif]] - Driver for the Genius
     ROMport ethernet adapter.
--   [scsilink.xif](scsilink.xif "wikilink") - Driver for Daynaport SCSI
+-   [[scsilink.xif|scsilink.xif]] - Driver for Daynaport SCSI
     ethernet adapter.
--   [nfeth.xif](nfeth.xif "wikilink") - Network driver for ARAnyM.
--   [slip.xif](slip.xif "wikilink") - Driver providing SLIP and PPP over
+-   [[nfeth.xif|nfeth.xif]] - Network driver for ARAnyM.
+-   [[slip.xif|slip.xif]] - Driver providing SLIP and PPP over
     serial links.
--   [plip.xif](plip.xif "wikilink") - PLIP driver for the parallel port.
+-   [[plip.xif|plip.xif]] - PLIP driver for the parallel port.
     Allows two Ataris to be networked over the printer port. NB! This
     PLIP protocol is not compatible with the PLIP protocol as
     implemented under Linux.

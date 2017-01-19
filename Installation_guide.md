@@ -47,10 +47,10 @@ To install FreeMiNT, you need to go through the following steps:
 ### 1. Make sure you have a clean system
 
 This means disabling all your autobooting stuff,
-[autofolder](autofolder "wikilink")-programs, accessories etc. It's
+[[autofolder|autofolder]]-programs, accessories etc. It's
 important to do this to avoid initial confusion. When FreeMiNT is up and
 running you can enable the stuff you need. Very often you'll find that
-most of the stuff you had in your [autofolder](autofolder "wikilink") is
+most of the stuff you had in your [[autofolder|autofolder]] is
 no longer needed when running FreeMiNT. Some of it might even prevent
 FreeMiNT from working properly.
 
@@ -72,7 +72,7 @@ to be installed before you can install FreeMiNT. Don't disable these!
 
 Unpack the **freemint.zip** archive in the root of your boot drive. You
 will now find a folder called **MINT** on your boot drive. Optionally,
-unpack the archive **[minttool.zip](minttool.zip "wikilink")** in the
+unpack the archive **[[minttool.zip|minttool.zip]]** in the
 same place. This archive contains some useful extras.
 
 It is safe to unpack these archives to your boot drive even if you
@@ -93,13 +93,13 @@ questions you need to answer.
 
 When you've answered these questions, the installer will configure
 FreeMiNT for you. It will also detect your hardware and copy the correct
-[kernel](kernel "wikilink") to your auto-folder.
+[[kernel|kernel]] to your auto-folder.
 
 ### 4. Reboot your machine
 
 You will now boot into FreeMiNT :-) If something goes wrong, you will
 see it now. Please refer to the
-[[troubleshooting](troubleshooting "wikilink") guide and the [user manual|User_manual]] if there are any problems.
+[[[troubleshooting|troubleshooting]] guide and the [user manual|User_manual]] if there are any problems.
 
 You can now start using FreeMiNT. You will probably want to tune it to
 suit your needs. Please refer to the [[user manual|User_manual]] for details on how to configure and tune

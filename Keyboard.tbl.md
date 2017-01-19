@@ -11,7 +11,7 @@ First of all - the keyboard itself doesn't know anything about
 characters, layout or languages. Every key has it's own unique code
 (scancode) in the range from 0 to 127, these are the same regardless of
 your computer's nationality. Converting these
-[scancodes](scancodes "wikilink") to the characters that are printed on
+[[scancodes|scancodes]] to the characters that are printed on
 the keycaps is the task of the operating system. To do this it use a set
 of tables, and keyboard.tbl is nothing but a set of translation tables
 which does exactly this.
@@ -80,7 +80,7 @@ How to create and edit
 ----------------------
 
 It's quite possible to create this file from scratch using a
-[hex-editor](hex-editor "wikilink"). There are simpler ways though.
+[[hex-editor|hex-editor]]. There are simpler ways though.
 
 ### mktbl
 

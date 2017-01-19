@@ -53,7 +53,7 @@ exec c:\mint\bin\sh.ttp c:/mint/bin/fscheck.sh
 ```
 
 This command will run the \[\[shell\] sh.ttp which will execute the
-[shell-script](shell-script "wikilink") fscheck.sh.
+[[shell-script|shell-script]] fscheck.sh.
 
 include
 Include another text file as a part of the **mint.cnf** file.
@@ -74,7 +74,7 @@ have their default names, and will not find the device if it has been
 renamed. It might be better to create a [symbolic link](symbolic_link "wikilink") to the device instead.
 
 sln
-Create a symbolic link ([symlink](symlink "wikilink")) on the unified
+Create a symbolic link ([[symlink|symlink]]) on the unified
 filesystem (**u:\\**) and the device filesystem (**u:\\dev**).
 
 ``` bash
@@ -87,7 +87,7 @@ This will create a file **linkname** which actually points to the file
 It's possible to create symbolic links on all filesystems that supports
 it. However, it is not recommended to create symlinks on regular
 partitions with this command, as it will be done on each startup. Use
-the desktop or the [ln](ln "wikilink") shell command to create permanent
+the desktop or the [[ln|ln]] shell command to create permanent
 symlinks on ordinary partitions.
 
 setenv

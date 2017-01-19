@@ -11,7 +11,7 @@ it, please document it in this guide.
 
 If you're using a standard EasyMiNT-setup, it will start
 **/usr/bin/xaloader**. This is a symbolic link to the actual
-[[xaloader.prg](xaloader.prg "wikilink") located in the [system folder|User_manual#the-mint-system-folder]]. However, this
+[[[xaloader.prg|xaloader.prg]] located in the [system folder|User_manual#the-mint-system-folder]]. However, this
 link is static, so when you upgrade to a newer kernel that requires a
 new system folder, the symbolic link needs to be updated to point to the
 new xaloader.prg. If you don't do this, the old XaAES will still be
@@ -36,8 +36,8 @@ remain unset. Do not set et4000\_hack! Verified with nvdi-et4000 v4.11
 in 8 and 15 bit-video and a CrazyDots-VME-card.
 
 *Method 2*: Boot to the TOS desktop (**GEM=ROM** in
-[mint.cnf](mint.cnf "wikilink")) and start XaAES from the desktop by
-running [xaloader.prg](xaloader.prg "wikilink"). To automate the
+[[mint.cnf|mint.cnf]]) and start XaAES from the desktop by
+running [[xaloader.prg|xaloader.prg]]. To automate the
 boot-process it is possible to install xaloader.prg as
 autostart-application in the ROM-desktop. video-setting ignored.
 verified with nvdi-et4000 v4.11 in 8 bit-video and a CrazyDots-VME-card.
@@ -52,7 +52,7 @@ Memory-protection should be off.
 **Problem:** XaAES hangs during start-up when the Eclipse graphics card
 is enabled.
 
-**Solution:** This happens when [fVDI](fVDI "wikilink") alone is used to
+**Solution:** This happens when [[fVDI|fVDI]] alone is used to
 drive the Eclipse. Use NVDI as well, XaAES will now start correctly.
 Make sure that both fVDI and NVDI runs before FreeMiNT in the
 autofolder. fVDI must be started before NVDI.
@@ -90,7 +90,7 @@ when starting TOS, but does not run at all when booting FreeMiNT.
 
 **Solution:** Programs that are located after mint.prg in the autofolder
 will only be started if **Execute AUTO PRGs:** is set to **yes** in the
-[boot-menu](boot-menu "wikilink").
+[[boot-menu|boot-menu]].
 
 ------------------------------------------------------------------------
 
@@ -100,6 +100,6 @@ will only be started if **Execute AUTO PRGs:** is set to **yes** in the
 
 **Solution:** TOS loads accessories from the root of the boot-drive.
 Make sure that XaAES is set up to find accessories at this location (see
-the **ACCPATH** setting in [xaaes.cnf](xaaes.cnf "wikilink")).
+the **ACCPATH** setting in [[xaaes.cnf|xaaes.cnf]]).
 
 ------------------------------------------------------------------------

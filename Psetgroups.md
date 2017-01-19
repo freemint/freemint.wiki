@@ -40,6 +40,6 @@ WORD *\*gidset*;
 |                  |                                                                                                                                                                                                                                                                                    |
 | **Comments**     | The **NGROUPS\_MAX** value is returned by **Sysconf()**.                                                                                                                                                                                                                           |
 |                  |                                                                                                                                                                                                                                                                                    |
-| **See Also**     | \[[**[Pgetgroups|Pgetgroups]]()**\], **[Sysconf](Sysconf "wikilink")()**                                                                                                                                                                                                 |
+| **See Also**     | \[[**[Pgetgroups|Pgetgroups]]()**\], **[[Sysconf|Sysconf]]()**                                                                                                                                                                                                 |
 
 

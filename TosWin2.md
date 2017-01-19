@@ -8,5 +8,5 @@ tags:
 
 TosWin2 is a terminal emulator and console. You need this to run run
 text-only programs ( like .TOS, .TTP) in GEM windows. See the
-[terminfo](terminfo "wikilink") for a comprehensive description what a
+[[terminfo|terminfo]] for a comprehensive description what a
 terminal ist.

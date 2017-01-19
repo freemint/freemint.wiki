@@ -17,7 +17,7 @@ package](http://sparemint.org/sparemint/mint/kernel/xfs/ext2fs/e2fsprogs-1.19-1.
 
 It requires a hard disk driver that support at least XHDI level 1.10, a
 partition ID of **LNX** or **RAW**, and the
-[ext2.xfs](ext2.xfs "wikilink") filesystem driver for MiNT.
+[[ext2.xfs|ext2.xfs]] filesystem driver for MiNT.
 
 If you start *mke2fs* without any parameter, you get the following
 output:

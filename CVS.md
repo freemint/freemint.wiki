@@ -14,7 +14,7 @@ The FreeMiNT CVS repository contains the following projects:
     -   [[TosWin2|TosWin2]]
     -   [[HypView|HypView]]
 -   **Libraries**
-    -   **[mintlib](mintlib "wikilink")** - MiNT's "libc".
+    -   **[[mintlib|mintlib]]** - MiNT's "libc".
     -   **[[FDLIBM|FDLIBM]]** - MiNT's "libm".
     -   **[GEMlib](http://arnaud.bercegeay.free.fr/gemlib/)** - AES and
         VDI bindings.
@@ -22,15 +22,15 @@ The FreeMiNT CVS repository contains the following projects:
         library (SLB).
     -   **[[CFLib|CFLib]]** - GEM dialog library/toolkit.
 -   **Tools**
-    -   **[mintbin](mintbin "wikilink")** - MiNT helper tools; mainly
+    -   **[[mintbin|mintbin]]** - MiNT helper tools; mainly
         outdated (not needed anymore) but two of them are still valid:
-        [stack](stack "wikilink") and [flags](flags "wikilink").
+        [[stack|stack]] and [[flags|flags]].
     -   **[[Phoenix|Phoenix]]** - relational database.
-    -   **[qed](qed "wikilink")** - text editor.
+    -   **[[qed|qed]]** - text editor.
     -   **[[Smurf|Smurf]]** - image processing.
-    -   **[vlogin](vlogin "wikilink")** - graphical login for MiNTOS.
+    -   **[[vlogin|vlogin]]** - graphical login for MiNTOS.
         Incomplete and apparently abandoned.
-    -   **[xg](xg "wikilink")** - X-server for MiNT. Runs X-applications
+    -   **[[xg|xg]]** - X-server for MiNT. Runs X-applications
         in GEM windows.
 
 How to access the CVS
@@ -131,8 +131,8 @@ SpareMiNT CVS
 =============
 
 Whole [SpareMiNT website](http://sparemint.org/sparemint) is placed in
-CVS so you can make use [patch](patch "wikilink") and
-[diff](diff "wikilink") tools for making changes and send them to
+CVS so you can make use [[patch|patch]] and
+[[diff|diff]] tools for making changes and send them to
 [[FreeMiNT mailing list|FreeMiNT_mailing_list]].
 
 How to access the CVS

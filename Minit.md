@@ -14,7 +14,7 @@ recommend that you should use **ext2** instead.
 
 It requires a hard disk driver that supports at least XHDI level 1.10, a
 partition ID of **MIX** or **RAW**, and the
-[minix.xfs](minix.xfs "wikilink") filesystem driver for MiNT.
+[[minix.xfs|minix.xfs]] filesystem driver for MiNT.
 
 If you start *minit* without any parameter, you get the following
 output:

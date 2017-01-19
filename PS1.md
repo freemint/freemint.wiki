@@ -10,7 +10,7 @@ layout: wiki
 |            a screenshot of xaaes 1.18-alpha and toswin2           |
 
 PS1 sets the prompt when you are using a console like
-[[TosWin2|TosWin2]] or [Conholio](Conholio "wikilink") and the
+[[TosWin2|TosWin2]] or [[Conholio|Conholio]] and the
 bash. By default it displays who you are, which computer u are using and
 where you are on the filesystem. See the exaple below to display the
 settings.

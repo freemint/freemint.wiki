@@ -37,6 +37,6 @@ WORD *euid*; '''
 |                  |                                                                                                                                                                          |
 | **Comments**     | This call is often used by daemon processes to *downgrade* their privileges to user level.                                                                               |
 |                  |                                                                                                                                                                          |
-| **See Also**     | \[[**[Psetregid|Psetregid]]()**, **[Pseteuid](Pseteuid "wikilink")()**                                                                                         |
+| **See Also**     | \[[**[Psetregid|Psetregid]]()**, **[[Pseteuid|Pseteuid]]()**                                                                                         |
 
 

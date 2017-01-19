@@ -29,6 +29,6 @@ tags:
 |                  |                                                                                                                                                                       |
 | **Comments**     | Audit *id* never changes once set to != 0 and can therefore be used to determine what *id* was originally attributed to the user at the begin of the current session. |
 |                  |                                                                                                                                                                       |
-| **See Also**     | \[[**[Psetauid|Psetauid]]()**, **[Pgetuid](Pgetuid "wikilink")()**, **[Pgetreuid](Pgetreuid "wikilink")()**                                                 |
+| **See Also**     | \[[**[Psetauid|Psetauid]]()**, **[[Pgetuid|Pgetuid]]()**, **[[Pgetreuid|Pgetreuid]]()**                                                 |
 
 

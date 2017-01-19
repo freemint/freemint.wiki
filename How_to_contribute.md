@@ -128,7 +128,7 @@ options:
 
 <!-- -->
 
--   Create patch by yourself and apply it with [patch](patch "wikilink")
+-   Create patch by yourself and apply it with [[patch|patch]]
     tool. This can be done only in case you use some other machine for
     CVS access, of course. You need to check what CVS revision you are
     in and to run *cvs diff* to create patch between your current
