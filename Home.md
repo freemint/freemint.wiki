@@ -1,6 +1,8 @@
-Welcome to the FreeMiNT wiki! It's work in progress, there are two interesting starting points:
+Welcome to the FreeMiNT wiki! It's work in progress, there are following interesting starting points:
 
 [[Git introduction by Vincent Rivière]]
+
+[[Github basics and guidelines]]
 
 and
 
