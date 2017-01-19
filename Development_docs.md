@@ -50,7 +50,7 @@ CrossCompiling the kernel
 -------------------------
 
 To compile the kernel and XaAES using the
-[[CrossCompiler|Development_tools#Cross_Compilers]] do the
+[[CrossCompiler|Development_tools#cross-compiler]] do the
 following steps
 
 1.  Get the kernel sources ( via [[CVS|CVS_repository]] access
@@ -96,7 +96,7 @@ The structure of the MiNT Kernel ... (TODO: find and read docs)
 
 ### Kernel sourcetree
 
-FreeMiNT kernel sources are stored in a [[CVS database|CVS#FreeMiNT_CVS]].
+FreeMiNT kernel sources are stored in a [[CVS database|CVS#freemint-cvs]].
 
 Kernel modules
 --------------

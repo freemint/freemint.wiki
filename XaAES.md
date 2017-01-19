@@ -8,7 +8,7 @@ Preface
 -------
 
 Parts of this document have been copied from the sample
-[[xaaes.cnf|XaAES#xaaes.cnf]], the old user guide, and the
+[[xaaes.cnf|XaAES#xaaescnf]], the old user guide, and the
 xaaes sources. As not everything is clear, some items have been marked
 with ?. Currently there are some things missing in this documentation
 but those that are new to the user since version 0.998 should be mostly
@@ -75,7 +75,7 @@ xaaes-startup-directory:
 
 The system resource file has a version number (currently 0.0.14), which
 gives *xaaes014.rsc*. If this file is not found the name defined in
-[[xaaes.cnf|XaAES#xaaes.cnf]] is used if present. If not,
+[[xaaes.cnf|XaAES#xaaescnf]] is used if present. If not,
 *xaaes.rsc* is used.
 
 There is also a resource file for monochrome display (*xa\_mono.rsc*)
@@ -83,24 +83,24 @@ that reportedly saves memory. Some assistance in updating these
 resources would be useful.
 
 You can choose other resource files for the first two in
-[[xaaes.cnf|XaAES#xaaes.cnf]]. For example to get different
+[[xaaes.cnf|XaAES#xaaescnf]]. For example to get different
 widgets, there are some in the *widgets* folder.
 
 There are also checkbox and tickbox widget alternatives to the
 *xa\_xtobj.rsc* in the directory *xobj* in the XaAES folder.
 
 For more information on widget and extended widget object file, see
-[[Widgets and Buttons|XaAES#Widgets_and_Buttons]] in the
-section on [[Theming and Extended Textures|XaAES#Theming_and_Extended_Textures]].
+[[Widgets and Buttons|XaAES#widgets-and-buttons]] in the
+section on [[Theming and Extended Textures|XaAES#theming-and-extended-textures]].
 
 ### IMG Files
 
 XaAES also reads IMG files from a folder called **img** in the current
 XaAES folder. This is needed if you want the textured look. If not
 present, you get the default rendering. This does not affect the use of
-the gradient setting in [[xaaes.cnf|XaAES#xaaes.cnf]]
+the gradient setting in [[xaaes.cnf|XaAES#xaaescnf]]
 
-For more information on texture files, see [[Theming and Extended Textures|XaAES#Theming_and_Extended_Textures]].
+For more information on texture files, see [[Theming and Extended Textures|XaAES#theming-and-extended-textures]].
 
 ### Mouse Drivers
 
@@ -114,12 +114,12 @@ also works if there is no wheel on the mouse.
 
 Note: If there are both present *moose\_w.adi* is used.
 
-For more information on configurations, see [[Mouse Configuration|XaAES#Mouse_Configuration]]
+For more information on configurations, see [[Mouse Configuration|XaAES#mouse-configuration]]
 
 ### Help File
 
 If the help file **xa\_help.txt** is found its content is displayed in
-the [[About|XaAES#About]] window, accessible from XaAES menus.
+the [[About|XaAES#about]] window, accessible from XaAES menus.
 The default help file is English, there also are help files for: CS, DE,
 ES, FR, HU, RU.
 
@@ -156,10 +156,10 @@ unless otherwise mentioned.
     previously set. May be used multiple times. Same format as for
     *mint.cnf*. This is also used in combination with *shell* to
     correctly run most dektops. E.g. setenv TOSRUN
-    c:\\toswin\\tw-call.app - See [[Setting a Desktop|XaAES#Setting_a_Desktop]]
+    c:\\toswin\\tw-call.app - See [[Setting a Desktop|XaAES#setting-a-desktop]]
 -   **RESOURCE <character-sequence> (default xaaes.rsc)** - main
-    resource filename. E.g. resource = xa\_mono.rsc - See [[Resource Files|XaAES#Resource_Files]]
--   **VIDEO <number> (default 1)** - See [[Video Modes|XaAES#Video_Modes]]<span id="USEHOME"></span>
+    resource filename. E.g. resource = xa\_mono.rsc - See [[Resource Files|XaAES#resource-files]]
+-   **VIDEO <number> (default 1)** - See [[Video Modes|XaAES#video-modes]]<span id="USEHOME"></span>
 -   **USEHOME <bool> (default true)** - use the contents of the $HOME
     environment variable in *shell\_find* function. E.g. usehome = false
 -   **CANCEL <comma-separated string-list>** - List of words that XaAES
@@ -171,7 +171,7 @@ unless otherwise mentioned.
 
 #### Mouse
 
-See [[Mouse Configuration|XaAES#Mouse_Configuration]] for more
+See [[Mouse Configuration|XaAES#mouse-configuration]] for more
 details on setting specific options.
 
 -   **LRMB\_SWAP <bool> (default false)** - Swap left and right mouse
@@ -305,7 +305,7 @@ details on setting specific options.
 
 There are some complex details regarding the use of the *iconify*
 setting in XaAES. For more detailed information see the section on
-[[Iconifying|XaAES#Iconifying]].
+[[Iconifying|XaAES#iconifying]].
 
 -   **ICNFY\_ORIENT <hex value> (default 3)** - Screen start position
     and direction. E.g. icnfy\_orient = 0x103
@@ -343,7 +343,7 @@ setting in XaAES. For more detailed information see the section on
 #### Applications
 
 -   **APP\_OPTIONS <string>** - See
-    [[Client-options|XaAES#Client-options]]
+    [[Client-options|XaAES#client-options]]
 -   **CTLALTA\_SURVIVORS <comma-separated string-list>** - The strings
     are the filename part of the program file, padded with spaces to fit
     8 characters. This is NOT the 'nice' name. So, if your Toswin2
@@ -381,12 +381,12 @@ setting in XaAES. For more detailed information see the section on
     Define the initial directory that is opened by the XaAES launcher to
     start programs. A pattern to select typical executable files may be
     appended. Eg: launchpath =
-    u:\\usr\\gem\\|\*.prg|\*.app|!\*.\*|\*.acc - See [[XaAES Pattern Matching|XaAES#XaAES_Pattern_Matching]]
+    u:\\usr\\gem\\|\*.prg|\*.app|!\*.\*|\*.acc - See [[XaAES Pattern Matching|XaAES#xaaes-pattern-matching]]
 -   **CLIPBOARD <character-sequence> (default c:\\clipbrd)** - Set the
     GEM clipboard directory. Eg clipboard = c:\\home\\clipbord
 -   **ACCPATH <character-sequence> (default c:\\)** - Set the location
     that XaAES will try to load accessories from. When ACCPATH is
-    present in the [[Environment|XaAES#Environment]] this
+    present in the [[Environment|XaAES#environment]] this
     precedes the config variable. E.g. accpath = c:\\acc
 
 #### Programs
@@ -684,7 +684,7 @@ resource and other files.
 
 This option is used to restart the chosen desktop as defined in the
 XaAES configuration file variable
-[[SHELL|XaAES#Setting_a_Desktop]]. eg shell =
+[[SHELL|XaAES#setting-a-desktop]]. eg shell =
 c:\\teradesk\\desktop.prg
 
 ### Taskmanager
@@ -741,7 +741,7 @@ XaAES](http://xaaes.atariforge.net/docs.php?chapter=6.htm#6.2.2)
 documentation, the following has been added:
 
 -   Alerts have a timestamp and no '|' inside
--   [[Environment|XaAES#Environment]], entries are sorted by
+-   [[Environment|XaAES#environment]], entries are sorted by
     name
 -   New list-entry "System"
     -   Screen-layout (resolution, bit-depth, pixel-format)
@@ -781,7 +781,7 @@ documentation online.
 -   Sorting is case-sensitive, i.e. *Z* is placed before *a* (like *ls*
     does on many systems).
 -   File-Pattern is case-sensitive except the filesystem is uppercase
-    (like FAT) or the caller runs in TOS-domain. See also: [[XaAES Pattern Matching|XaAES#XaAES_Pattern_Matching]]
+    (like FAT) or the caller runs in TOS-domain. See also: [[XaAES Pattern Matching|XaAES#xaaes-pattern-matching]]
 -   If the fileselector finds a match while typing that, match is
     returned to the caller on OK (*Return*).
 
@@ -812,23 +812,23 @@ Environment
 -----------
 
 XaAES uses the following environment variables when available, but they
-do not need to be present in [[xaaes.cnf|XaAES#xaaes.cnf]]:
+do not need to be present in [[xaaes.cnf|XaAES#xaaescnf]]:
 
--   **ACCPATH** - Set accessories path [[Paths|XaAES#Paths]]
+-   **ACCPATH** - Set accessories path [[Paths|XaAES#paths]]
 -   **TOSRUN** - Define application for running text mode (console)
     programs.
 -   **HOME** - Set the home path, often set in *mint.cnf*. See
-    [[Paths|XaAES#Paths]]
+    [[Paths|XaAES#paths]]
 -   **PATH** - Default search paths. Usually already set by *mint.cnf*
     or the system (console startup script). Used in *shel\_find* for
     locating applications.<span id="SDMASTER"></span>
 -   **SDMASTER** - Shutdown master. If set to an existing program, it is
     executed when leaving XaAES by a hotkey. See
-    [[Ctrl-Alt-Shortcuts|XaAES#Ctrl-Alt-Shortcuts]]
+    [[Ctrl-Alt-Shortcuts|XaAES#ctrl-alt-shortcuts]]
 
 Environment variables are also used when setting a desktop to be used
-with XaAES, see [[Setting a Desktop|XaAES#Setting_a_Desktop]]
-under [[xaaes.cnf|XaAES#xaaes.cnf]].
+with XaAES, see [[Setting a Desktop|XaAES#setting-a-desktop]]
+under [[xaaes.cnf|XaAES#xaaescnf]].
 
 -   **SDL\_VIDEODRIVER** - Help control video rendering on ARAnyM when
     using fVDI. E.g. setenv SDL\_VIDEODRIVER gem
@@ -842,7 +842,7 @@ Mouse Configuration
 -------------------
 
 In the XaAES configuration file (''
-[[xaaes.cnf|XaAES#xaaes.cnf]] ''), there are various
+[[xaaes.cnf|XaAES#xaaescnf]] ''), there are various
 configuration settings available for the mouse and the mousewheel.
 
 ### Swapping Mouse Buttons
@@ -1124,7 +1124,7 @@ affected the reliability of the format, in that not all 24 bit XIMG
 format images are compatible with XaAES.
 
 XaAES can now look for images in folders other than the default *IMG*
-folder in its own directory (see: [[Feel|XaAES#Feel]]).
+folder in its own directory (see: [[Feel|XaAES#feel]]).
 
 ### Colour Palette Troubleshooting
 
@@ -1141,7 +1141,7 @@ versions of which was supplied with **Jinnee** desktop replacement. It
 can be found by the names of **NVDI.PAL**, and **ALTERNAT.PAL**.
 **fVDI** has the ability to load a palette file at boot time, if your
 system uses that VDI replacement. XaAES now comes with the palette file
-**XAAES/PAL/GEM.PAL** (see: [[Feel|XaAES#Feel]]).
+**XAAES/PAL/GEM.PAL** (see: [[Feel|XaAES#feel]]).
 
 Colour palettes can be edited and created on most systems using
 **XCONTROL**'s colour palette tool. With graphical desktop set up to use
@@ -1181,7 +1181,7 @@ XaAES can also use a checkbox and radio button RSC resource. Again these
 widget files are a standard format, with a specific unnamed tree
 structure. Each widget type consists of four images unselected,
 selected, disabled and focused. By default XaAES will read this from the
-location **XAAES/XA\_XTOBJ.RSC** (see: [[Feel|XaAES#Feel]]).
+location **XAAES/XA\_XTOBJ.RSC** (see: [[Feel|XaAES#feel]]).
 
 When creating themes, sometimes it is better to add a background to the
 images and icons. However, if you are doing a widget set for any theme,
@@ -1321,7 +1321,7 @@ Miscellaneous
 
 -   By pressing  + the selected list-entry is copied to the Clipboard.
 -   All XaAES-windows are resizable.
--   [[Keyboard|XaAES#Keyboard]] navigation in all lists:
+-   [[Keyboard|XaAES#keyboard]] navigation in all lists:
     -   List is selected
         -
             open tree

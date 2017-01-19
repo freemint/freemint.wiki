@@ -41,7 +41,7 @@ The easiest way how to create a patch is to use
 [CVS](http://www.nongnu.org/cvs) built-in tools for this task.
 
 -   If you are going to make some changes for the first time, you need
-    to download current source code. Follow [[CVS access guide|CVS#How_to_access_the_CVS]] to make a checkout.
+    to download current source code. Follow [[CVS access guide|CVS#how-to-access-the-cvs]] to make a checkout.
 
 <!-- -->
 

@@ -11,7 +11,7 @@ it, please document it in this guide.
 
 If you're using a standard EasyMiNT-setup, it will start
 **/usr/bin/xaloader**. This is a symbolic link to the actual
-[[xaloader.prg](xaloader.prg "wikilink") located in the [system folder|User_manual#The_MiNT_system_folder]]. However, this
+[[xaloader.prg](xaloader.prg "wikilink") located in the [system folder|User_manual#the-mint-system-folder]]. However, this
 link is static, so when you upgrade to a newer kernel that requires a
 new system folder, the symbolic link needs to be updated to point to the
 new xaloader.prg. If you don't do this, the old XaAES will still be
