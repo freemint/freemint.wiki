@@ -68,4 +68,4 @@ About the Wiki
 
 This wiki is a project to allow the FreeMiNT community to help create
 and maintain up-to-date documentation. Do you want to contribute to this
-project? **Please read [these guidelines](/wiki/Contribute_to_this_wiki "wikilink") on how to contribute.**
+project? **Please read [[these guidelines|Contribute_to_this_wiki]] on how to contribute.**

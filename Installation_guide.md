@@ -24,7 +24,7 @@ There are three common FreeMiNT setups:
 3.  Full "unix-like" setup. Not recommended on 68000-machines.
 
 The first two are covered by this installation guide. The last is
-covered by the [SpareMiNT installation guide](/wiki/Installing_SpareMiNT "wikilink") or by other FreeMiNT
+covered by the [[SpareMiNT installation guide|Installing_SpareMiNT]] or by other FreeMiNT
 distributions like [[EasyMiNT|SpareMiNT_derivates]] (based on
 SpareMiNT and highly recommended!) or
 [Gentoo](http://gentoo.atariforge.net).
@@ -33,7 +33,7 @@ Installing FreeMiNT "by hand"
 -----------------------------
 
 FreeMiNT can be installed using a simple installer, see below. But in
-some cases you'd want to do this manually. If so, please check [this guide](/wiki/Installing_FreeMiNT_by_hand "wikilink").
+some cases you'd want to do this manually. If so, please check [[this guide|Installing_FreeMiNT_by_hand]].
 
 Installing FreeMiNT
 -------------------
@@ -99,10 +99,10 @@ FreeMiNT for you. It will also detect your hardware and copy the correct
 
 You will now boot into FreeMiNT :-) If something goes wrong, you will
 see it now. Please refer to the
-[troubleshooting](troubleshooting "wikilink") guide and the [user manual](/wiki/User_manual "wikilink") if there are any problems.
+[[troubleshooting](troubleshooting "wikilink") guide and the [user manual|User_manual]] if there are any problems.
 
 You can now start using FreeMiNT. You will probably want to tune it to
-suit your needs. Please refer to the [user manual](/wiki/User_manual "wikilink") for details on how to configure and tune
+suit your needs. Please refer to the [[user manual|User_manual]] for details on how to configure and tune
 your FreeMiNT setup.
 
 **NOTE**: If you use one of the systems mentioned in step 1, you will

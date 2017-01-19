@@ -4,7 +4,7 @@ permalink: wiki/FreeMiNT_downloads/
 layout: wiki
 ---
 
-The sources for FreeMiNT can be checked out from the [CVS repository](/wiki/CVS "wikilink").
+The sources for FreeMiNT can be checked out from the [[CVS repository|CVS]].
 
 Binary downloads
 ----------------

@@ -12,7 +12,7 @@ layout: wiki
     to get the right kernel for you.
 2.  Deactivate the module scc.xdd from your system directory. SCC is the
     chip responsible for serial communication in the Falcon. Computers
-    with an MFP chip can use direct MFP debug output. See the [New debug facilities](/wiki/FreeMiNT_1.16.0_readme#New_debug_facilities "wikilink")
+    with an MFP chip can use direct MFP debug output. See the [[New debug facilities|FreeMiNT_1.16.0_readme#New_debug_facilities]]
     for more informations about it.
 3.  Install [HSMODEM](http://www.flinny.demon.co.uk/download.html).
     Falcon BIOS ROM serial functions are very buggy, if you use these

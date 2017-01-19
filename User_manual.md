@@ -103,7 +103,7 @@ Not all programs that does this are aware of the existence of memory
 protection, so you need to configure FreeMiNT to allow memory protection
 to be "bypassed" in certain circumstances.
 
-More about [Fine-tuning and troubleshooting memory protection](/wiki/Fine-tuning_and_troubleshooting_memory_protection "wikilink").
+More about [[Fine-tuning and troubleshooting memory protection|Fine-tuning_and_troubleshooting_memory_protection]].
 
 **Technical:** Memory protection is implemented using the MMU, which
 means that you need a 68030 or newer with MMU. 68000-based computers can
@@ -174,7 +174,7 @@ pressing the key next to the menu entry.
 4.  Execute AUTO PRGs: Normally set to **yes**. If set to **no**,
     FreeMiNT will not execute programs located after FreeMiNT itself in
     the autofolder.
-5.  Memory protection: If **yes** then [Memory Protection](/wiki/Memory_Protection "wikilink") will be enabled
+5.  Memory protection: If **yes** then [[Memory Protection|Memory_Protection]] will be enabled
     (recommended).
 6.  Init step by step: If set to **yes**, booting will be paused after
     each step until you press a key. Useful when debugging the boot
@@ -239,7 +239,7 @@ utility. If you prefer a GEM-tool, [KeyEdit](http://atari.nvg.org/) can
 create, edit and install FreeMiNT keyboard tables.
 
 Since kernel 1-17-0, keyboard.tbl files for several different keyboard
-layouts (ready to use) can be found in the [FreeMiNT build](/wiki/FreeMiNT_downloads "wikilink").
+layouts (ready to use) can be found in the [[FreeMiNT build|FreeMiNT_downloads]].
 
 -   Read more about the [keytable file format](keyboard.tbl "wikilink").
 
@@ -454,7 +454,7 @@ Time management
 ---------------
 
 FreeMiNT understands the concept of timezones and Daylight Saving Time
-(DST). These are optional features and is described in the [FreeMiNT time management](/wiki/FreeMiNT_time_management "wikilink") article.
+(DST). These are optional features and is described in the [[FreeMiNT time management|FreeMiNT_time_management]] article.
 
 Special considerations
 ----------------------

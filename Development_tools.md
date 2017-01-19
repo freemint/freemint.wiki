@@ -78,7 +78,7 @@ compiler for m68k-atari-mint, Vincent Riviere has created and maintains
 [the m68k-atari-mint GCC
 port](http://vincent.riviere.free.fr/soft/m68k-atari-mint/). If you want
 to install sparemint RPM packages or want to install libraries with the
-pkg-config tool to your Cross-Compiler environment, read [Setting up an FreeMiNT Cross-Compiler Environment](/wiki/Setting_up_an_FreeMiNT_Cross-Compiler_Environment "wikilink").
+pkg-config tool to your Cross-Compiler environment, read [[Setting up an FreeMiNT Cross-Compiler Environment|Setting_up_an_FreeMiNT_Cross-Compiler_Environment]].
 
 Debugging Tools
 ---------------

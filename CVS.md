@@ -10,7 +10,7 @@ FreeMiNT CVS
 The FreeMiNT CVS repository contains the following projects:
 
 -   **FreeMiNT/XaAES** - the kernel and AES.
-    -   [Disk and filesystem tools](/wiki/Disk_and_filesystem_tools "wikilink")
+    -   [[Disk and filesystem tools|Disk_and_filesystem_tools]]
     -   [[TosWin2|TosWin2]]
     -   [[HypView|HypView]]
 -   **Libraries**

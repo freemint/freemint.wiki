@@ -23,4 +23,4 @@ SpareMiNT distribution maintainer).
 
 For those of you wishing to contribute to the distribution, a fully
 functioning SRPM package needs to be supplied complete with MiNT
-patches. If you are unsure as to what or how to contribute, see [how to contribute](/wiki/SpareMiNT_-_how_to_contribute "wikilink") and the [waiting packages list](http://www.sparemint.org/sparemint/html/todo.html#waiting)
+patches. If you are unsure as to what or how to contribute, see [[how to contribute|SpareMiNT_-_how_to_contribute]] and the [waiting packages list](http://www.sparemint.org/sparemint/html/todo.html#waiting)
