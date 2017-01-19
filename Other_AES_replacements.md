@@ -1,0 +1,46 @@
+---
+title: Other AES replacements
+permalink: wiki/Other_AES_replacements/
+layout: wiki
+---
+
+### Using [MyAES](http://myaes.lutece.net/)
+
+To use [MyAES](http://myaes.lutece.net/) with the default settings and
+installation path, the default *mint.cnf* setting
+*init=u:/c/xaaes/xaloader.prg* needs to be changed to
+*init=u:/c/gemsys/myaes/myaes.tos MYAES\_PATH=C:\\gemsys\\*, and the
+following file structure is needed to get to the desktop.
+
+-   C:\\auto\\mint.prg - the chosen kernel placed last in your *auto*
+    folder
+-   C:\\mint\\1-17-cur - the default path of a 1.17 kernel distribution
+-   C:\\mint\\1-17-cur\\mint.cnf - the FreeMiNT configuaration file
+-   C:\\gemsys\\myaes - the default path for the MyAES package
+-   C:\\gemsys\\myaes\\myaes.tos - the MyAES loader set in *mint.cnf* or
+    */etc/getty*
+-   C:\\gemsys\\myaes\\myaes.cnf - the MyAES configuaration file
+-   C:\\gemsys\\myaes\\skins\\default - folder containing the default
+    theme used by MyAES
+
+### Using [N.AES](http://www.woller.com/naes/n_aes1.html)
+
+To use [N.AES](http://www.woller.com/naes/n_aes1.html) with the default
+settings and installation path, the default *mint.cnf* setting
+*init=u:/c/xaaes/xaloader.prg* needs to be changed to
+*init=u:/c/gemsys/n.aes/naes.prg* the following are all that is needed
+to get to the desktop.
+
+-   C:\\auto\\mint.prg - the chosen kernel placed last in your *auto*
+    folder
+-   C:\\mint\\1-17-cur - the default path of a 1.17 kernel distribution
+-   C:\\mint\\1-17-cur\\mint.cnf - the FreeMiNT configuaration file
+-   C:\\n\_aes - the default path for the N.AES package (???)
+-   C:\\n\_aes\\naes.prg - the N.AES loader set in *mint.cnf* or
+    */etc/getty*
+-   C:\\n\_aes\\naes.cnf - the N.AES configuaration file (???)
+
+### Using Geneva
+
+Does anyone have experience with using Geneva with recent kernels? It
+used to work pretty well with 1.15.x.
