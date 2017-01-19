@@ -91,8 +91,7 @@ There are also checkbox and tickbox widget alternatives to the
 
 For more information on widget and extended widget object file, see
 [[Widgets and Buttons|XaAES#Widgets_and_Buttons]] in the
-section on [Theming and Extended
-Textures](/wiki/XaAES#Theming_and_Extended_Textures "wikilink").
+section on [Theming and Extended Textures](/wiki/XaAES#Theming_and_Extended_Textures "wikilink").
 
 ### IMG Files
 
@@ -101,8 +100,7 @@ XaAES folder. This is needed if you want the textured look. If not
 present, you get the default rendering. This does not affect the use of
 the gradient setting in [[xaaes.cnf|XaAES#xaaes.cnf]]
 
-For more information on texture files, see [Theming and Extended
-Textures](/wiki/XaAES#Theming_and_Extended_Textures "wikilink").
+For more information on texture files, see [Theming and Extended Textures](/wiki/XaAES#Theming_and_Extended_Textures "wikilink").
 
 ### Mouse Drivers
 
@@ -113,11 +111,10 @@ For mouse control one of *moose.adi* or *moose\_w.adi* is needed in the
 XaAES folder. The *\_w* version is needed for mouse wheel support, but
 also works if there is no wheel on the mouse.
 
-  
+
 Note: If there are both present *moose\_w.adi* is used.
 
-For more information on configurations, see [Mouse
-Configuration](/wiki/XaAES#Mouse_Configuration "wikilink")
+For more information on configurations, see [Mouse Configuration](/wiki/XaAES#Mouse_Configuration "wikilink")
 
 ### Help File
 
@@ -159,13 +156,10 @@ unless otherwise mentioned.
     previously set. May be used multiple times. Same format as for
     *mint.cnf*. This is also used in combination with *shell* to
     correctly run most dektops. E.g. setenv TOSRUN
-    c:\\toswin\\tw-call.app - See [Setting a
-    Desktop](/wiki/XaAES#Setting_a_Desktop "wikilink")
+    c:\\toswin\\tw-call.app - See [Setting a Desktop](/wiki/XaAES#Setting_a_Desktop "wikilink")
 -   **RESOURCE <character-sequence> (default xaaes.rsc)** - main
-    resource filename. E.g. resource = xa\_mono.rsc - See [Resource
-    Files](/wiki/XaAES#Resource_Files "wikilink")
--   **VIDEO <number> (default 1)** - See [Video
-    Modes](/wiki/XaAES#Video_Modes "wikilink")<span id="USEHOME"></span>
+    resource filename. E.g. resource = xa\_mono.rsc - See [Resource Files](/wiki/XaAES#Resource_Files "wikilink")
+-   **VIDEO <number> (default 1)** - See [Video Modes](/wiki/XaAES#Video_Modes "wikilink")<span id="USEHOME"></span>
 -   **USEHOME <bool> (default true)** - use the contents of the $HOME
     environment variable in *shell\_find* function. E.g. usehome = false
 -   **CANCEL <comma-separated string-list>** - List of words that XaAES
@@ -372,7 +366,7 @@ setting in XaAES. For more detailed information see the section on
 
 <tt>
 
-    cltalta_survivors = "_aes_shell_", "taskbar ", "toswin2 " 
+    cltalta_survivors = "_aes_shell_", "taskbar ", "toswin2 "
 
 </tt>
 
@@ -387,8 +381,7 @@ setting in XaAES. For more detailed information see the section on
     Define the initial directory that is opened by the XaAES launcher to
     start programs. A pattern to select typical executable files may be
     appended. Eg: launchpath =
-    u:\\usr\\gem\\|\*.prg|\*.app|!\*.\*|\*.acc - See [XaAES Pattern
-    Matching](/wiki/XaAES#XaAES_Pattern_Matching "wikilink")
+    u:\\usr\\gem\\|\*.prg|\*.app|!\*.\*|\*.acc - See [XaAES Pattern Matching](/wiki/XaAES#XaAES_Pattern_Matching "wikilink")
 -   **CLIPBOARD <character-sequence> (default c:\\clipbrd)** - Set the
     GEM clipboard directory. Eg clipboard = c:\\home\\clipbord
 -   **ACCPATH <character-sequence> (default c:\\)** - Set the location
@@ -423,7 +416,7 @@ known to function with that desktop, when the appropriate files are in
 the described locations. The program set in *shell* will be run after
 all other programs set with *run* have been executed.
 
-  
+
 Note: the use of replacement file selectors is not recommended.
 
 The length on the string used to set *AVSERVER* and *FONTSELECT* is 8
@@ -652,7 +645,7 @@ displayed if present. This file may contain some special tags:
 
 <tt>
 
-    <i> <text> </i> 
+    <i> <text> </i>
 
 </tt>
 
@@ -660,7 +653,7 @@ displayed if present. This file may contain some special tags:
 
 <tt>
 
-    <b> <text> </b> 
+    <b> <text> </b>
 
 </tt>
 
@@ -668,7 +661,7 @@ displayed if present. This file may contain some special tags:
 
 <tt>
 
-    <u> <text> </u> 
+    <u> <text> </u>
 
 </tt>
 
@@ -788,8 +781,7 @@ documentation online.
 -   Sorting is case-sensitive, i.e. *Z* is placed before *a* (like *ls*
     does on many systems).
 -   File-Pattern is case-sensitive except the filesystem is uppercase
-    (like FAT) or the caller runs in TOS-domain. See also: [XaAES
-    Pattern Matching](/wiki/XaAES#XaAES_Pattern_Matching "wikilink")
+    (like FAT) or the caller runs in TOS-domain. See also: [XaAES Pattern Matching](/wiki/XaAES#XaAES_Pattern_Matching "wikilink")
 -   If the fileselector finds a match while typing that, match is
     returned to the caller on OK (*Return*).
 
@@ -1246,7 +1238,7 @@ format is not as common as it should be.
 Video Modes
 -----------
 
-  
+
 Note: Use of the *video* setting is not meant for normal use with
 ARAnyM, or systems with PCI based video cards. In ARAnyM the desktop
 resolution is set from its front end, and through the use of **fVDI**
@@ -1331,19 +1323,19 @@ Miscellaneous
 -   All XaAES-windows are resizable.
 -   [[Keyboard|XaAES#Keyboard]] navigation in all lists:
     -   List is selected
-        -     
+        -
             open tree
 
-        -     
+        -
             collapse
 
         -   / : move the cursor
 
     -   List is not selected
-        -     
+        -
             scroll right
 
-        -     
+        -
             scroll left
 
         -   / : scroll up/down
@@ -1416,6 +1408,5 @@ XaAES defines some special events which can be handled by Programs.
 download
 --------
 
-Find the latest version on the [FreeMiNT
-downloads](/wiki/FreeMiNT_downloads "wikilink") page, or a daily cvs build
+Find the latest version on the [FreeMiNT downloads](/wiki/FreeMiNT_downloads "wikilink") page, or a daily cvs build
 available from [FreeMiNT.org](http://freemint.org/).

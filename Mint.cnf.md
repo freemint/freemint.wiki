@@ -6,18 +6,17 @@ layout: wiki
 
 This file contains a set of commands and variables that determines how
 FreeMiNT will behave when started. The file can be edited with a text
-editor. Have a look at the [mint.cnf example
-file.](mint.cnf_example_file. "wikilink") how it should look like.
+editor. Have a look at the [mint.cnf example file.](mint.cnf_example_file. "wikilink") how it should look like.
 
 ### Commands
 
-\#  
+\#
 This indicates a comment. Everything after a \# on a line is considered
 a comment and is ignored.
 
 <!-- -->
 
-alias  
+alias
 This command creates a "fake" drive, which in reality are folders on
 real drives. Example:
 
@@ -27,21 +26,21 @@ alias k: u:\c\mint
 
 This will create a drive K: which actually points to u:\\c\\mint
 
-cd  
+cd
 Change the current working directory. Example:
 
 ``` bash
 cd u:\
 ```
 
-echo  
+echo
 Print a string to the console. Example:
 
 ``` bash
 echo Starting system...
 ```
 
-exec  
+exec
 This command can execute programs while interpreting **mint.cnf**. All
 filesystem drivers are loaded at this point, so the progam to be
 executed can be located on any valid filesystem. However, GEM is not
@@ -56,14 +55,14 @@ exec c:\mint\bin\sh.ttp c:/mint/bin/fscheck.sh
 This command will run the \[\[shell\] sh.ttp which will execute the
 [shell-script](shell-script "wikilink") fscheck.sh.
 
-include  
+include
 Include another text file as a part of the **mint.cnf** file.
 
 ``` bash
 include u:\c\mint\config.cnf
 ```
 
-ren  
+ren
 This command is used to rename devices during boot. Example:
 
 ``` bash
@@ -72,10 +71,9 @@ ren u:\dev\modem2 u:\dev\ttyS1
 
 Be careful when doing this. Some programs might expect the devices to
 have their default names, and will not find the device if it has been
-renamed. It might be better to create a [symbolic
-link](symbolic_link "wikilink") to the device instead.
+renamed. It might be better to create a [symbolic link](symbolic_link "wikilink") to the device instead.
 
-sln  
+sln
 Create a symbolic link ([symlink](symlink "wikilink")) on the unified
 filesystem (**u:\\**) and the device filesystem (**u:\\dev**).
 
@@ -92,7 +90,7 @@ partitions with this command, as it will be done on each startup. Use
 the desktop or the [ln](ln "wikilink") shell command to create permanent
 symlinks on ordinary partitions.
 
-setenv  
+setenv
 Define an [environment variable](environment_variable "wikilink").
 Syntax:
 
@@ -102,26 +100,26 @@ setenv VARIABLENAME variable contents
 
 ### Configuration variables
 
-FDC\_HIDE\_B  
+FDC\_HIDE\_B
 Tells the MiNT to remove floppy drive B: from the system. It is useful
 on single floppy systems to get rid of "Insert disk B: into drive A:"
 messages from the AES. Default is NO.
 
 `FDC_HIDE_B=YES`
 
-FS\_CACHE\_SIZE  
+FS\_CACHE\_SIZE
 Specifies the size of [disk cache](disk_cache "wikilink") in kilobytes
 for the internal caching module. Default is 128.
 
 `FS_CACHE_SIZE=512`
 
-FS\_CACHE\_PERCENTAGE  
+FS\_CACHE\_PERCENTAGE
 Specifies the size of the disk cache (in percents) to be filled with
 linear reads. The default is 5.
 
 `FS_CACHE_PERCENTAGE=10`
 
-FS\_NEWFATFS  
+FS\_NEWFATFS
 Enables the new FAT filesystem driver for selected FAT filesystems. The
 old TOS FS will be used otherwise. The default depends on whether the
 TOSFS driver is compiled into the kernel or not. If it is, all drives
@@ -130,26 +128,26 @@ keyword has no effect. TOSFS is by default not compiled into the kernel.
 
 `FS_NEWFATFS=A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,V,W,X,Y,Z`
 
-FS\_UPDATE  
+FS\_UPDATE
 Set update time for system update daemon in seconds default is 5, it
 isn't recommended to use a value less than 4.
 
 `FS_UPDATE=10`
 
-FS\_VFAT  
+FS\_VFAT
 enables VFAT extension for selected drives. The VFAT extension is
 disabled by default. If you use both TOS and MiNT, better don't enable
 VFAT extension on your boot drive.
 
 `FS_VFAT=D,E,F,G`
 
-FS\_VFAT\_LCASE  
+FS\_VFAT\_LCASE
 YES tells the kernel to return lowercase filenames from VFAT directory
 searches. The default is NO.
 
 `FS_VFAT_LCASE=YES`
 
-FS\_WB\_ENABLE  
+FS\_WB\_ENABLE
 Enables writeback cache for selected drives. The writeback cache is
 disabled by default. Also, it does not have any effect for TOSFS drives.
 Enabling the writeback cache will greatly increase disk performance.
@@ -158,43 +156,43 @@ driver.
 
 `FS_WB_ENABLE=C,D,E,F`
 
-FS\_WRITE\_PROTECT  
+FS\_WRITE\_PROTECT
 Software write protection on filesystem level.
 
 `FS_WRITE_PROTECT=R,S`
 
-GEM  
+GEM
 If the MiNT is supposed to execute GEM, you should specify the full path
 and filename. You can also request MiNT to execute the TOS AES residing
 in ROM. **WARNING**: this is not recommended, you should use a GEM
 version instead, that is multitasking friendly. If your init program is
 not GEM, you should use INIT
 
-`GEM=u:/c/mint/xaaes/xaloader.prg`  
+`GEM=u:/c/mint/xaaes/xaloader.prg`
 `GEM=ROM`
 
-GEMDOS\_AUX  
+GEMDOS\_AUX
 Define output file for RS-232 devices. The argument must be a pathname.
 For best results, the convention u:/drive/pathname should be used for
 all specified pathname from now on.
 
 `GEMDOS_AUX=u:/c/mint/aux.out`
 
-GEMDOS\_CON  
+GEMDOS\_CON
 Define output file for console devices. The argument must be a pathname.
 For best results, the convention u:/drive/pathname should be used for
 all specified pathname from now on.
 
 `GEMDOS_CON=u:/c/mint/con.out`
 
-GEMDOS\_PRN  
+GEMDOS\_PRN
 Define output file for printer devices. The argument must be a pathname.
 For best results, the convention u:/drive/pathname should be used for
 all specified pathname from now on.
 
 `GEMDOS_PRN=u:/c/mint/prn.out`
 
-INIT  
+INIT
 If your init program is not GEM, you should use INIT. If you leave both
 commands commented out, the MiNT will attempt to execute a file called
 \`sh.tos' found in the system directory (the same where the mint.cnf
@@ -205,11 +203,11 @@ of all filesystems. *FreeMiNT 1.16.0 does this automatically.*
 
 `INIT=u:/c/mint/init.prg`
 
-KBD\_AT\_CAPS  
+KBD\_AT\_CAPS
 
 <!-- -->
 
-KERN\_BIOSBUF  
+KERN\_BIOSBUF
 Controls how BIOS I/O is performed. Normally, MiNT tries to buffer this
 to provide a (considerable) improvement in speed. However, some
 applications may get upset by this. KERN\_BIOSBUF=NO turns off all
@@ -217,7 +215,7 @@ buffering for maximum compatibility. The default is YES.
 
 `KERN_BIOSBUF=YES`
 
-KERN\_DEBUG\_DEVNO  
+KERN\_DEBUG\_DEVNO
 Defines the BIOS device number to which the info should be sent. Devno
 can be:
 
@@ -236,7 +234,7 @@ The default is the console.
 
 `KERN_DEBUG_DEVNO=2`
 
-KERN\_DEBUG\_LEVEL  
+KERN\_DEBUG\_LEVEL
 Controls output of global debugging information. The higher the level,
 the more stuff MiNT will spew about about what it's doing. The average
 user doesn't want to hear about this stuff, so the default is 1, i.e.
@@ -245,7 +243,7 @@ more: normal kernels do not contain so much debug information.
 
 `KERN_DEBUG_LEVEL=1`
 
-KERN\_MPFLAGS  
+KERN\_MPFLAGS
 Controls the memory protection behaviour. Its argument is a bitfield.
 Only the bit 0 is defined: 1 means, that more strict model of the
 protection should be enabled. Some programs may refuse to run, so the
@@ -253,14 +251,14 @@ default is 0.
 
 `KERN_MPFLAGS=1`
 
-KERN\_SECURITY\_LEVEL  
+KERN\_SECURITY\_LEVEL
 Enables the appropriate security level:
 
 -   0 - recommended for single user setups, like MultiTOS (default).
 -   1 - recommended for multiuser setups, like KGMD.
 -   2 - full protection, unsupported by software, thus discouraged.
 
-KERN\_SLICES  
+KERN\_SLICES
 Controls how long a process may run before being interrupted. The number
 means an amount of 20 ms time intervals. The default value (2) is
 usually best, but if you tend to run very processor intensive
@@ -272,7 +270,7 @@ benefit from setting 1 here.
 
 `KERN_SLICES=2`
 
-PROC\_MAXMEM  
+PROC\_MAXMEM
 Gives the maximum amount of memory that any process may use (in
 kilobytes). The default is to make this unlimited, but if you have a lot
 of memory and/or programs that grab more memory than they should, try
@@ -287,7 +285,7 @@ memory independently for each program.
 
 `PROC_MAXMEM=4096`
 
-TPA\_FASTLOAD  
+TPA\_FASTLOAD
 Forces fast loading (without zeroing all the memory) for all programs.
 This defines a default state, that can be modified later via appropriate
 kernel calls (use MiNT Setter utility to toggle it later when neessary,
@@ -296,7 +294,7 @@ from the program header will be used to decide (this is like TOS does).
 
 `TPA_FASTLOAD=YES`
 
-TPA\_INITIALMEM  
+TPA\_INITIALMEM
 Set maximum additional TPA size for new processes (in kilobytes). The
 default is 1024. Better keep it low (1024 is what we call low) if your
 machine has 4 MB RAM or less.

@@ -48,8 +48,7 @@ CVS Access
 ----------
 
 If you want to contribute to the FreeMiNT projects, you can submit
-patches for review and commit to the [FreeMiNT mailing
-list](/wiki/FreeMiNT_mailing_list "wikilink"). There you can also apply for
+patches for review and commit to the [FreeMiNT mailing list](/wiki/FreeMiNT_mailing_list "wikilink"). There you can also apply for
 CVS commit access if you intend to do longterm development. Read access
 (known as cloning of some other repositories) does not require any
 special authorisation.

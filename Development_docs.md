@@ -96,8 +96,7 @@ The structure of the MiNT Kernel ... (TODO: find and read docs)
 
 ### Kernel sourcetree
 
-FreeMiNT kernel sources are stored in a [CVS
-database](/wiki/CVS#FreeMiNT_CVS "wikilink").
+FreeMiNT kernel sources are stored in a [CVS database](/wiki/CVS#FreeMiNT_CVS "wikilink").
 
 Kernel modules
 --------------
@@ -214,6 +213,5 @@ Debugging
 
 -   [[Control debug facilities|Control_debug_facilities]].
 -   [[Debug logging|Debug_logging]].
--   [Debugging through Falcon's serial
-    port](/wiki/Debugging_through_Falcon's_serial_port "wikilink").
+-   [Debugging through Falcon's serial port](/wiki/Debugging_through_Falcon's_serial_port "wikilink").
 

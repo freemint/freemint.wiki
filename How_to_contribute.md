@@ -24,8 +24,7 @@ are "encoded" in a special format which is understood by tools
 Development
 -----------
 
-Before making any changes, be sure you have all [Development
-tools](/wiki/Development_tools "wikilink") correctly installed, for example by
+Before making any changes, be sure you have all [Development tools](/wiki/Development_tools "wikilink") correctly installed, for example by
 creating simple [Hello
 World](http://en.wikipedia.org/wiki/Hello_world_program) in C language.
 Also verify your text editor is able to handle LF line endings (TOS/DOS
@@ -42,8 +41,7 @@ The easiest way how to create a patch is to use
 [CVS](http://www.nongnu.org/cvs) built-in tools for this task.
 
 -   If you are going to make some changes for the first time, you need
-    to download current source code. Follow [CVS access
-    guide](/wiki/CVS#How_to_access_the_CVS "wikilink") to make a checkout.
+    to download current source code. Follow [CVS access guide](/wiki/CVS#How_to_access_the_CVS "wikilink") to make a checkout.
 
 <!-- -->
 
@@ -81,8 +79,7 @@ Making patches offline was typical for times before
 [EtherNAT](http://nature.atari.org/ethernat.html) or
 [EtherNEC](http://hardware.atari.org/ether/) got available for public.
 
--   Download source tarball. This can be done from [FreeMiNT
-    downloads](/wiki/FreeMiNT_downloads "wikilink") or manually do *cvs
+-   Download source tarball. This can be done from [FreeMiNT downloads](/wiki/FreeMiNT_downloads "wikilink") or manually do *cvs
     checkout* on another machine and transfer to development machine by
     standard ways.
 

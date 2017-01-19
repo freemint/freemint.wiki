@@ -6,8 +6,7 @@ tags:
  - Tools
 ---
 
-Make a keyboard translation table out of the given [source
-file](/wiki/Keyboard.tbl "wikilink"). The source file must consist of text
+Make a keyboard translation table out of the given [source file](/wiki/Keyboard.tbl "wikilink"). The source file must consist of text
 lines. A text line must either begin with a semicolon (;), or contain
 one of two directives:
 

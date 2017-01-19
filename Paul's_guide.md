@@ -6,8 +6,7 @@ layout: wiki
 
 Welcome to the FreeMiNT installation guide. The files for specific
 platforms are [listed here](#Specific_Installation_Files "wikilink") and
-those looking to use alternate AES should [look
-here](#Using_other_AES "wikilink"). For those of you wanting a change of
+those looking to use alternate AES should [look here](#Using_other_AES "wikilink"). For those of you wanting a change of
 pace or for development and testing purposes, you can get the latest
 [cvs kernel builds here](http://freemint.org/) (Note: if you are new to
 MiNT, they are considered Development Only, and therefore may not be
@@ -16,9 +15,9 @@ stable).
 System Requirements
 -------------------
 
-CPU : 68000, 68030, 68040 or 68060.  
-RAM : 4Mb is minimum, atleast 14Mb is recommended.  
-Disk space : 3Mb free on your boot partition. To install [[SpareMiNT|SpareMiNT]] or [EasyMiNT](http://atari.st-katharina-apotheke.de/) a free partition of atleast 244Mb is also required.  
+CPU : 68000, 68030, 68040 or 68060.
+RAM : 4Mb is minimum, atleast 14Mb is recommended.
+Disk space : 3Mb free on your boot partition. To install [[SpareMiNT|SpareMiNT]] or [EasyMiNT](http://atari.st-katharina-apotheke.de/) a free partition of atleast 244Mb is also required.
 
 ### Emulators and Setups
 
@@ -62,12 +61,11 @@ simpler AFROS style installation as used by ARAnyM.
 
 -   Note: some systems should supply a VDI and driver, specifically with
     custom graphics hardware
-      
+
     This can be fVDI or NVDI with a suitable screen driver for your
     hardware
 
-For more detailed information on see the [FreeMiNT User
-Manual](user_manual#Mint_Configuration "wikilink").
+For more detailed information on see the [FreeMiNT User Manual](user_manual#Mint_Configuration "wikilink").
 
 ### Quick Start Guide
 
@@ -89,15 +87,13 @@ kernel to the desktop using XaAES:
 -   C:\\mint\\1-17-cur\\xaaes\\moose.adi - the XaAES mouse driver with
     wheel support
 
-Scroll down to see a list of [Specific Installation
-Files](#Specific_Installation_Files "wikilink") for your supported
+Scroll down to see a list of [Specific Installation Files](#Specific_Installation_Files "wikilink") for your supported
 platform.
 
 Using other AES
 ---------------
 
-The FreeMiNT kernel can be used with [other AES
-replacements](other_AES_replacements "wikilink") apart from XaAES,
+The FreeMiNT kernel can be used with [other AES replacements](other_AES_replacements "wikilink") apart from XaAES,
 specifically the standard one contained in your platforms TOS ROM, but
 also the older N.AES and the newer MyAES.
 

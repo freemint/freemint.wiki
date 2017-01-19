@@ -10,8 +10,7 @@ FreeMiNT CVS
 The FreeMiNT CVS repository contains the following projects:
 
 -   **FreeMiNT/XaAES** - the kernel and AES.
-    -   [Disk and filesystem
-        tools](/wiki/Disk_and_filesystem_tools "wikilink")
+    -   [Disk and filesystem tools](/wiki/Disk_and_filesystem_tools "wikilink")
     -   [[TosWin2|TosWin2]]
     -   [[HypView|HypView]]
 -   **Libraries**
@@ -59,7 +58,7 @@ Now open a shell and type:
 export CVSROOT=:pserver:cvsanon@sparemint.org:/mint
  cvs login
 # (Logging in to cvsanon@sparemint.org)
-# CVS password: 
+# CVS password:
 ```
 
 Now type 'cvsanon' as password. If all is ok you get a prompt without

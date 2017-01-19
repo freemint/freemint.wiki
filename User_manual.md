@@ -103,8 +103,7 @@ Not all programs that does this are aware of the existence of memory
 protection, so you need to configure FreeMiNT to allow memory protection
 to be "bypassed" in certain circumstances.
 
-More about [Fine-tuning and troubleshooting memory
-protection](/wiki/Fine-tuning_and_troubleshooting_memory_protection "wikilink").
+More about [Fine-tuning and troubleshooting memory protection](/wiki/Fine-tuning_and_troubleshooting_memory_protection "wikilink").
 
 **Technical:** Memory protection is implemented using the MMU, which
 means that you need a 68030 or newer with MMU. 68000-based computers can
@@ -175,16 +174,13 @@ pressing the key next to the menu entry.
 4.  Execute AUTO PRGs: Normally set to **yes**. If set to **no**,
     FreeMiNT will not execute programs located after FreeMiNT itself in
     the autofolder.
-5.  Memory protection: If **yes** then [Memory
-    Protection](/wiki/Memory_Protection "wikilink") will be enabled
+5.  Memory protection: If **yes** then [Memory Protection](/wiki/Memory_Protection "wikilink") will be enabled
     (recommended).
 6.  Init step by step: If set to **yes**, booting will be paused after
     each step until you press a key. Useful when debugging the boot
     sequence.
-7.  Debug/trace level: Applies only to [debug
-    kernels](debug_kernels "wikilink"). Sets debug level.
-8.  Debug output dev.: Applies only to [debug
-    kernels](debug_kernels "wikilink"). Select debug output device.
+7.  Debug/trace level: Applies only to [debug kernels](debug_kernels "wikilink"). Sets debug level.
+8.  Debug output dev.: Applies only to [debug kernels](debug_kernels "wikilink"). Select debug output device.
 9.  Remember settings: If set to **yes**, the selections you've made in
     the boot menu will be saved to [mint.ini](mint.ini "wikilink").
 
@@ -200,17 +196,17 @@ in the [system folder](system_folder "wikilink"). These files are only
 read when the system starts, so for any changes to take effect the
 system must be restarted.
 
-**[mint.ini](mint.ini "wikilink")**  
+**[mint.ini](mint.ini "wikilink")**
 This file is automatically created by FreeMiNT, and contains the
 settings in the boot menu. It can be manually edited, but any comments
 will be deleted the next time FreeMiNT saves it's boot-settings.
 
-**[mint.cnf](mint.cnf "wikilink")**  
+**[mint.cnf](mint.cnf "wikilink")**
 This file contains a set of commands and variables that determines how
 FreeMiNT will behave when started. If you want to tune your system this
 file is where you start.
 
-**xaaes\\[xaaes.cnf](xaaes.cnf "wikilink")**  
+**xaaes\\[xaaes.cnf](xaaes.cnf "wikilink")**
 Similar to **mint.cnf**, this file contains settings relevant to
 [[XaAES|XaAES]].
 
@@ -243,8 +239,7 @@ utility. If you prefer a GEM-tool, [KeyEdit](http://atari.nvg.org/) can
 create, edit and install FreeMiNT keyboard tables.
 
 Since kernel 1-17-0, keyboard.tbl files for several different keyboard
-layouts (ready to use) can be found in the [FreeMiNT
-build](/wiki/FreeMiNT_downloads "wikilink").
+layouts (ready to use) can be found in the [FreeMiNT build](/wiki/FreeMiNT_downloads "wikilink").
 
 -   Read more about the [keytable file format](keyboard.tbl "wikilink").
 
@@ -253,8 +248,7 @@ Filesystems and filesystem drivers
 
 Filesystems are implemented as kernel modules. Filesystem kernel modules
 can be identified by the .xfs file extension. Usually you just have to
-place the filesystem kernel module into the [system
-folder](system_folder "wikilink") to enable support for an specific file
+place the filesystem kernel module into the [system folder](system_folder "wikilink") to enable support for an specific file
 system.
 
 Currently supported filesystems:
@@ -270,8 +264,7 @@ When you partition a hard drive for use with GEM, all partitions are
 usually set up with the [[FAT|FAT]] filesystem. If you want to
 use other filesystems, you have to do two things:
 
-1.  Copy the required filesystem driver to the [system
-    folder](system_folder "wikilink").
+1.  Copy the required filesystem driver to the [system folder](system_folder "wikilink").
 2.  Initialize at least one partition with the new filesystem.
 
 [[Case sensitivity|Case_sensitivity]]
@@ -306,12 +299,12 @@ option but it's much slower with accessing such drive.
 
 **Limits**
 
-`   maximum partition size`  
-`   FAT16                      : 2 GB`  
-`   FAT32                      : > 16 TB`  
-`   maximum file size          : 2 GB`  
-`   block size                 : 512 byte - 32 kb`  
-`   physical blocksize must be smaller or`  
+`   maximum partition size`
+`   FAT16                      : 2 GB`
+`   FAT32                      : > 16 TB`
+`   maximum file size          : 2 GB`
+`   block size                 : 512 byte - 32 kb`
+`   physical blocksize must be smaller or`
 `   equal to logical blocksize : yes`
 
 ### ext2
@@ -332,10 +325,10 @@ scripts. To use this filesystem perform the following steps:
 
 **Limits**
 
-`   maximum partition size     : > 16 TB`  
-`   maximum file size          : 2 GB`  
-`   block size                 : 1, 2, 4 kb`  
-`   physical blocksize must be smaller or`  
+`   maximum partition size     : > 16 TB`
+`   maximum file size          : 2 GB`
+`   block size                 : 1, 2, 4 kb`
+`   physical blocksize must be smaller or`
 `   equal to logical blocksize : yes`
 
 ### minix
@@ -356,10 +349,10 @@ made obsolete by *ext2*.
 
 **Limits**
 
-`   maximum partition size      : 2 GB`  
-`   maximum file size           : 2 GB`  
-`   block size                  : 1 kb`  
-`   physical blocksize must be smaller or`  
+`   maximum partition size      : 2 GB`
+`   maximum file size           : 2 GB`
+`   block size                  : 1 kb`
+`   physical blocksize must be smaller or`
 `   equal to logical blocksize  : yes`
 
 ### nfs
@@ -454,16 +447,14 @@ applications to use networking.
 
 ### XaAES
 
-[[XaAES|XaAES]] is a FreeMiNT [kernel
-module](kernel_module "wikilink") which replaces the AES. The
+[[XaAES|XaAES]] is a FreeMiNT [kernel module](kernel_module "wikilink") which replaces the AES. The
 documentation is available [[here|XaAES]].
 
 Time management
 ---------------
 
 FreeMiNT understands the concept of timezones and Daylight Saving Time
-(DST). These are optional features and is described in the [FreeMiNT
-time management](/wiki/FreeMiNT_time_management "wikilink") article.
+(DST). These are optional features and is described in the [FreeMiNT time management](/wiki/FreeMiNT_time_management "wikilink") article.
 
 Special considerations
 ----------------------

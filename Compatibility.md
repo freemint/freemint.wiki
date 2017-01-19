@@ -20,8 +20,7 @@ should be avoided. You can always boot to TOS when/if you need to run
 such programs.
 
 Another issue is applications that try to access memory belonging to the
-operating system or other applications. When [memory
-protection](memory_protection "wikilink") is enabled, these applications
+operating system or other applications. When [memory protection](memory_protection "wikilink") is enabled, these applications
 will be killed by the operating system. Many applications share data by
 accessing each other's memory, but if they don't declare this memory as
 shared, there will be problems. However, this can easily be avoided by
