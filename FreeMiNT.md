@@ -1,9 +1,3 @@
----
-title: FreeMiNT
-permalink: wiki/FreeMiNT/
-layout: wiki
----
-
 Important! New mailing list
 ---------------------------
 

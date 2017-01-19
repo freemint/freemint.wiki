@@ -1,11 +1,3 @@
----
-title: Programming Documentation
-permalink: wiki/Programming_Documentation/
-layout: wiki
-tags:
- - Coding
----
-
 -   [[Development docs|Development_docs]] - The FreeMiNT
     programming docs in the Wiki.
 -   [Programming

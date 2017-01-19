@@ -1,9 +1,3 @@
----
-title: Mkfatfs
-permalink: wiki/Mkfatfs/
-layout: wiki
-tags:
- - Tools
  - Filesystem
 ---
 

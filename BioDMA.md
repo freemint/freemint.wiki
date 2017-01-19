@@ -1,9 +1,3 @@
----
-title: BioDMA
-permalink: wiki/BioDMA/
-layout: wiki
----
-
 BIODMA.XIF (C) 1995-1999 by T. Lang
 
 <div align="center">

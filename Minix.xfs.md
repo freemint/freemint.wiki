@@ -1,11 +1,3 @@
----
-title: Minix.xfs
-permalink: wiki/Minix.xfs/
-layout: wiki
-tags:
- - Filesystem
----
-
 This is a full working *minix* filesystem driver for FreeMiNT. The
 complete project is copyrighted by the GNU Public License. It can read
 and write the actual *minix* version as implemented in Minix for

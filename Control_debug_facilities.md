@@ -1,9 +1,3 @@
----
-title: Control debug facilities
-permalink: wiki/Control_debug_facilities/
-layout: wiki
----
-
 From the ATARI you can control the debug output messages with the keys
 combination **CONTROL+ALT+F?**:
 

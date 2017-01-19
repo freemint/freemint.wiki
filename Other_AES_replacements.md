@@ -1,9 +1,3 @@
----
-title: Other AES replacements
-permalink: wiki/Other_AES_replacements/
-layout: wiki
----
-
 ### Using [MyAES](http://myaes.lutece.net/)
 
 To use [MyAES](http://myaes.lutece.net/) with the default settings and

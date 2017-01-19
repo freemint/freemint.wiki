@@ -1,9 +1,3 @@
----
-title: XaAES
-permalink: wiki/XaAES/
-layout: wiki
----
-
 Preface
 -------
 

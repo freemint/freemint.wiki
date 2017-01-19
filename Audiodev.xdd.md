@@ -1,11 +1,3 @@
----
-title: Audiodev.xdd
-permalink: wiki/Audiodev.xdd/
-layout: wiki
-tags:
- - Hardware drivers
----
-
 Here is a (working) /dev/audio for ALL (well, don't know if it works on
 falcons -- I don't have one to test it on) Ataris running Mint. It
 supports:

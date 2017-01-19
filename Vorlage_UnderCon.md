@@ -1,9 +1,3 @@
----
-title: Vorlage:UnderCon
-permalink: wiki/Vorlage:UnderCon/
-layout: wiki
----
-
 <table>
 <tbody>
 <tr class="odd">

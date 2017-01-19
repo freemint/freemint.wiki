@@ -1,9 +1,3 @@
----
-title: FreeMiNT 1.17.0 release
-permalink: wiki/FreeMiNT_1.17.0_release/
-layout: wiki
----
-
 <div align="center">
 **FreeMiNT 1.17.0 release**  
 **Dedicated to the memory of Frank Naumann**

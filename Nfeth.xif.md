@@ -1,9 +1,3 @@
----
-title: Nfeth.xif
-permalink: wiki/Nfeth.xif/
-layout: wiki
----
-
 The MiNT-Net xif driver for Native Features "ETHERNET" interface. This
 manual is very basic. There is a much more comprehensive manual at the
 [aranym wiki](http://wiki.aranym.org/manual#networking).

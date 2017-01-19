@@ -1,9 +1,3 @@
----
-title: Ragnars-playground
-permalink: wiki/Ragnars-playground/
-layout: wiki
----
-
 a test to add some style atributes in &lt;src
 lang="xxx"&gt;asdf&lt;/source&gt;
 

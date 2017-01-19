@@ -1,9 +1,3 @@
----
-title: FreeMiNT 1.16.0 readme
-permalink: wiki/FreeMiNT_1.16.0_readme/
-layout: wiki
----
-
 <div align="center">
 **FreeMiNT 1.16.0 beta release**
 

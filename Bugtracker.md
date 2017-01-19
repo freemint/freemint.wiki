@@ -1,9 +1,3 @@
----
-title: Bugtracker
-permalink: wiki/Bugtracker/
-layout: wiki
----
-
 *(Missing: Proper guidelines on the use of the bugtracker. -Jo Even)*
 
 In short:

@@ -1,9 +1,3 @@
----
-title: Buffer cache
-permalink: wiki/Buffer_cache/
-layout: wiki
----
-
 FreeMiNT's buffer cache
 -----------------------
 

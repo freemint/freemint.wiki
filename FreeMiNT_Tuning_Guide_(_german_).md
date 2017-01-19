@@ -1,9 +1,3 @@
----
-title: FreeMiNT Tuning Guide ( german )
-permalink: wiki/FreeMiNT_Tuning_Guide_(_german_)/
-layout: wiki
----
-
 Hier ein paar Tips wie man eine bessere Systemperformance erreichen
 kann.
 

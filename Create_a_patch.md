@@ -1,9 +1,3 @@
----
-title: Create a patch
-permalink: wiki/Create_a_patch/
-layout: wiki
----
-
 *(From the mailing list. Posting by Vincent Riviére.)*
 
 1. Write a short and precise CVS description for your change.

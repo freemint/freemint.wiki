@@ -1,9 +1,3 @@
----
-title: FVDI
-permalink: wiki/FVDI/
-layout: wiki
----
-
 Fenix/Free/Fast VDI maintained by Johan Klockars. Used mainly on
 [[ARAnyM|ARAnyM]] where it provides accelerated blitting and
 other features.

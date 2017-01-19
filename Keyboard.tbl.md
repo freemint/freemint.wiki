@@ -1,9 +1,3 @@
----
-title: Keyboard.tbl
-permalink: wiki/Keyboard.tbl/
-layout: wiki
----
-
 The format of the keyboard.tbl file was originally defined by Atari when
 they released MultiTOS. The current format is an extension of this.
 

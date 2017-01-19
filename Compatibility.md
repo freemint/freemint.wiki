@@ -1,9 +1,3 @@
----
-title: Compatibility
-permalink: wiki/Compatibility/
-layout: wiki
----
-
 FreeMiNT is in general very compatible with TOS, but some applications
 cause problems. FreeMiNT is a multitasking operating system and when
 several applications run concurrently, they must share system resources

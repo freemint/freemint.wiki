@@ -1,9 +1,3 @@
----
-title: Screenshots
-permalink: wiki/Screenshots/
-layout: wiki
----
-
 Do you have any cool screenshots showing off FreeMiNT in some way?
 Please upload them here, or [mail them to me](mailto:joska@online.no)
 and I will publish them here.

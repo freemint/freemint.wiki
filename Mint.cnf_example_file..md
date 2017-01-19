@@ -1,9 +1,3 @@
----
-title: Mint.cnf example file.
-permalink: wiki/Mint.cnf_example_file./
-layout: wiki
----
-
 ``` xorg_conf
 # ---------------- FreeMiNT configuration file --------------------- 
 #

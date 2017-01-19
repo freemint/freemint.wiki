@@ -1,9 +1,3 @@
----
-title: Allocate Disk Space
-permalink: wiki/Allocate_Disk_Space/
-layout: wiki
----
-
 Keeping Boot Partition
 ----------------------
 

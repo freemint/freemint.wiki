@@ -1,9 +1,3 @@
----
-title: Fine-tuning and troubleshooting memory protection
-permalink: wiki/Fine-tuning_and_troubleshooting_memory_protection/
-layout: wiki
----
-
 FreeMiNT implements the memory protection in a way that allows some user
 tuning. The way the program's memory space can be protected is encoded
 in the program's binary file header. Using programs like the Thing

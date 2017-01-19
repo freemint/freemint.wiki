@@ -1,9 +1,3 @@
----
-title: Other projects
-permalink: wiki/Other_projects/
-layout: wiki
----
-
 fVDI CVS
 ========
 

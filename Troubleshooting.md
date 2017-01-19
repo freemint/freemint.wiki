@@ -1,9 +1,3 @@
----
-title: Troubleshooting
-permalink: wiki/Troubleshooting/
-layout: wiki
----
-
 If you encounter a FreeMiNT/XaAES related problem and find a solution to
 it, please document it in this guide.
 

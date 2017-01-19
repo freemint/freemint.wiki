@@ -1,9 +1,3 @@
----
-title: Preparing for Installation
-permalink: wiki/Preparing_for_Installation/
-layout: wiki
----
-
 Hardware Considerations
 -----------------------
 

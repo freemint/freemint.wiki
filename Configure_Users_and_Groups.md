@@ -1,9 +1,3 @@
----
-title: Configure Users and Groups
-permalink: wiki/Configure_Users_and_Groups/
-layout: wiki
----
-
 (should reuse material from current guide where possible)
 
 About Users and Groups

@@ -1,9 +1,3 @@
----
-title: Environment variable
-permalink: wiki/Environment_variable/
-layout: wiki
----
-
 *Explanation of environment variables here*
 
 ### Environment variables set by the kernel

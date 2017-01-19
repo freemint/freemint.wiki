@@ -1,9 +1,3 @@
----
-title: Memory Protection
-permalink: wiki/Memory_Protection/
-layout: wiki
----
-
 <div style="background-color:yellow; border:2px solid black; font-weight:bold; padding:2px; width:55%; margin:left; text-align:center; float:right;" width="25%">
 This is an edit of mp.txt and mp\_list.txt . It's not an independent
 file in freemint's doc directory

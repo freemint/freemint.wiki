@@ -1,9 +1,3 @@
----
-title: EasyMiNT
-permalink: wiki/EasyMiNT/
-layout: wiki
----
-
 EasyMiNT is a GEM based installer for MiNT/Sparemint. With EasyMiNT
 you're only a few mouse clicks away from a real MiNT system. EasyMiNT is
 for the beginner, who doesn't want to edit scripts or use cryptic

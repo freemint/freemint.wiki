@@ -1,9 +1,3 @@
----
-title: Ethernat.xif
-permalink: wiki/Ethernat.xif/
-layout: wiki
----
-
 To install the EtherNat driver for MiNTNet, copy the file called
 "ethernat.xif" to your MINT-directory and then create a file in the root
 of your boot drive called "ethernat.inf". Then edit "ethernat.inf" so

@@ -1,9 +1,3 @@
----
-title: NetUSBee
-permalink: wiki/NetUSBee/
-layout: wiki
----
-
 This driver has serious reliability issues. In case any other developer
 wants to continue the work on this here is a summary of what I found
 out:

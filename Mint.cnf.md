@@ -1,9 +1,3 @@
----
-title: Mint.cnf
-permalink: wiki/Mint.cnf/
-layout: wiki
----
-
 This file contains a set of commands and variables that determines how
 FreeMiNT will behave when started. The file can be edited with a text
 editor. Have a look at the [[mint.cnf example file.|mint.cnf_example_file.]] how it should look like.

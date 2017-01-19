@@ -1,9 +1,3 @@
----
-title: Installing FreeMiNT by hand
-permalink: wiki/Installing_FreeMiNT_by_hand/
-layout: wiki
----
-
 This page needs to be created! A starting point would be
 [[this|Paul's_guide]] guide written by Paul Wratt.
 

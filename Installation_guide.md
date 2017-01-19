@@ -1,9 +1,3 @@
----
-title: Installation guide
-permalink: wiki/Installation_guide/
-layout: wiki
----
-
 Welcome to the FreeMiNT installation guide.
 
 System Requirements

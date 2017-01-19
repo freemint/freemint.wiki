@@ -1,19 +1,10 @@
----
-title: Ssystem
-permalink: wiki/Ssystem/
-layout: wiki
-tags:
- - Coding
- - New MiNT system calls
----
-
 ### Ssystem()
 
 **LONG Ssystem( *mode*, *arg1*, *arg2*)**
 
-''' WORD *mode*;  
-LONG *arg1*;  
-LONG *arg2*;  
+''' WORD *mode*;
+LONG *arg1*;
+LONG *arg2*;
 '''
 
 <table>

@@ -1,9 +1,3 @@
----
-title: RPM FAQ
-permalink: wiki/RPM_FAQ/
-layout: wiki
----
-
 Please try to find answers to your questions regarding the Redhat
 Package Manager rpm in this file before you ask on the MiNT mailing
 lists or inquire at the Sparemint maintainers. It is probably wise to

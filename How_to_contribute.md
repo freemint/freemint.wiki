@@ -1,9 +1,3 @@
----
-title: How to contribute
-permalink: wiki/How_to_contribute/
-layout: wiki
----
-
 Introduction
 ------------
 

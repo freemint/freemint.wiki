@@ -1,9 +1,3 @@
----
-title: CVS repository
-permalink: wiki/CVS_repository/
-layout: wiki
----
-
 FreeMiNT Repository
 -------------------
 

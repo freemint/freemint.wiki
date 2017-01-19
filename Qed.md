@@ -1,9 +1,3 @@
----
-title: Qed
-permalink: wiki/Qed/
-layout: wiki
----
-
 qed is a text editor for all Atari computers that profits from features
 of the graphical user interface GEM like dropdown menus, dialog boxes
 and windows. For the benefit of skilled users care had been taken that

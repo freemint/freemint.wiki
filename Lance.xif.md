@@ -1,9 +1,3 @@
----
-title: Lance.xif
-permalink: wiki/Lance.xif/
-layout: wiki
----
-
 The driver is based on dummyeth from Kay Roemer, the LANCE code is
 loosely based on the code of the TUW software and the TUM software. Most
 of the code had to be rewritten for the use with mintnet, so the actual

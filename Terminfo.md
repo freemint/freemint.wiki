@@ -1,9 +1,3 @@
----
-title: Terminfo
-permalink: wiki/Terminfo/
-layout: wiki
----
-
 The included file \`twterm.src' contains the terminal description for
 the toswin terminal emulations tw52 and tw100. To disable color support
 you must currently manually set your $TERM to \`tw52-m' and \`tw100-m'

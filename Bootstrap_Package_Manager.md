@@ -1,9 +1,3 @@
----
-title: Bootstrap Package Manager
-permalink: wiki/Bootstrap_Package_Manager/
-layout: wiki
----
-
 What is RedHat Package Manager
 ------------------------------
 

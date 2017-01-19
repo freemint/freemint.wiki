@@ -1,9 +1,3 @@
----
-title: NEWFATFS
-permalink: wiki/NEWFATFS/
-layout: wiki
----
-
 FreeMiNT's real FAT XFS
 -----------------------
 

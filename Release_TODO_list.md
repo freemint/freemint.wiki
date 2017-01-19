@@ -1,9 +1,3 @@
----
-title: Release TODO list
-permalink: wiki/Release_TODO_list/
-layout: wiki
----
-
 This page lists the tasks to be considered for the next FreeMiNT /
 MiNTLib release.
 

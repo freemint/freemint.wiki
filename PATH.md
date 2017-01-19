@@ -1,9 +1,3 @@
----
-title: PATH
-permalink: wiki/PATH/
-layout: wiki
----
-
 The environment variable **$PATH** contains the full path to the
 location where the binarys are kept. It can contain more than one path,
 sperated by a colon ( : ). A regular users $PATH should look something

@@ -1,9 +1,3 @@
----
-title: Scsilink.xif
-permalink: wiki/Scsilink.xif/
-layout: wiki
----
-
 This is a driver for MintNet that supports the Daynaport SCSI/Link (a
 SCSI-to-Ethernet device).
 

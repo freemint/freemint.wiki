@@ -1,11 +1,3 @@
----
-title: Minttool.zip
-permalink: wiki/Minttool.zip/
-layout: wiki
-tags:
- - Tools
----
-
 This archive contains some useful tools that will be installed by the
 FreeMiNT installer if present. Unpack it to the root of your bootdrive.
 

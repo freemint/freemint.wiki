@@ -1,11 +1,3 @@
----
-title: ARGV
-permalink: wiki/ARGV/
-layout: wiki
-tags:
- - Coding
----
-
 GEMDOS Extended Argument (ARGV) Specification
 ---------------------------------------------
 
@@ -175,11 +167,11 @@ the child.
 * ================================================================
 * 890910 kbad
 */
- 
+
 long Malloc( long nbytes );
 long Pexec( short mode, char *filename, char *tail, char *env );
 long Mfree( void *address );
- 
+
 /* Return the total length of the characters and null terminators in
  *   an array of strings.
  * `strings' is an array of pointers to strings, with a null pointer

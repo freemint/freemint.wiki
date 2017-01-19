@@ -1,17 +1,8 @@
----
-title: Suptime
-permalink: wiki/Suptime/
-layout: wiki
-tags:
- - Coding
- - New MiNT system calls
----
-
 ### Suptime()
 
 **LONG Suptime( *uptime*, *loadaverage* )**
 
-**LONG *\*uptime*;  
+**LONG *\*uptime*;
 LONG *\*loadaverage*;**
 
 <table>

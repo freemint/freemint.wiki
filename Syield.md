@@ -1,12 +1,3 @@
----
-title: Syield
-permalink: wiki/Syield/
-layout: wiki
-tags:
- - Coding
- - New MiNT system calls
----
-
 ### Syield()
 
 **VOID Syield( VOID )**

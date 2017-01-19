@@ -1,9 +1,3 @@
----
-title: Before You Begin
-permalink: wiki/Before_You_Begin/
-layout: wiki
----
-
 Install FreeMiNT
 ----------------
 

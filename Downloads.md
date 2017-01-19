@@ -1,9 +1,3 @@
----
-title: Downloads
-permalink: wiki/Downloads/
-layout: wiki
----
-
 *(I suggest to remove all references to SpareMiNT and other distros from
 this page. SpareMiNT has it's own pages, and other distros are not
 really a part of SpareMiNT and should not be documented here. References

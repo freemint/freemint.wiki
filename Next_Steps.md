@@ -1,9 +1,3 @@
----
-title: Next Steps
-permalink: wiki/Next_Steps/
-layout: wiki
----
-
 Changing Your Password
 ----------------------
 

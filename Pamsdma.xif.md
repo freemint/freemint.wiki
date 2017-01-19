@@ -1,9 +1,3 @@
----
-title: Pamsdma.xif
-permalink: wiki/Pamsdma.xif/
-layout: wiki
----
-
 There are some important things to know, so READ THIS BEFORE USING:
 
 -   Starting and stopping the DMA adaptor with ifconfig up or down

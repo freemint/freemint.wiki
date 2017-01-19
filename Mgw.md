@@ -1,11 +1,3 @@
----
-title: Mgw
-permalink: wiki/Mgw/
-layout: wiki
-tags:
- - Tools
----
-
 Draconis is an emulation layer for MiNTnet to use the Draconis Clients
 under FreeMiNT/MiNT-Net.
 
@@ -18,5 +10,5 @@ Installation
 ``` bash
 # start Draconis to MiNT-Net gateway
 exec c:\multitos\mgw.prg
-echo 
+echo
 ```

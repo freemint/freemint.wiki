@@ -1,9 +1,3 @@
----
-title: SpareMiNT packages
-permalink: wiki/SpareMiNT_packages/
-layout: wiki
----
-
 The SpareMiNT packages are MiNT specific RPM distribution based on the
 equivalent named SRPM sources, both of which use the RPM Package Manager
 for package distribution and management. The original SRPM's where based

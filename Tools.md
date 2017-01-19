@@ -1,11 +1,3 @@
----
-title: Tools
-permalink: wiki/Tools/
-layout: wiki
-tags:
- - Tools
----
-
 Some useful tools are included in the FreeMiNT archive.
 
 -   [[TosWin2|TosWin2]] - terminal emulator and console. You

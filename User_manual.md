@@ -1,9 +1,3 @@
----
-title: User manual
-permalink: wiki/User_manual/
-layout: wiki
----
-
 What is FreeMiNT?
 -----------------
 

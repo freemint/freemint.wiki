@@ -1,12 +1,3 @@
----
-title: Sync
-permalink: wiki/Sync/
-layout: wiki
-tags:
- - Coding
- - New MiNT system calls
----
-
 ### Sync()
 
 **LONG Sync(VOID)**
@@ -18,10 +9,10 @@ tags:
 |                  |                                                                                      |
 | **Availability** | This function is available under all **MiNT** versions integrated with **MultiTOS**. |
 |                  |                                                                                      |
-| **Binding**      | ``` asm                                                                              
-  move.w  #$0150,-(sp)                                                                  
-  trap    #1                                                                            
-  addq.l  #2,sp                                                                         
+| **Binding**      | ``` asm
+  move.w  #$0150,-(sp)
+  trap    #1
+  addq.l  #2,sp
   ```                                                                                   |
 |                  |                                                                                      |
 | **Return Value** | **Sync()** always returns **E\_OK**                                                  |

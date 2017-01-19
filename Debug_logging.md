@@ -1,9 +1,3 @@
----
-title: Debug logging
-permalink: wiki/Debug_logging/
-layout: wiki
----
-
 There are several ways for printing debug messages. Logging depends on
 kernel debug level, compile time switches and the kind of kernel module
 which you are developing.

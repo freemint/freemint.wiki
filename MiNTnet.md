@@ -1,9 +1,3 @@
----
-title: MiNTnet
-permalink: wiki/MiNTnet/
-layout: wiki
----
-
 In order to use the MiNT networking (*MiNTnet*) tools, you will need to
 connect direct to the internet, or through a network that connects to
 the internet, which includes an ADSL Router. Mostly this is now down

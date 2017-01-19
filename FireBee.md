@@ -1,11 +1,3 @@
----
-title: FireBee
-permalink: wiki/FireBee/
-layout: wiki
-tags:
- - Platforms
----
-
 FreeMiNT 1.18 is working on the FireBee :)
 
 -   Runs under FireTOS and EmuTOS.

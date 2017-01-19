@@ -1,17 +1,8 @@
----
-title: Psetauid
-permalink: wiki/Psetauid/
-layout: wiki
-tags:
- - Coding
- - New MiNT system calls
----
-
 ### Psetauid()
 
 **LONG Psetauid(*auid*)**
 
-**WORD *auid*;  
+**WORD *auid*;
 **
 
 |                  | **Psetauid()** sets the audit user *id* for the calling process.                                                                                                                                                                                    |
@@ -23,11 +14,11 @@ tags:
 |                  |                                                                                                                                                                                                                                                     |
 | **Parameters**   | *auid* specifies the new audit user id for the calling process.                                                                                                                                                                                     |
 |                  |                                                                                                                                                                                                                                                     |
-| **Binding**      | ``` asm                                                                                                                                                                                                                                             
-   move.w auid,-(sp)                                                                                                                                                                                                                                   
-   move.w #$0146,-(sp)                                                                                                                                                                                                                                 
-   trap   #1                                                                                                                                                                                                                                           
-   addq.l #4,sp                                                                                                                                                                                                                                        
+| **Binding**      | ``` asm
+   move.w auid,-(sp)
+   move.w #$0146,-(sp)
+   trap   #1
+   addq.l #4,sp
   ```                                                                                                                                                                                                                                                  |
 |                  |                                                                                                                                                                                                                                                     |
 | **Return Value** | **Psetauid()** returns new *auid* on success or a negative GEMDOS error code otherwise.                                                                                                                                                             |

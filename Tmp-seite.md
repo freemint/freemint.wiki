@@ -1,12 +1,3 @@
----
-title: Tmp-seite
-permalink: wiki/Tmp-seite/
-layout: wiki
-tags:
- - Coding
- - New MiNT system calls
----
-
 Introduction
 ------------
 
@@ -53,7 +44,7 @@ The following devices are available by default in
 <span style="font-family: Fixedsys,Courier,monospace; font-size: 1.2em; color:#505050;">U:\\DEV</span>
 (additional device drivers may be installed by applications):
 
-  
+
 **CENTR** - the Centronics (parallel) printer port
 
 **MODEM1** - the RS232 serial port
@@ -619,17 +610,17 @@ all members of the process group of the process making the Pkill call.
 This includes, of course, the process itself. If pid &lt; 0, the signal
 is sent to all members of process group (-pid).
 
-**Returns:**  
+**Returns:**
 \*0 - for successful sending of the signal (Note that if the current
 process is a recipient of the signal, and the signal proves to be fatal,
-then Pkill will never return.)  
-\*ERANGE - if "sig" is less than 0 or greater than 31  
+then Pkill will never return.)
+\*ERANGE - if "sig" is less than 0 or greater than 31
 \*EFILNF - if pid &gt; 0 and the indicated process has terminated or
 does not exist, or if pid &lt; 0 and there are no processes in the given
-process group  
+process group
 \*EACCDN - if the sending process is not authorized to send signals to
 the specified receiving process or group (for example, they belong to
-different users)  
+different users)
 
 ``` c
 #define SIG_DFL (0L)
@@ -682,13 +673,13 @@ are ignored by the parent are also ignored by the child after a Pexec
 call; signals that were being caught for handling in a function are
 reset in the child to the default behavior.
 
-**Returns:**  
+**Returns:**
 \*The old value of handler on success.
 
 -   ERANGE if sig &lt; 1 or sig &gt; 31
 -   EACCDN if sig cannot be caught by the user (i.e. SIGKILL or SIGSTOP)
 
-Bugs:  
+Bugs:
 Signal handling can be nested only a small (around 3) number of times,
 i.e. if 4 signals are delivered to a process, and the process has
 established handlers for all 4, and none of the handlers has returned or
@@ -711,11 +702,11 @@ Blocked signals remain blocked across Pfork and Pvfork calls. For Pexec
 calls, children always start out with an empty set of blocked signals,
 regardless of which signals are blocked in the parent.
 
-**Returns:**  
+**Returns:**
 \*The old set of blocked signals (i.e. the set as it was before amask
 was added to it).
 
-NOTE:  
+NOTE:
 Certain signals (SIGKILL, SIGSTOP, SIGCONT) cannot be blocked; if the
 corresponding bits are set in amask, the kernel will clear them but will
 not report an error.
@@ -733,10 +724,10 @@ delivery if bit (1L &lt;&lt; n) is set in mask. Note that certain
 signals cannot be blocked, and if the corresponding bits are set in the
 mask the kernel will clear them.
 
-**Returns:**  
+**Returns:**
 \*The old set of blocked signals.
 
-Usage:  
+Usage:
 Typically, Psigblock and Psigsetmask are used together to temporarily
 block signals, e.g.:
 
@@ -755,7 +746,7 @@ Give an indication of what signals are pending (i.e. have been sent to
 the process but not yet delivered, probably because they are blocked
 from delivery).
 
-**Returns:**  
+**Returns:**
 \*A 32 bit unsigned long representing the set of signals that are
 pending. Signal n is pending if bit (1L &lt;&lt; n) is set in the
 returned value.
@@ -772,7 +763,7 @@ program). It cleans up the signal delivery stack and unblocks the signal
 that was being delivered. Calling Psigreturn when no signal is being
 delivered is harmless.
 
-Bugs:  
+Bugs:
 Calling Psigreturn from a signal handler, and then actually returning
 from that handler, is likely to produce extremely unpleasant results.
 Don't do it.
@@ -827,7 +818,7 @@ new signal handling behavior, as follows:
 If "oact" is non-zero, then the old signal handling behavior is copied
 into "oact" and returned.
 
-**Returns:**  
+**Returns:**
 \*0 on success
 
 -   ERANGE if sig &lt; 1 or sig &gt; 31
@@ -856,10 +847,10 @@ Talarm( LONG s )
 ```
 
 If s &gt; 0, schedule a SIGALRM signal to occur in s seconds. This alarm
-will replace any previously scheduled alarm.  
-If s = 0, cancel any previously scheduled alarm.  
-If s &lt; 0, inquire about a scheduled alarm but do not change it.  
-**Returns:**  
+will replace any previously scheduled alarm.
+If s = 0, cancel any previously scheduled alarm.
+If s &lt; 0, inquire about a scheduled alarm but do not change it.
+**Returns:**
 If an alarm was previously scheduled, returns the number of seconds
 remaining until that previously scheduled alarm. Otherwise, returns 0.
 
@@ -889,16 +880,16 @@ file handle and thus have access to the "server" side of the FIFO.
 
 The bits in the "flags" argument to Fcreate have the following meanings:
 
-0x01  
+0x01
 Make the FIFO unidirectional (server can write, clients can read).
 
-0x02  
+0x02
 Cause reads to return EOF if no other processes are writing, and writes
 to raise the SIGPIPE signal if no other processes are reading. The
 default action (if this flag is not given) is to block waiting for reads
 and writes.
 
-0x04  
+0x04
 Make the FIFO a pseudo-tty; to client processes, the FIFO will act just
 like a terminal with the server "typing" the characters; for example, if
 the server writes a control-C, SIGINT will be sent to clients. Data can
@@ -909,7 +900,7 @@ code) to be returned by Bconin() calls on the client side of the FIFO.
 The 'extra' 3 bytes of the longword could also be used for other out of
 band data.
 
-0x20  
+0x20
 Make the FIFO support Unix style "read" semantics; i.e. Fread() will
 return as soon as any bytes are available on the FIFO, and will return
 the number of bytes read. If this flag is clear, then Fread() will not
@@ -1347,7 +1338,7 @@ should obey the following rules:
 MiNT extensions to GEMDOS calls
 -------------------------------
 
-Fsfirst()/Fsnext()  
+Fsfirst()/Fsnext()
 MiNT domain processes (see the Pdomain()) man page) get lower case
 filenames from Fsfirst() or Fsnext() on a TOS filesystem. This is
 because most programs end up converting them to lowercase anyway, to be
@@ -1356,17 +1347,17 @@ handle it, because some filesystems (e.g. the minix one) are case
 sensitive! If you really, truly, prefer uppercase filenames, run in the
 TOS domain.
 
-Fopen()/Fread()/Fwrite()/Flock()  
+Fopen()/Fread()/Fwrite()/Flock()
 MiNT implements the Atari file locking protocol, as described in the
 document "GEMDOS File and Record Locking Specification". If no \_FLK
 cookie is installed when MINT.PRG is run, one will be created.
 
-Pexec(100, name, cmdline, environment)  
+Pexec(100, name, cmdline, environment)
 Similar to Pexec(0, ...), except the calling program does not wait for
 the child to finish. Returns a negative error code, or the (positive)
 process ID of the child.
 
-Pexec(104, name, basepage, 0L)  
+Pexec(104, name, basepage, 0L)
 Similar to Pexec(4, ...); starts executing a basepage previously set up
 by Pexec() mode 3, 5, or 7. The caller does not wait for the child to
 finish. Returns a negative error code, or the process ID of the child.
@@ -1375,7 +1366,7 @@ child and the parent (indeed, the child shares all memory owned by the
 parent). \\name\\ is a pointer to a string to be used to supply a name
 for the new process; if it is NULL, then the parent's name is used.
 
-Pexec(106, name, basepage, 0L)  
+Pexec(106, name, basepage, 0L)
 Similar to Pexec(104,...) except that the child's environment and
 basepage are \\not\\ owned by the parent; nor does the child share any
 memory allocated to the parent. Thus, when the child terminates, its
@@ -1383,7 +1374,7 @@ memory will be freed. A program loaded with mode 3 and then started with
 mode 106 behaves just like one loaded and started with mode 100. In the
 same way, mode 3 followed by mode 6 is just like mode 0.
 
-Pexec(200, name, cmdline, environment)  
+Pexec(200, name, cmdline, environment)
 As with Pexec(0,...) and Pexec(100,...) this runs a program. However,
 with this variant the caller is completely replaced with the executing
 program. The process retains its process ID and most other attributes,
@@ -1399,64 +1390,64 @@ New MiNT calls
 This list shows the name, return type, and argument types of the new
 MiNT system calls, and the corresponding function number for Trap \#1.
 You can find some description at the bottom in its category. word
-Syield() \[ 0x0ff \]  
-word Fpipe( word \*ptr ) \[ 0x100 \]  
-word Fcntl( word f, long arg, word cmd) \[ 0x104 \]  
-long Finstat( word f ) \[ 0x105 \]  
-long Foutstat( word f ) \[ 0x106 \]  
-long Fgetchar(word f, word mode) \[ 0x107 \]  
-long Fputchar( word f, long c, word mode ) \[ 0x108 \]  
-long Pwait() \[ 0x109 \]  
-word Pnice( word delta ) \[ 0x10a \]  
-word Pgetpid() \[ 0x10b \]  
-word Pgetppid() \[ 0x10c \]  
-word Pgetpgrp() \[ 0x10d \]  
-word Psetpgrp(pid, newgrp) \[ 0x10e \]  
-word Pgetuid() \[ 0x10f \]  
-word Psetuid( word id ) \[ 0x110 \]  
-word Pkill( word pid, word sig ) \[ 0x111 \]  
-long Psignal(word sig, long handler) \[ 0x112 \]  
-word Pvfork() \[ 0x113 \]  
-word Pgetgid() \[ 0x114 \]  
-word Psetgid(word id) \[ 0x115 \]  
-long Psigblock(long mask) \[ 0x116 \]  
-long Psigsetmask(long mask) \[ 0x117 \]  
-long Pusrval(long arg) \[ 0x118 \]  
-word Pdomain(word newdom) \[ 0x119 \]  
-void Psigreturn() \[ 0x11a \]  
-long Pfork() \[ 0x11b \]  
-long Pwait3(word flag, long \*rusage) \[ 0x11c \]  
+Syield() \[ 0x0ff \]
+word Fpipe( word \*ptr ) \[ 0x100 \]
+word Fcntl( word f, long arg, word cmd) \[ 0x104 \]
+long Finstat( word f ) \[ 0x105 \]
+long Foutstat( word f ) \[ 0x106 \]
+long Fgetchar(word f, word mode) \[ 0x107 \]
+long Fputchar( word f, long c, word mode ) \[ 0x108 \]
+long Pwait() \[ 0x109 \]
+word Pnice( word delta ) \[ 0x10a \]
+word Pgetpid() \[ 0x10b \]
+word Pgetppid() \[ 0x10c \]
+word Pgetpgrp() \[ 0x10d \]
+word Psetpgrp(pid, newgrp) \[ 0x10e \]
+word Pgetuid() \[ 0x10f \]
+word Psetuid( word id ) \[ 0x110 \]
+word Pkill( word pid, word sig ) \[ 0x111 \]
+long Psignal(word sig, long handler) \[ 0x112 \]
+word Pvfork() \[ 0x113 \]
+word Pgetgid() \[ 0x114 \]
+word Psetgid(word id) \[ 0x115 \]
+long Psigblock(long mask) \[ 0x116 \]
+long Psigsetmask(long mask) \[ 0x117 \]
+long Pusrval(long arg) \[ 0x118 \]
+word Pdomain(word newdom) \[ 0x119 \]
+void Psigreturn() \[ 0x11a \]
+long Pfork() \[ 0x11b \]
+long Pwait3(word flag, long \*rusage) \[ 0x11c \]
 word Fselect( word timeout, long \*rfds, long \*wfds, long \*xfds )\[
-0x11d \]  
-void Prusage( long r\[8\] ) \[ 0x11e \]  
-long Psetlimit(word lim, long value ) \[ 0x11f \]  
-long Talarm( long secs ) \[ 0x120 \]  
-void Pause() \[ 0x121 \]  
-long Sysconf( word n ) \[ 0x122 \]  
-long Psigpending() \[ 0x123 \]  
-long Dpathconf( char \*name, word n ) \[ 0x124 \]  
-long Pmsg( word mode, long mbox, void \*msg ) \[ 0x125 \]  
-long Fmidipipe( word pid, word in, word out ) \[ 0x126 \]  
-word Prenice( word pid, word delta ) \[ 0x127 \]  
-long Dopendir( char \*name, word flag ) \[ 0x128 \]  
-long Dreaddir( word buflen, long dir, char \*buf ) \[ 0x129 \]  
-long Drewinddir( long dir ) \[ 0x12a \]  
-long Dclosedir( long dir ) \[ 0x12b \]  
-long Fxattr( word flag, char \*name, void \*buf ) \[ 0x12c \]  
-long Flink( char \*oldname, char \*newname ) \[ 0x12d \]  
-long Fsymlink( char \*oldname, char \*newname ) \[ 0x12e \]  
-long Freadlink( word siz, char \*buf, char \*name ) \[ 0x12f \]  
-long Dcntl( word cmd, char \*name, long arg ) \[ 0x130 \]  
-long Fchown( char \*name, word uid, word gid ) \[ 0x131 \]  
-long Fchmod( char \*name, word mode ) \[ 0x132 \]  
-long Pumask( unsigned word mode ) \[ 0x133 \]  
-long Psemaphore( word mode, long id, long timeout ) \[ 0x134 \]  
-word Dlock( word mode, word drive ) \[ 0x135 \]  
-void Psigpause( long sigmask ) \[ 0x136 \]  
-long Psigaction( word sig, long act, long oact ) \[ 0x137 \]  
-long Pgeteuid() \[ 0x138 \]  
-long Pgetegid() \[ 0x139 \]  
-long Pwaitpid( word pid, word flag, long \*rusage ) \[ 0x13a \]  
-long Dgetcwd( char \*path, word drive, word size ) \[ 0x13b \]  
-long Salert( char \*msg ) \[ 0x13c \]  
+0x11d \]
+void Prusage( long r\[8\] ) \[ 0x11e \]
+long Psetlimit(word lim, long value ) \[ 0x11f \]
+long Talarm( long secs ) \[ 0x120 \]
+void Pause() \[ 0x121 \]
+long Sysconf( word n ) \[ 0x122 \]
+long Psigpending() \[ 0x123 \]
+long Dpathconf( char \*name, word n ) \[ 0x124 \]
+long Pmsg( word mode, long mbox, void \*msg ) \[ 0x125 \]
+long Fmidipipe( word pid, word in, word out ) \[ 0x126 \]
+word Prenice( word pid, word delta ) \[ 0x127 \]
+long Dopendir( char \*name, word flag ) \[ 0x128 \]
+long Dreaddir( word buflen, long dir, char \*buf ) \[ 0x129 \]
+long Drewinddir( long dir ) \[ 0x12a \]
+long Dclosedir( long dir ) \[ 0x12b \]
+long Fxattr( word flag, char \*name, void \*buf ) \[ 0x12c \]
+long Flink( char \*oldname, char \*newname ) \[ 0x12d \]
+long Fsymlink( char \*oldname, char \*newname ) \[ 0x12e \]
+long Freadlink( word siz, char \*buf, char \*name ) \[ 0x12f \]
+long Dcntl( word cmd, char \*name, long arg ) \[ 0x130 \]
+long Fchown( char \*name, word uid, word gid ) \[ 0x131 \]
+long Fchmod( char \*name, word mode ) \[ 0x132 \]
+long Pumask( unsigned word mode ) \[ 0x133 \]
+long Psemaphore( word mode, long id, long timeout ) \[ 0x134 \]
+word Dlock( word mode, word drive ) \[ 0x135 \]
+void Psigpause( long sigmask ) \[ 0x136 \]
+long Psigaction( word sig, long act, long oact ) \[ 0x137 \]
+long Pgeteuid() \[ 0x138 \]
+long Pgetegid() \[ 0x139 \]
+long Pwaitpid( word pid, word flag, long \*rusage ) \[ 0x13a \]
+long Dgetcwd( char \*path, word drive, word size ) \[ 0x13b \]
+long Salert( char \*msg ) \[ 0x13c \]
 

@@ -1,9 +1,3 @@
----
-title: PS1
-permalink: wiki/PS1/
-layout: wiki
----
-
 |                                                                   |
 |:-----------------------------------------------------------------:|
 | <img src="Shell.png" title="TosWin2" alt="TosWin2" width="480" /> |

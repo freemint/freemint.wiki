@@ -1,9 +1,3 @@
----
-title: Missplaced-edit
-permalink: wiki/Missplaced-edit/
-layout: wiki
----
-
 Memory Protection
 =================
 

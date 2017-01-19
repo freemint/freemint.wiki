@@ -1,9 +1,3 @@
----
-title: SpareMiNT
-permalink: wiki/SpareMiNT/
-layout: wiki
----
-
 SpareMiNT is FreeMiNT based on the RPM Package Manager (rpm). It is a
 repository of source- and binary packages using the RPM Package Manager
 (RPM).

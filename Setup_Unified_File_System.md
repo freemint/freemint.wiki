@@ -1,9 +1,3 @@
----
-title: Setup Unified File System
-permalink: wiki/Setup_Unified_File_System/
-layout: wiki
----
-
 About Unified Drive
 -------------------
 

@@ -1,9 +1,3 @@
----
-title: Setting up an FreeMiNT Cross-Compiler Environment
-permalink: wiki/Setting_up_an_FreeMiNT_Cross-Compiler_Environment/
-layout: wiki
----
-
 Installing RPM Packages for the FreeMiNT Cross Compiler Environment
 -------------------------------------------------------------------
 

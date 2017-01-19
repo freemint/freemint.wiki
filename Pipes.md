@@ -1,9 +1,3 @@
----
-title: Pipes
-permalink: wiki/Pipes/
-layout: wiki
----
-
 A pipe, or a pipeline, consists in a chain of programms arranged so that
 the output of each programm is the input of the next programm
 

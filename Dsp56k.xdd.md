@@ -1,11 +1,3 @@
----
-title: Dsp56k.xdd
-permalink: wiki/Dsp56k.xdd/
-layout: wiki
-tags:
- - Hardware drivers
----
-
 The device is for Falcon030, obviously, references to the F030 DSP host
 interface (I mean absolute addresses) are hard-compiled, the driver
 actually only checks the Cookie Jar to see if it is running on a Falcon

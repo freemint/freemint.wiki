@@ -1,9 +1,3 @@
----
-title: Installing SpareMiNT
-permalink: wiki/Installing_SpareMiNT/
-layout: wiki
----
-
 This file gives information on getting started with Sparemint. Some of
 the questions it leaves opens are maybe answered in the file FAQ.MiNT.
 

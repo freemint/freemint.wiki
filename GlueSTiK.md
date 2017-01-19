@@ -1,11 +1,3 @@
----
-title: GlueSTiK
-permalink: wiki/GlueSTiK/
-layout: wiki
-tags:
- - Tools
----
-
 STiK/STiNG emulation layer for MiNTnet to allow the usage of STiK-API
 programs under MiNT-Net
 

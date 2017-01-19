@@ -1,9 +1,3 @@
----
-title: Wikitools
-permalink: wiki/Wikitools/
-layout: wiki
----
-
 Preface
 -------
 

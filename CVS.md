@@ -1,9 +1,3 @@
----
-title: CVS
-permalink: wiki/CVS/
-layout: wiki
----
-
 FreeMiNT CVS
 ============
 

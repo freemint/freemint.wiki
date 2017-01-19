@@ -1,9 +1,3 @@
----
-title: Plip.xif
-permalink: wiki/Plip.xif/
-layout: wiki
----
-
 This file contains some notes about the PLIP driver (plip.xif), the
 protocol it uses and how to build a PLIP cable.
 

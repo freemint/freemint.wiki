@@ -1,9 +1,3 @@
----
-title: Xaaes.cnf
-permalink: wiki/Xaaes.cnf/
-layout: wiki
----
-
 xaaes.cnf
 ---------
 

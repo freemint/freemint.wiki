@@ -1,11 +1,3 @@
----
-title: Development docs
-permalink: wiki/Development_docs/
-layout: wiki
-tags:
- - Coding
----
-
 Compiling the kernel
 --------------------
 

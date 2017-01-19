@@ -1,11 +1,3 @@
----
-title: ARAnyM
-permalink: wiki/ARAnyM/
-layout: wiki
-tags:
- - Platforms
----
-
 *ARAnyM* (Atari Running on Any Machine) is a software virtual machine
 (similar to VirtualBox or Bochs) designed and developed for running
 32-bit Atari ST/TT/Falcon operating systems (TOS, FreeMiNT, MagiC and

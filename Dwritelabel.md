@@ -1,12 +1,3 @@
----
-title: Dwritelabel
-permalink: wiki/Dwritelabel/
-layout: wiki
-tags:
- - Coding
- - New MiNT system calls
----
-
 ### Dwritelabel()
 
 **LONG Dwritelabel( *name, label* )**

@@ -1,11 +1,3 @@
----
-title: Flop raw.xdd
-permalink: wiki/Flop_raw.xdd/
-layout: wiki
-tags:
- - Hardware drivers
----
-
 Basically, what this driver does is to install a character special
 device called /dev/fd0 (the name is adjustable) which can be manipulated
 almost like a normal file, but whose contents reflect the contents of
@@ -36,7 +28,7 @@ Then you got a ready-to-work nice XDD driver!
 ``` c
 static RAWDEV drivers [] =
 {
-        
+
         { "device_name", drive, tracks/sides, sides, sectors/track, bytes/sector }
 };
 ```

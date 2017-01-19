@@ -1,9 +1,3 @@
----
-title: Debugging through Falcon's serial port
-permalink: wiki/Debugging_through_Falcon's_serial_port/
-layout: wiki
----
-
 1.  The first thing you need is a debug kernel which has all the debug
     info included in the binary. By default the debug kernel built is
     only valid for 040 and 060 CPUs, so if you don't have an accelerator

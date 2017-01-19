@@ -1,9 +1,3 @@
----
-title: Slip.xif
-permalink: wiki/Slip.xif/
-layout: wiki
----
-
 Here are some notes on the new SLIP driver, slip.xif.
 
 Slip.xif is a new, hardware independent SLIP driver for MintNet. It uses

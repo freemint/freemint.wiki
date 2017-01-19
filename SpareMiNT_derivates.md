@@ -1,9 +1,3 @@
----
-title: SpareMiNT derivates
-permalink: wiki/SpareMiNT_derivates/
-layout: wiki
----
-
 FreeMiNT distributions derived from SpareMiNT.
 
 EasyMiNT

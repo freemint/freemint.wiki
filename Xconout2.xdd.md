@@ -1,11 +1,3 @@
----
-title: Xconout2.xdd
-permalink: wiki/Xconout2.xdd/
-layout: wiki
-tags:
- - Hardware drivers
----
-
 This piece of code implements a device /dev/xconout2 to MiNT. Once
 installed it doesn't do anything at all, which is why it should be quite
 save to install it even if you don't actually always use it.

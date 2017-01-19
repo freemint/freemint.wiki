@@ -1,11 +1,3 @@
----
-title: Specification for GEMDOS File Sharing and Record Locking
-permalink: wiki/Specification_for_GEMDOS_File_Sharing_and_Record_Locking/
-layout: wiki
-tags:
- - Coding
----
-
 Specification for GEMDOS File Sharing & Record Locking
 ------------------------------------------------------
 
@@ -36,11 +28,11 @@ to GEMDOS should be observed:
 
 ### New GEMDOS call
 
-`LONG Flock( handle, mode, start, length );`  
-  
-`WORD handle;`  
-`WORD mode;`  
-`LONG start;`  
+`LONG Flock( handle, mode, start, length );`
+
+`WORD handle;`
+`WORD mode;`
+`LONG start;`
 `LONG length;`
 
 GEMDOS Function code = $5C,(92 decimal)
@@ -82,9 +74,9 @@ afterwards.
 
 ### Changed GEMDOS call
 
-`WORD Fopen( filename, mode );`  
-  
-`CHAR *filename;`  
+`WORD Fopen( filename, mode );`
+
+`CHAR *filename;`
 `WORD mode;`
 
 GEMDOS Function $3D, (61 decimal)
@@ -105,39 +97,39 @@ file. Bits 4-6 are now used to specify the file sharing modes. The
 sharing mode you use indicates what sort of access you want to allow
 other processes which may want to use the file.
 
-`   Bit #   7 6 5 4 3 2 1 0`  
-`       ---------------`  
-`       I . . . . . . .  Inheritance Flag`  
-`       . S S S . . . .  Sharing Mode`  
-`       . . . . R . . .  Reserved`  
-`       . . . . . A A A  Access code`  
-  
-`Bits 0-2 of mode are used for the file access mode. This is the same as the original version of GEMDOS without the extensions.`  
-`The bits have the following meanings:`  
-  
-`   File Access Modes`  
-  
-`   Bit #   2 1 0`  
-`       -----`  
-`       0 0 0 = Read only access`  
-`       0 0 1 = Write only access`  
+`   Bit #   7 6 5 4 3 2 1 0`
+`       ---------------`
+`       I . . . . . . .  Inheritance Flag`
+`       . S S S . . . .  Sharing Mode`
+`       . . . . R . . .  Reserved`
+`       . . . . . A A A  Access code`
+
+`Bits 0-2 of mode are used for the file access mode. This is the same as the original version of GEMDOS without the extensions.`
+`The bits have the following meanings:`
+
+`   File Access Modes`
+
+`   Bit #   2 1 0`
+`       -----`
+`       0 0 0 = Read only access`
+`       0 0 1 = Write only access`
 `       0 1 0 = Read/Write access`
 
 `Bit 3 of mode is reserved and should always be set to zero.`
 
-`Bits 4-6 of mode are the sharing mode bits and define what will happen when more than one program attempts to open the same file.`  
-`The sharing mode is set by the first process to open a file, and subsequent Fopen() calls to the same file will fail`  
-`if they attempt to set a conflicting mode. You can open the file again in a more restrictive mode. `  
-`There are five sharing modes, as shown in the table below.`  
-  
-`   File Sharing Modes`  
-  
-`   Bit #   6 5 4 of mode parameter`  
-`       -----`  
-`       0 0 0 = Compatibility mode`  
-`       0 0 1 = Deny Read/Writes, file may not be re-opened`  
-`       0 1 0 = Deny Writes, file may be re-opened for read only`  
-`       0 1 1 = Deny Reads, file may be re-opened for write only`  
+`Bits 4-6 of mode are the sharing mode bits and define what will happen when more than one program attempts to open the same file.`
+`The sharing mode is set by the first process to open a file, and subsequent Fopen() calls to the same file will fail`
+`if they attempt to set a conflicting mode. You can open the file again in a more restrictive mode. `
+`There are five sharing modes, as shown in the table below.`
+
+`   File Sharing Modes`
+
+`   Bit #   6 5 4 of mode parameter`
+`       -----`
+`       0 0 0 = Compatibility mode`
+`       0 0 1 = Deny Read/Writes, file may not be re-opened`
+`       0 1 0 = Deny Writes, file may be re-opened for read only`
+`       0 1 1 = Deny Reads, file may be re-opened for write only`
 `       1 0 0 = Deny None, file may be re-opened for read/write`
 
 When a second attempt is made to open a file which is already open,
@@ -188,9 +180,9 @@ codes described below.
 
 ### Changed GEMDOS call
 
-`WORD Fcreate( filename, attribs );`  
-  
-`CHAR *filename;`  
+`WORD Fcreate( filename, attribs );`
+
+`CHAR *filename;`
 `WORD attribs;`
 
 GEMDOS Function $3C, (60 decimal)
@@ -207,19 +199,19 @@ Otherwise, Fcreate() functions as before.
 
 ### GEMDOS Extensions Error Codes
 
-`EOK        (0)  Operation was successful, no error.`  
-  
-`ELOCKED  (-58)  Record is locked. Returned if requested portion of`  
-`                file is already locked, or if it overlaps a locked`  
-`                portion. This error will also be returned from`  
-`                Fread() and Fwrite() calls when a ccessing portions of`  
-`                the file which have been locked to different file`  
-`                handles.`  
-  
-`ENSLOCK (-59)   Matching Lock not found. Returned if the values`  
-`                specified for a lock removal operation do not match a`  
-`                lock set operation for the same handle.`  
-  
+`EOK        (0)  Operation was successful, no error.`
+
+`ELOCKED  (-58)  Record is locked. Returned if requested portion of`
+`                file is already locked, or if it overlaps a locked`
+`                portion. This error will also be returned from`
+`                Fread() and Fwrite() calls when a ccessing portions of`
+`                the file which have been locked to different file`
+`                handles.`
+
+`ENSLOCK (-59)   Matching Lock not found. Returned if the values`
+`                specified for a lock removal operation do not match a`
+`                lock set operation for the same handle.`
+
 `All other standard GEMDOS error messages also apply.`
 
 Networking
@@ -242,14 +234,14 @@ The value field of the cookie is a pointer to a structure of the format
 shown below. Additional network-specific information should be stored
 immediately following this structure.
 
-`   struct netinfo {`  
-`       long    publisher_id;   /* Special code for publisher, */ `  
-`                   /* to be assigned by ATARI (USA) */`  
-`                   /* Usually a four-byte ASCII string */`  
-`                   /* such as "ATRI" */`  
-  
-`       long    version;    /* Version number of the network, */`  
-`                   /* to be assigned by the publisher */`  
+`   struct netinfo {`
+`       long    publisher_id;   /* Special code for publisher, */ `
+`                   /* to be assigned by ATARI (USA) */`
+`                   /* Usually a four-byte ASCII string */`
+`                   /* such as "ATRI" */`
+
+`       long    version;    /* Version number of the network, */`
+`                   /* to be assigned by the publisher */`
 `   }`
 
 ### Publisher ID's assigned as of May 29, 1991
@@ -258,7 +250,7 @@ The following Publisher ID codes have been assigned as of the above
 date. These are the values contained in the publisher\_id field of the
 structure pointed to by the \_NET cookie.
 
-  
+
 Application Design Software = "A&D\\0"
 
 Pams Software = "PAMS"

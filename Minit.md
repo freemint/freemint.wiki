@@ -1,11 +1,3 @@
----
-title: Minit
-permalink: wiki/Minit/
-layout: wiki
-tags:
- - Tools
----
-
 *minit* is a filesystem creation tool. Main reason for this programm is
 to build **MIX** partitions also on ATARI computers.
 

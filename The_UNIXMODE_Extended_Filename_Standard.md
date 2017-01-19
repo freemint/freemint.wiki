@@ -1,11 +1,3 @@
----
-title: The UNIXMODE Extended Filename Standard
-permalink: wiki/The_UNIXMODE_Extended_Filename_Standard/
-layout: wiki
-tags:
- - Filesystem
----
-
 The UNIXMODE Extended Filename Standard
 ---------------------------------------
 
@@ -203,7 +195,7 @@ Filenames that begin with the characters "/dev/" are assumed to refer to
 devices. The devices available may vary, but the following devices must
 always be present:
 
-  
+
 /dev/console same as GEMDOS file CON:
 
 /dev/tty1 same as GEMDOS file AUX:

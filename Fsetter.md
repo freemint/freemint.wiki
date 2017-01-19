@@ -1,9 +1,3 @@
----
-title: Fsetter
-permalink: wiki/Fsetter/
-layout: wiki
-tags:
- - Tools
  - Filesystem
 ---
 

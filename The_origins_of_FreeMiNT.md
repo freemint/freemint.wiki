@@ -1,9 +1,3 @@
----
-title: The origins of FreeMiNT
-permalink: wiki/The_origins_of_FreeMiNT/
-layout: wiki
----
-
 Back in 1990 a Canadian programmer named Eric Smith had released the
 first version of a program called MiNT, which was a recursive acronym
 for "MiNT Is Not TOS". Eric had been working on a GNU C library for the

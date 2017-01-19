@@ -1,9 +1,3 @@
----
-title: Setup RPM
-permalink: wiki/Setup_RPM/
-layout: wiki
----
-
 This is the RPM Package Manager rpm version 3.0.2 for MiNT. This
 software is a most powerful tool both for developers and end users to
 keep track of the thousands of files found in an average MiNT

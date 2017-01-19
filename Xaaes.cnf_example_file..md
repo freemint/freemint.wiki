@@ -1,9 +1,3 @@
----
-title: Xaaes.cnf example file.
-permalink: wiki/Xaaes.cnf_example_file./
-layout: wiki
----
-
 `##################################################################### `  
 `# the new mint style configuration for xaaes `  
 `# (it reuse the mint cnf parser :-)) `  

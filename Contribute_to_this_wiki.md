@@ -1,9 +1,3 @@
----
-title: Contribute to this wiki
-permalink: wiki/Contribute_to_this_wiki/
-layout: wiki
----
-
 Create an account
 -----------------
 

@@ -1,11 +1,3 @@
----
-title: N.AES
-permalink: wiki/N.AES/
-layout: wiki
-tags:
- - AES Replacements
----
-
 Multitasking operating system for ATARI computers and compatibles (eg
 Milan, Hades, Medusa, Eagle, Atari Transputer T800 or Intel-compatible
 PCs in conjunction with STEmulator/Windows)

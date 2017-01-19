@@ -1,9 +1,3 @@
----
-title: Installer
-permalink: wiki/Installer/
-layout: wiki
----
-
 *(Just started a feature list for the installation program. -Jo Even)*
 
 Feature list

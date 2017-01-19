@@ -1,11 +1,3 @@
----
-title: Afterburner
-permalink: wiki/Afterburner/
-layout: wiki
-tags:
- - Platforms
----
-
 -   The toolkit driver must run before FreeMiNT.
 -   You can enable the data- and instruction-caches, but be sure to
     disable copyback mode. Copyback mode can safely be enabled when

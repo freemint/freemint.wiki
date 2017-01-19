@@ -1,9 +1,3 @@
----
-title: Mke2fs
-permalink: wiki/Mke2fs/
-layout: wiki
-tags:
- - Tools
  - Filesystem
 ---
 

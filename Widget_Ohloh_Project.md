@@ -1,9 +1,3 @@
----
-title: Widget:Ohloh Project
-permalink: wiki/Widget:Ohloh_Project/
-layout: wiki
----
-
 <noinclude>\_\_NOTOC\_\_ This widget allows you to add **[Ohloh Project
 Widgets](http://www.ohloh.net/projects/FreeMiNT/widgets)** to your wiki
 page.

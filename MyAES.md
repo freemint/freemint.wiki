@@ -1,11 +1,3 @@
----
-title: MyAES
-permalink: wiki/MyAES/
-layout: wiki
-tags:
- - AES Replacements
----
-
 The goal of *MyAES* is to provide a free, fast, reliable and modern AES.
 It should be at least as good as "standard" AESes (MagiC and N.AES are
 the references), but the second step is to have a good portable AES for

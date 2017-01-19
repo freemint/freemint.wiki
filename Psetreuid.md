@@ -1,17 +1,8 @@
----
-title: Psetreuid
-permalink: wiki/Psetreuid/
-layout: wiki
-tags:
- - Coding
- - New MiNT system calls
----
-
 ### Psetreuid()
 
 **LONG Psetreuid(*ruid*, *euid*)**
 
-'''WORD *ruid*;  
+'''WORD *ruid*;
 WORD *euid*; '''
 
 |                  | **Psetreuid()** sets the real and/or effective user *id* for the calling process.                                                                                        |
@@ -23,12 +14,12 @@ WORD *euid*; '''
 |                  |                                                                                                                                                                          |
 | **Parameters**   | *ruid* specifies the new real user *id* and *euid* specifies the new effective user *id* for the calling process. If either argument is -1, only the other gets changed. |
 |                  |                                                                                                                                                                          |
-| **Binding**      | ``` asm                                                                                                                                                                  
-  move.w  euid,-(sp)                                                                                                                                                        
-  move.w  ruid,-(sp)                                                                                                                                                        
-  move.w  #$014e,-(sp)                                                                                                                                                      
-  trap    #1                                                                                                                                                                
-  addq.l  #6,sp                                                                                                                                                             
+| **Binding**      | ``` asm
+  move.w  euid,-(sp)
+  move.w  ruid,-(sp)
+  move.w  #$014e,-(sp)
+  trap    #1
+  addq.l  #6,sp
   ```                                                                                                                                                                       |
 |                  |                                                                                                                                                                          |
 | **Return Value** | **Psetreuid()** returns **E\_OK** on success or a negative GEMDOS error code otherwise.                                                                                  |

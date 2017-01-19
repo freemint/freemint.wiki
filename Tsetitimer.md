@@ -1,20 +1,11 @@
----
-title: Tsetitimer
-permalink: wiki/Tsetitimer/
-layout: wiki
-tags:
- - Coding
- - New MiNT system calls
----
-
 ### Tsetitimer()
 
 **LONG Tsetitimer(*which, interval, value, ointerval, ovalue*)**
 
-**WORD *which*;**  
-**LONG *\*interval*;**  
-**LONG *\*value*;**  
-**LONG *\*ointerval*;**  
+**WORD *which*;**
+**LONG *\*interval*;**
+**LONG *\*value*;**
+**LONG *\*ointerval*;**
 **LONG *\*ovalue*;**
 
 <table>

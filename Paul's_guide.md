@@ -1,9 +1,3 @@
----
-title: Paul's guide
-permalink: wiki/Paul's_guide/
-layout: wiki
----
-
 Welcome to the FreeMiNT installation guide. The files for specific
 platforms are [[listed here|#Specific_Installation_Files]] and
 those looking to use alternate AES should [[look here|#Using_other_AES]]. For those of you wanting a change of

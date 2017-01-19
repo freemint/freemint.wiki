@@ -1,12 +1,3 @@
----
-title: Pgetpid
-permalink: wiki/Pgetpid/
-layout: wiki
-tags:
- - Coding
- - New MiNT system calls
----
-
 ### getpid()
 
 *' WORD Pgetpid( VOID )*'

@@ -1,11 +1,3 @@
----
-title: Ext2.xfs
-permalink: wiki/Ext2.xfs/
-layout: wiki
-tags:
- - Filesystem
----
-
 This is a full working *ext2* filesystem driver for FreeMiNT. The
 complete project is copyrighted by the GNU Public License. It can read
 and write the actual *ext2* version as implemented in Linux for example.

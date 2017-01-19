@@ -1,11 +1,3 @@
----
-title: U:\kern
-permalink: wiki/U:\kern/
-layout: wiki
-tags:
- - Filesystem
----
-
 *kernfs* aka *kernel filesystem* is the /kern directory. It was added in
 FreeMiNT 1.15.5 mainly as an expanded replacement for /proc.
 
@@ -55,56 +47,56 @@ example:
 
 | Falcon030:                    | ARAnyM:                       |
 |-------------------------------|-------------------------------|
-| ``` dos                       
- # Slots available: 1024        
- # Slots used:        20        
- 0x5F435055 (_CPU): 0x0000001E  
- 0x5F465055 (_FPU): 0x00060000  
- 0x5F56444F (_VDO): 0x00030000  
- 0x5F4D4348 (_MCH): 0x00030000  
- 0x5F535749 (_SWI): 0x000000BF  
- 0x5F534E44 (_SND): 0x0000001F  
- 0x5F464443 (_FDC): 0x01415443  
- 0x5F414B50 (_AKP): 0x00000001  
- 0x5F494454 (_IDT): 0x0000112D  
- 0x53435349 (SCSI): 0x00164D58  
- 0x55534844 (USHD): 0x0000FBFA  
- 0x58484449 (XHDI): 0x0016124C  
- 0x4E564449 (NVDI): 0x00076D1C  
- 0x46534D43 (FSMC): 0x0005E1F4  
- 0x4D694E54 (MiNT): 0x0000010F  
- 0x5F464C4B (_FLK): 0x00000000  
- 0x504D4D55 (PMMU): 0x00000000  
- 0x6E414553 (nAES): 0x002EA000  
- 0x45644449 (EdDI): 0x0005EEE6  
- 0x44485354 (DHST): 0x00000006  
- ```                            | ``` dos                       
-  # Slots available: 1024        
-  # Slots used:        24        
-  0x5F435055 (_CPU): 0x00000028  
-  0x5F465055 (_FPU): 0x00080000  
-  0x5F56444F (_VDO): 0x00030000  
-  0x5F4D4348 (_MCH): 0x00050000  
-  0x5F534E44 (_SND): 0x00000027  
-  0x5F465242 (_FRB): 0x0002533C  
-  0x5F494454 (_IDT): 0x0000112E  
-  0x5F464443 (_FDC): 0x00415443  
-  0x58484449 (XHDI): 0x0009B1F2  
-  0x5F49534F (_ISO): 0x00000000  
-  0x4D694E54 (MiNT): 0x00000112  
-  0x5F464C4B (_FLK): 0x00000100  
-  0x5F414B50 (_AKP): 0x00000000  
-  0x5354694B (STiK): 0x010229C4  
-  0x4D67536E (MgSn): 0x0105B9C2  
-  0x4D63536E (McSn): 0x0105B952  
-  0x47535842 (GSXB): 0x00000000  
-  0x5F4A5044 (_JPD): 0x01162C60  
-  0x45644449 (EdDI): 0x011645D0  
-  0x46534D43 (FSMC): 0x0106A01C  
-  0x4E564449 (NVDI): 0x0106A024  
-  0x44435344 (DCSD): 0x0106A02C  
-  0x66564449 (fVDI): 0x0106A00C  
-  0x6E414553 (nAES): 0x01096000  
+| ``` dos
+ # Slots available: 1024
+ # Slots used:        20
+ 0x5F435055 (_CPU): 0x0000001E
+ 0x5F465055 (_FPU): 0x00060000
+ 0x5F56444F (_VDO): 0x00030000
+ 0x5F4D4348 (_MCH): 0x00030000
+ 0x5F535749 (_SWI): 0x000000BF
+ 0x5F534E44 (_SND): 0x0000001F
+ 0x5F464443 (_FDC): 0x01415443
+ 0x5F414B50 (_AKP): 0x00000001
+ 0x5F494454 (_IDT): 0x0000112D
+ 0x53435349 (SCSI): 0x00164D58
+ 0x55534844 (USHD): 0x0000FBFA
+ 0x58484449 (XHDI): 0x0016124C
+ 0x4E564449 (NVDI): 0x00076D1C
+ 0x46534D43 (FSMC): 0x0005E1F4
+ 0x4D694E54 (MiNT): 0x0000010F
+ 0x5F464C4B (_FLK): 0x00000000
+ 0x504D4D55 (PMMU): 0x00000000
+ 0x6E414553 (nAES): 0x002EA000
+ 0x45644449 (EdDI): 0x0005EEE6
+ 0x44485354 (DHST): 0x00000006
+ ```                            | ``` dos
+  # Slots available: 1024
+  # Slots used:        24
+  0x5F435055 (_CPU): 0x00000028
+  0x5F465055 (_FPU): 0x00080000
+  0x5F56444F (_VDO): 0x00030000
+  0x5F4D4348 (_MCH): 0x00050000
+  0x5F534E44 (_SND): 0x00000027
+  0x5F465242 (_FRB): 0x0002533C
+  0x5F494454 (_IDT): 0x0000112E
+  0x5F464443 (_FDC): 0x00415443
+  0x58484449 (XHDI): 0x0009B1F2
+  0x5F49534F (_ISO): 0x00000000
+  0x4D694E54 (MiNT): 0x00000112
+  0x5F464C4B (_FLK): 0x00000100
+  0x5F414B50 (_AKP): 0x00000000
+  0x5354694B (STiK): 0x010229C4
+  0x4D67536E (MgSn): 0x0105B9C2
+  0x4D63536E (McSn): 0x0105B952
+  0x47535842 (GSXB): 0x00000000
+  0x5F4A5044 (_JPD): 0x01162C60
+  0x45644449 (EdDI): 0x011645D0
+  0x46534D43 (FSMC): 0x0106A01C
+  0x4E564449 (NVDI): 0x0106A024
+  0x44435344 (DCSD): 0x0106A02C
+  0x66564449 (fVDI): 0x0106A00C
+  0x6E414553 (nAES): 0x01096000
   ```                            |
 
 Each line, except the first two, contains the cookie jar tag in
@@ -119,26 +111,26 @@ this :
 
 | Falcon030 example: | ARAnyM example:                | Mega STE example:            |
 |--------------------|--------------------------------|------------------------------|
-| ``` dos            
- CPU:        68030   
- MMU:        68030   
- FPU:        68882   
- Clockspeed: 16 MHz  
- BogoMips:   3.96    
- ```                 | ``` dos                        
-  CPU:        68040               
-  MMU:        68040               
-  FPU:        68040               
-  Clocking:   121.0MHz            
-  BogoMIPS:   80.69               
-  Calibration:    40345600 loops  
-  ```                             | ``` dos                      
-   CPU:        68000             
-   MMU:        none              
-   FPU:        none              
-   Clocking:   8.0MHz            
-   BogoMIPS:   0.83              
-   Calibration:    415000 loops  
+| ``` dos
+ CPU:        68030
+ MMU:        68030
+ FPU:        68882
+ Clockspeed: 16 MHz
+ BogoMips:   3.96
+ ```                 | ``` dos
+  CPU:        68040
+  MMU:        68040
+  FPU:        68040
+  Clocking:   121.0MHz
+  BogoMIPS:   80.69
+  Calibration:    40345600 loops
+  ```                             | ``` dos
+   CPU:        68000
+   MMU:        none
+   FPU:        none
+   Clocking:   8.0MHz
+   BogoMIPS:   0.83
+   Calibration:    415000 loops
    ```                           |
 
 The *BogoMIPS* field contains an approximate information about the CPU
@@ -153,35 +145,35 @@ mounted on *u:* (/). Unlike Linux, most of these will not be present in
 
 | EasyMiNT example:               | ARAnyM example:                                                      |
 |---------------------------------|----------------------------------------------------------------------|
-| ``` dos                         
-         Minix-FS                 
-         hostfs-xfs               
-         unknown                  
-         unknown                  
-         ext2-xfs                 
- nodev   kern pseudo file-system  
- nodev   shm pseudo file-system   
-         ram-xfs                  
- nodev   proc pseudo file-system  
- nodev   pipe pseudo file-system  
- nodev   bios pseudo file-system  
-         vfat-xfs                 
- ```                              | ``` dos                                                              
-          unknown                                                       
-          unknown                                                       
-          unknown                                                       
-          unknown                                                       
-          unknown                                                       
-  nodev   kern pseudo file-system                                       
-  nodev   shm pseudo file-system                                        
-          unknown                                                       
-  nodev   proc pseudo file-system                                       
-  nodev   pipe pseudo file-system                                       
-  nodev   bios pseudo file-system                                       
-          hostfs-xfs                                                    
-          unknown                                                       
-  ```                                                                   
-                                                                        
+| ``` dos
+         Minix-FS
+         hostfs-xfs
+         unknown
+         unknown
+         ext2-xfs
+ nodev   kern pseudo file-system
+ nodev   shm pseudo file-system
+         ram-xfs
+ nodev   proc pseudo file-system
+ nodev   pipe pseudo file-system
+ nodev   bios pseudo file-system
+         vfat-xfs
+ ```                              | ``` dos
+          unknown
+          unknown
+          unknown
+          unknown
+          unknown
+  nodev   kern pseudo file-system
+  nodev   shm pseudo file-system
+          unknown
+  nodev   proc pseudo file-system
+  nodev   pipe pseudo file-system
+  nodev   bios pseudo file-system
+          hostfs-xfs
+          unknown
+  ```
+
   Here *unknown* is usually a host OS folder mapped as a drive letter.  |
 
 /kern/hz
@@ -247,63 +239,63 @@ Presents a readable summary of *memory information*.
 
 | MiNT example:                              | Linux example:              |
 |--------------------------------------------|-----------------------------|
-| ``` dos                                    
-       total:      used:       free:         
- Mem:     147447808     9830400   137617408  
- Swap:            0           0           0  
-                                             
- MemTotal:    143992 kB                      
- MemFree:     134392 kB                      
- FastTotal:   131072 kB                      
- FastFree:    121496 kB                      
- CoreTotal:    12920 kB                      
- CoreFree:     12896 kB                      
- ```                                         | ``` dos                     
-  MemTotal:         476492 kB  
-  MemFree:            5932 kB  
-  Buffers:            2076 kB  
-  Cached:            76208 kB  
-  SwapCached:        40140 kB  
-  Active:           172680 kB  
-  Inactive:         164352 kB  
-  Active(anon):     138700 kB  
-  Inactive(anon):   139072 kB  
-  Active(file):      33980 kB  
-  Inactive(file):    25280 kB  
-  Unevictable:           0 kB  
-  Mlocked:               0 kB  
-  HighTotal:             0 kB  
-  HighFree:              0 kB  
-  LowTotal:         476492 kB  
-  LowFree:            5932 kB  
-  SwapTotal:       2096440 kB  
-  SwapFree:        1810008 kB  
-  Dirty:               132 kB  
-  Writeback:             0 kB  
-  AnonPages:        247160 kB  
-  Mapped:           109408 kB  
-  Shmem:             19020 kB  
-  Slab:              18620 kB  
-  SReclaimable:       7484 kB  
-  SUnreclaim:        11136 kB  
-  KernelStack:        3704 kB  
-  PageTables:         8988 kB  
-  NFS_Unstable:          0 kB  
-  Bounce:                0 kB  
-  WritebackTmp:          0 kB  
-  CommitLimit:     2334684 kB  
-  Committed_AS:    2883768 kB  
-  VmallocTotal:     541240 kB  
-  VmallocUsed:       33280 kB  
-  VmallocChunk:     503072 kB  
-  HardwareCorrupted:     0 kB  
-  HugePages_Total:       0     
-  HugePages_Free:        0     
-  HugePages_Rsvd:        0     
-  HugePages_Surp:        0     
-  Hugepagesize:       2048 kB  
-  DirectMap4k:       42432 kB  
-  DirectMap2M:      448512 kB  
+| ``` dos
+       total:      used:       free:
+ Mem:     147447808     9830400   137617408
+ Swap:            0           0           0
+
+ MemTotal:    143992 kB
+ MemFree:     134392 kB
+ FastTotal:   131072 kB
+ FastFree:    121496 kB
+ CoreTotal:    12920 kB
+ CoreFree:     12896 kB
+ ```                                         | ``` dos
+  MemTotal:         476492 kB
+  MemFree:            5932 kB
+  Buffers:            2076 kB
+  Cached:            76208 kB
+  SwapCached:        40140 kB
+  Active:           172680 kB
+  Inactive:         164352 kB
+  Active(anon):     138700 kB
+  Inactive(anon):   139072 kB
+  Active(file):      33980 kB
+  Inactive(file):    25280 kB
+  Unevictable:           0 kB
+  Mlocked:               0 kB
+  HighTotal:             0 kB
+  HighFree:              0 kB
+  LowTotal:         476492 kB
+  LowFree:            5932 kB
+  SwapTotal:       2096440 kB
+  SwapFree:        1810008 kB
+  Dirty:               132 kB
+  Writeback:             0 kB
+  AnonPages:        247160 kB
+  Mapped:           109408 kB
+  Shmem:             19020 kB
+  Slab:              18620 kB
+  SReclaimable:       7484 kB
+  SUnreclaim:        11136 kB
+  KernelStack:        3704 kB
+  PageTables:         8988 kB
+  NFS_Unstable:          0 kB
+  Bounce:                0 kB
+  WritebackTmp:          0 kB
+  CommitLimit:     2334684 kB
+  Committed_AS:    2883768 kB
+  VmallocTotal:     541240 kB
+  VmallocUsed:       33280 kB
+  VmallocChunk:     503072 kB
+  HardwareCorrupted:     0 kB
+  HugePages_Total:       0
+  HugePages_Free:        0
+  HugePages_Rsvd:        0
+  HugePages_Surp:        0
+  Hugepagesize:       2048 kB
+  DirectMap4k:       42432 kB
+  DirectMap2M:      448512 kB
   ```                          |
 
 /kern/stat
@@ -505,14 +497,14 @@ GEMEXT=PRG,APP,GTP,OVL,SYS
 SYSDIR=u:/c/mint/1-16-cur/
 TOSRUN=u:\opt\toswin2\tw-call.prg
 ACCPATH=c:\_\ACC ACCEXT=ACC,ACX
-AVSERVER=DESKTOP 
+AVSERVER=DESKTOP
 LINES=24
 SLBPATH=u:/c/mint/1-16-cur/
 SHLVL=1
 COLUMNS=80
 SDL_VIDEODRIVER=gem
 TOSEXT=TOS,TTP
-FONTSELECT=DESKTOP 
+FONTSELECT=DESKTOP
 TERM=tw100
 PATH=u:\bin,u:\usr\bin,u:\usr\sbin,u:\sbin,u:\boot\mint\bin,u:\c\xaaes
 _=/bin/cat
@@ -556,7 +548,7 @@ VmCore:        0 kB
 VmAlt:       152 kB
 VmSwap:        0 kB
 VmKer:         0 kB
-NumReg:       64 
+NumReg:       64
 ShTxt:         0 kB
 ShTxtT:        0 kB
 Fsav:          0 kB

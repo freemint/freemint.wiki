@@ -1,9 +1,3 @@
----
-title: FreeMiNT time management
-permalink: wiki/FreeMiNT_time_management/
-layout: wiki
----
-
 Beginning with kernel version 1.14.8 the time related functions of MiNT
 have drastically changed. Don't worry if you have missed to read this
 documentation until now; if you don't use the new facilities you can't

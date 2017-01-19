@@ -1,9 +1,3 @@
----
-title: Development tools
-permalink: wiki/Development_tools/
-layout: wiki
-tags:
- - Coding
  - Tools
 ---
 

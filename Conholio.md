@@ -1,9 +1,3 @@
----
-title: Conholio
-permalink: wiki/Conholio/
-layout: wiki
----
-
 |                                                                      |
 |:--------------------------------------------------------------------:|
 | <img src="Conholio.png" title="TosWin2" alt="TosWin2" width="480" /> |

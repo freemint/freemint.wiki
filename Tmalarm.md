@@ -1,12 +1,3 @@
----
-title: Tmalarm
-permalink: wiki/Tmalarm/
-layout: wiki
-tags:
- - Coding
- - New MiNT system calls
----
-
 ### Tmalarm()
 
 **LONG Tmalarm( *time* )**
@@ -22,11 +13,11 @@ tags:
 |                  |                                                                                                                                                                                                                                                  |
 | **Parameters**   | *time* specifies the length of time (in **milliseconds**) to wait before a **SIGALRM** signal is delivered. If time is 0 then any previously set alarm is cancelled. If *time* is negative the function does not modify any alarm currently set. |
 |                  |                                                                                                                                                                                                                                                  |
-| **Binding**      | ``` asm                                                                                                                                                                                                                                          
-  move.l  time,-(sp)                                                                                                                                                                                                                                
-  move.w  #$013d,-(sp)                                                                                                                                                                                                                              
-  trap    #1                                                                                                                                                                                                                                        
-  addq.l  #6,sp                                                                                                                                                                                                                                     
+| **Binding**      | ``` asm
+  move.l  time,-(sp)
+  move.w  #$013d,-(sp)
+  trap    #1
+  addq.l  #6,sp
   ```                                                                                                                                                                                                                                               |
 |                  |                                                                                                                                                                                                                                                  |
 | **Return Value** | **Tmalarm()** returns 0 if no alarm was scheduled prior to this call or the amount of time remaining (in milliseconds) before the alarm is triggered.                                                                                            |

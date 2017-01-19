@@ -1,11 +1,3 @@
----
-title: File and Path name Lengths
-permalink: wiki/File_and_Path_name_Lengths/
-layout: wiki
-tags:
- - Filesystem
----
-
 Old TOS filesystem supported 'short filenames', i.e. a directory entry
 representing a file or folder could have maximum 12 characters (8 for
 the filename, 1 for the dot, 3 for the extension, so called 8+3). The

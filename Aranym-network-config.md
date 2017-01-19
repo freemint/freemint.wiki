@@ -1,9 +1,3 @@
----
-title: Aranym-network-config
-permalink: wiki/Aranym-network-config/
-layout: wiki
----
-
 The following information is based on the original AFROS/Ararnym texts
 for how to setup TUN/TAP on non Debian/Ubuntu based distributions. It
 was cross referenced to the "Hercules version 3: TCP/IP networking with
