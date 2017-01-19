@@ -15,4 +15,4 @@ To make the transition interesting for (former) developers (and to make the git 
 
 [[List of former freemint/mintlib/gemlib etc contributors]]
 
-So you can use aggregators like [Open Hub](https://www.openhub.net/) to demonstrate your contribution.
+So you can use aggregators like [Open Hub](https://www.openhub.net/) to demonstrate your contribution. In theory we could do this via email/mailing list but it just complicates things.
