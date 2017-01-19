@@ -13,7 +13,7 @@ EasyMiNT
     Website](http://atari.st-katharina-apotheke.de/home.php?lang=en&headline=EasyMiNT&texte=easymint)
 
 *EasyMiNT* is a GEM based installer for
-[SpareMiNT](/wiki/Main_Page "wikilink"). It installs a folder system that is
+[[SpareMiNT|Main_Page]]. It installs a folder system that is
 nearly conforming to the *UNIX Filesystem Hierarchy Standard*. It also
 installs many tools known from UNIX systems, so you get an system that
 is capable of doing the same things that can be done with other UNIX

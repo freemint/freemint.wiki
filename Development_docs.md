@@ -10,11 +10,11 @@ Compiling the kernel
 --------------------
 
 **To compile the kernel and XaAES you must use gcc. No other compilers
-are supported. See [here](/wiki/Development_tools "wikilink") for details.**
+are supported. See [[here|Development_tools]] for details.**
 
 Compiling a kernel for a specific machine is actually pretty easy!
 
-1.  Get the kernel sources ( via [CVS](/wiki/CVS_repository "wikilink") access
+1.  Get the kernel sources ( via [[CVS|CVS_repository]] access
     or from [nightly builds](http://freemint.org/)).
 2.  Unpack the sources and change into directory "sys".
 3.  If you want to compile a kernel for Milan, type: "make mil".
@@ -40,7 +40,7 @@ Compiling a kernel for a specific machine is actually pretty easy!
 -   ara - ARAnyM.
 -   col - ColdFire CPUs. ~~As of May 2011 this is still not finished,
     but~~ *As of October 2012* is running well on the
-    [FireBee](/wiki/FireBee "wikilink") under FireTOS *and CF native under
+    [[FireBee|FireBee]] under FireTOS *and CF native under
     EmuTOS*.
 -   deb - this creates the same kernel as the 000 kernel, but it
     includes verbose debug information.
@@ -50,10 +50,10 @@ CrossCompiling the kernel
 -------------------------
 
 To compile the kernel and XaAES using the
-[CrossCompiler](/wiki/Development_tools#Cross_Compilers "wikilink") do the
+[[CrossCompiler|Development_tools#Cross_Compilers]] do the
 following steps
 
-1.  Get the kernel sources ( via [CVS](/wiki/CVS_repository "wikilink") access
+1.  Get the kernel sources ( via [[CVS|CVS_repository]] access
     or from [nightly builds](http://freemint.org/)).
 2.  Unpack the sources and change into directory "sys".
 3.  type **make CROSS=yes**
@@ -103,7 +103,7 @@ Kernel modules
 --------------
 
 As of the 30th March, 2011, only the kernel itself and the
-[XaAES](/wiki/XaAES "wikilink") [kernel module](kernel_module "wikilink") is
+[[XaAES|XaAES]] [kernel module](kernel_module "wikilink") is
 compiled for the CPU specific for the target architecture. All other
 modules (device drivers, filesystem drivers etc) and tools are compiled
 for the 68000.
@@ -180,7 +180,7 @@ extension. Various network interface drivers can be found in
 
 The MiNT Kernel provides a *kernel module* interface, for devices and
 drivers that require kernel access. Currently there are two modules
-using this interface, [XaAES](/wiki/XaAES "wikilink") and - from FreeMiNT 1.18
+using this interface, [[XaAES|XaAES]] and - from FreeMiNT 1.18
 - the USB stack.
 
 At the moment this interface is not fully defined or documented, except
@@ -212,8 +212,8 @@ and specifications.
 Debugging
 ---------
 
--   [Control debug facilities](/wiki/Control_debug_facilities "wikilink").
--   [Debug logging](/wiki/Debug_logging "wikilink").
+-   [[Control debug facilities|Control_debug_facilities]].
+-   [[Debug logging|Debug_logging]].
 -   [Debugging through Falcon's serial
     port](/wiki/Debugging_through_Falcon's_serial_port "wikilink").
 

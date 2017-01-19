@@ -44,6 +44,6 @@ WORD *who*;
                                                                                                                                                                                                                                                                                                
   This call makes calls **Pnice()** and **Prenice()** obsolete.                                                                                                                                                                                                                                |
 |                  |                                                                                                                                                                                                                                                                                             |
-| **See Also**     | \[**[Psetpriority](/wiki/Psetpriority "wikilink")()**                                                                                                                                                                                                                                             |
+| **See Also**     | \[[**[Psetpriority|Psetpriority]]()**                                                                                                                                                                                                                                             |
 
 

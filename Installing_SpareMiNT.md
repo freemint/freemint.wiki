@@ -15,7 +15,7 @@ gzipped tarball for a bootstrapping archive in the subdirectory *misc*.
 Once you have successfully installed it, you will be able to update rpm
 with itself.
 
--   [Installing RPM](/wiki/Setup_RPM "wikilink")
+-   [[Installing RPM|Setup_RPM]]
 
 Basic Packages
 --------------

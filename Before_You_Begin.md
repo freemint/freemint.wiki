@@ -14,11 +14,11 @@ If your Atari is not running FreeMiNT yet, here are some useful pages
 you'll want to visit first. They will help you learn more about it and
 show you how to install it on your computer:
 
-[FreeMiNT Section on this Site](/wiki/FreeMiNT "wikilink")  
+[[FreeMiNT Section on this Site|FreeMiNT]]  
 There is an "about freemint" section on this this wiki covering various
 FreeMiNT topics. Make sure you check it out first!
 
-[Installing FreeMiNT by Hand](/wiki/Paul's_guide "wikilink")  
+[[Installing FreeMiNT by Hand|Paul's_guide]]  
 If you're about to install FreeMiNT, be sure to look at this page. It's
 an excellent set of installation notes detailing everything from system
 requirements to specific files and drivers to install.

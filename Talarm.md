@@ -39,6 +39,6 @@ tags:
                                                                                                                                                                                                                                                  
   Since the **Talarm()** provides less precise time measurement, than **Tmalarm()**, and additionally is in fact only a wrapper function maintained for compatibility with older kernel versions, it is advisable to use **Tmalarm()** instead.  |
 |                  |                                                                                                                                                                                                                                               |
-| **See Also**     | **[Tmalarm](/wiki/Tmalarm "wikilink")()**, **[Pause](Pause "wikilink")(), [Psignal](Psignal "wikilink")()**                                                                                                                                         |
+| **See Also**     | **[[Tmalarm|Tmalarm]]()**, **[Pause](Pause "wikilink")(), [Psignal](Psignal "wikilink")()**                                                                                                                                         |
 
 

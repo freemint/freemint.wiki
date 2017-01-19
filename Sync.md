@@ -28,6 +28,6 @@ tags:
 |                  |                                                                                      |
 | **Comments**     | Syncing flushes all filesystems caches and updates the media contents accordingly.   |
 |                  |                                                                                      |
-| **See Also**     | **[Shutdown](/wiki/Shutdown "wikilink")()**                                                |
+| **See Also**     | **[[Shutdown|Shutdown]]()**                                                |
 
 

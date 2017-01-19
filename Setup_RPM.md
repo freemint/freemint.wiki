@@ -10,7 +10,7 @@ keep track of the thousands of files found in an average MiNT
 installation. It makes installing, uninstalling or update software
 packages a piece of cake.
 
-For more informations, see the [RPM FAQ](/wiki/RPM_FAQ "wikilink")
+For more informations, see the [[RPM FAQ|RPM_FAQ]]
 
 Prerequisites
 -------------

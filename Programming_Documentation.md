@@ -6,7 +6,7 @@ tags:
  - Coding
 ---
 
--   [Development docs](/wiki/Development_docs "wikilink") - The FreeMiNT
+-   [[Development docs|Development_docs]] - The FreeMiNT
     programming docs in the Wiki.
 -   [Programming
     docs](http://sparemint.org/cgi-bin/cvsweb/freemint/doc/programmer/) -

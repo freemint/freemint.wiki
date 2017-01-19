@@ -33,7 +33,7 @@ FreeMiNT. A popular program in this category is *wdialog* from Behne &
 Behne. The purpose of this program is to supply **TOS** with the WDialog
 AES extensions first introduced in MagiC. This program is not supposed
 to be used with FreeMiNT, as the functionality supplied by *wdialog* is
-already implemented in [XaAES](/wiki/XaAES "wikilink").
+already implemented in [[XaAES|XaAES]].
 
--   [Compatibility list](/wiki/Compatibility_list "wikilink")
+-   [[Compatibility list|Compatibility_list]]
 

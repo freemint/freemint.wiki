@@ -8,7 +8,7 @@ Preface
 -------
 
 Parts of this document have been copied from the sample
-[xaaes.cnf](/wiki/XaAES#xaaes.cnf "wikilink"), the old user guide, and the
+[[xaaes.cnf|XaAES#xaaes.cnf]], the old user guide, and the
 xaaes sources. As not everything is clear, some items have been marked
 with ?. Currently there are some things missing in this documentation
 but those that are new to the user since version 0.998 should be mostly
@@ -75,7 +75,7 @@ xaaes-startup-directory:
 
 The system resource file has a version number (currently 0.0.14), which
 gives *xaaes014.rsc*. If this file is not found the name defined in
-[xaaes.cnf](/wiki/XaAES#xaaes.cnf "wikilink") is used if present. If not,
+[[xaaes.cnf|XaAES#xaaes.cnf]] is used if present. If not,
 *xaaes.rsc* is used.
 
 There is also a resource file for monochrome display (*xa\_mono.rsc*)
@@ -83,14 +83,14 @@ that reportedly saves memory. Some assistance in updating these
 resources would be useful.
 
 You can choose other resource files for the first two in
-[xaaes.cnf](/wiki/XaAES#xaaes.cnf "wikilink"). For example to get different
+[[xaaes.cnf|XaAES#xaaes.cnf]]. For example to get different
 widgets, there are some in the *widgets* folder.
 
 There are also checkbox and tickbox widget alternatives to the
 *xa\_xtobj.rsc* in the directory *xobj* in the XaAES folder.
 
 For more information on widget and extended widget object file, see
-[Widgets and Buttons](/wiki/XaAES#Widgets_and_Buttons "wikilink") in the
+[[Widgets and Buttons|XaAES#Widgets_and_Buttons]] in the
 section on [Theming and Extended
 Textures](/wiki/XaAES#Theming_and_Extended_Textures "wikilink").
 
@@ -99,7 +99,7 @@ Textures](/wiki/XaAES#Theming_and_Extended_Textures "wikilink").
 XaAES also reads IMG files from a folder called **img** in the current
 XaAES folder. This is needed if you want the textured look. If not
 present, you get the default rendering. This does not affect the use of
-the gradient setting in [xaaes.cnf](/wiki/XaAES#xaaes.cnf "wikilink")
+the gradient setting in [[xaaes.cnf|XaAES#xaaes.cnf]]
 
 For more information on texture files, see [Theming and Extended
 Textures](/wiki/XaAES#Theming_and_Extended_Textures "wikilink").
@@ -122,7 +122,7 @@ Configuration](/wiki/XaAES#Mouse_Configuration "wikilink")
 ### Help File
 
 If the help file **xa\_help.txt** is found its content is displayed in
-the [About](/wiki/XaAES#About "wikilink") window, accessible from XaAES menus.
+the [[About|XaAES#About]] window, accessible from XaAES menus.
 The default help file is English, there also are help files for: CS, DE,
 ES, FR, HU, RU.
 
@@ -177,7 +177,7 @@ unless otherwise mentioned.
 
 #### Mouse
 
-See [Mouse Configuration](/wiki/XaAES#Mouse_Configuration "wikilink") for more
+See [[Mouse Configuration|XaAES#Mouse_Configuration]] for more
 details on setting specific options.
 
 -   **LRMB\_SWAP <bool> (default false)** - Swap left and right mouse
@@ -311,7 +311,7 @@ details on setting specific options.
 
 There are some complex details regarding the use of the *iconify*
 setting in XaAES. For more detailed information see the section on
-[Iconifying](/wiki/XaAES#Iconifying "wikilink").
+[[Iconifying|XaAES#Iconifying]].
 
 -   **ICNFY\_ORIENT <hex value> (default 3)** - Screen start position
     and direction. E.g. icnfy\_orient = 0x103
@@ -349,7 +349,7 @@ setting in XaAES. For more detailed information see the section on
 #### Applications
 
 -   **APP\_OPTIONS <string>** - See
-    [Client-options](/wiki/XaAES#Client-options "wikilink")
+    [[Client-options|XaAES#Client-options]]
 -   **CTLALTA\_SURVIVORS <comma-separated string-list>** - The strings
     are the filename part of the program file, padded with spaces to fit
     8 characters. This is NOT the 'nice' name. So, if your Toswin2
@@ -393,13 +393,13 @@ setting in XaAES. For more detailed information see the section on
     GEM clipboard directory. Eg clipboard = c:\\home\\clipbord
 -   **ACCPATH <character-sequence> (default c:\\)** - Set the location
     that XaAES will try to load accessories from. When ACCPATH is
-    present in the [Environment](/wiki/XaAES#Environment "wikilink") this
+    present in the [[Environment|XaAES#Environment]] this
     precedes the config variable. E.g. accpath = c:\\acc
 
 #### Programs
 
 -   **SNAPSHOT** **<character-sequence>** - Define a snapshot program or
-    screen grabber. The external [snapshot](/wiki/XaAES#SNAPSHOT "wikilink")
+    screen grabber. The external [[snapshot|XaAES#SNAPSHOT]]
     is called with the arguments: '0 T 1 \[x y w h\]' where T=0: full
     screen, T=2: top window If x, y, w, h are provided, this rectangle
     should be snapped. If XaAESSnap is not loaded, the external program
@@ -594,12 +594,12 @@ or less often used functions listed below.
 -   +  + : open window sub menu
 
 -   +  + : Open the screenshot dialog - see
-    [snapshot](/wiki/XaAES#SNAPSHOT "wikilink") config option
+    [[snapshot|XaAES#SNAPSHOT]] config option
 
 -   +  + , +  + :: open or refresh task-manager
 
 -   +  + : Halt system (and execute
-    [SDMASTER](/wiki/XaAES#SDMASTER "wikilink") if set)
+    [[SDMASTER|XaAES#SDMASTER]] if set)
 
 -   +  + : open about
 
@@ -612,7 +612,7 @@ or less often used functions listed below.
 -   +  + : Restore palette in colour depth of 8-bits or less
 
 -   +  + , +  + : Quit XaAES (and execute
-    [SDMASTER](/wiki/XaAES#SDMASTER "wikilink") if set)
+    [[SDMASTER|XaAES#SDMASTER]] if set)
 
 -   +  + : Attempt to recover a system that has locked up
 
@@ -679,7 +679,7 @@ If a *less-than-sign* (&lt;) is preceeded by backslash (escaped, eg.
 
 There is no desktop needed to launch programs as XaAES is able to start
 them itself using the Launcher. It opens the fileselector in
-[LAUNCHPATH](/wiki/XaAES#LAUNCHPATH "wikilink"). You may also select any other
+[[LAUNCHPATH|XaAES#LAUNCHPATH]]. You may also select any other
 directory from where to start a program.
 
 If a client is launched from launchpath, and the entry is a symlink,
@@ -691,7 +691,7 @@ resource and other files.
 
 This option is used to restart the chosen desktop as defined in the
 XaAES configuration file variable
-[SHELL](/wiki/XaAES#Setting_a_Desktop "wikilink"). eg shell =
+[[SHELL|XaAES#Setting_a_Desktop]]. eg shell =
 c:\\teradesk\\desktop.prg
 
 ### Taskmanager
@@ -748,7 +748,7 @@ XaAES](http://xaaes.atariforge.net/docs.php?chapter=6.htm#6.2.2)
 documentation, the following has been added:
 
 -   Alerts have a timestamp and no '|' inside
--   [Environment](/wiki/XaAES#Environment "wikilink"), entries are sorted by
+-   [[Environment|XaAES#Environment]], entries are sorted by
     name
 -   New list-entry "System"
     -   Screen-layout (resolution, bit-depth, pixel-format)
@@ -820,23 +820,23 @@ Environment
 -----------
 
 XaAES uses the following environment variables when available, but they
-do not need to be present in [xaaes.cnf](/wiki/XaAES#xaaes.cnf "wikilink"):
+do not need to be present in [[xaaes.cnf|XaAES#xaaes.cnf]]:
 
--   **ACCPATH** - Set accessories path [Paths](/wiki/XaAES#Paths "wikilink")
+-   **ACCPATH** - Set accessories path [[Paths|XaAES#Paths]]
 -   **TOSRUN** - Define application for running text mode (console)
     programs.
 -   **HOME** - Set the home path, often set in *mint.cnf*. See
-    [Paths](/wiki/XaAES#Paths "wikilink")
+    [[Paths|XaAES#Paths]]
 -   **PATH** - Default search paths. Usually already set by *mint.cnf*
     or the system (console startup script). Used in *shel\_find* for
     locating applications.<span id="SDMASTER"></span>
 -   **SDMASTER** - Shutdown master. If set to an existing program, it is
     executed when leaving XaAES by a hotkey. See
-    [Ctrl-Alt-Shortcuts](/wiki/XaAES#Ctrl-Alt-Shortcuts "wikilink")
+    [[Ctrl-Alt-Shortcuts|XaAES#Ctrl-Alt-Shortcuts]]
 
 Environment variables are also used when setting a desktop to be used
-with XaAES, see [Setting a Desktop](/wiki/XaAES#Setting_a_Desktop "wikilink")
-under [xaaes.cnf](/wiki/XaAES#xaaes.cnf "wikilink").
+with XaAES, see [[Setting a Desktop|XaAES#Setting_a_Desktop]]
+under [[xaaes.cnf|XaAES#xaaes.cnf]].
 
 -   **SDL\_VIDEODRIVER** - Help control video rendering on ARAnyM when
     using fVDI. E.g. setenv SDL\_VIDEODRIVER gem
@@ -850,7 +850,7 @@ Mouse Configuration
 -------------------
 
 In the XaAES configuration file (''
-[xaaes.cnf](/wiki/XaAES#xaaes.cnf "wikilink") ''), there are various
+[[xaaes.cnf|XaAES#xaaes.cnf]] ''), there are various
 configuration settings available for the mouse and the mousewheel.
 
 ### Swapping Mouse Buttons
@@ -1132,7 +1132,7 @@ affected the reliability of the format, in that not all 24 bit XIMG
 format images are compatible with XaAES.
 
 XaAES can now look for images in folders other than the default *IMG*
-folder in its own directory (see: [Feel](/wiki/XaAES#Feel "wikilink")).
+folder in its own directory (see: [[Feel|XaAES#Feel]]).
 
 ### Colour Palette Troubleshooting
 
@@ -1149,7 +1149,7 @@ versions of which was supplied with **Jinnee** desktop replacement. It
 can be found by the names of **NVDI.PAL**, and **ALTERNAT.PAL**.
 **fVDI** has the ability to load a palette file at boot time, if your
 system uses that VDI replacement. XaAES now comes with the palette file
-**XAAES/PAL/GEM.PAL** (see: [Feel](/wiki/XaAES#Feel "wikilink")).
+**XAAES/PAL/GEM.PAL** (see: [[Feel|XaAES#Feel]]).
 
 Colour palettes can be edited and created on most systems using
 **XCONTROL**'s colour palette tool. With graphical desktop set up to use
@@ -1189,7 +1189,7 @@ XaAES can also use a checkbox and radio button RSC resource. Again these
 widget files are a standard format, with a specific unnamed tree
 structure. Each widget type consists of four images unselected,
 selected, disabled and focused. By default XaAES will read this from the
-location **XAAES/XA\_XTOBJ.RSC** (see: [Feel](/wiki/XaAES#Feel "wikilink")).
+location **XAAES/XA\_XTOBJ.RSC** (see: [[Feel|XaAES#Feel]]).
 
 When creating themes, sometimes it is better to add a background to the
 images and icons. However, if you are doing a widget set for any theme,
@@ -1329,7 +1329,7 @@ Miscellaneous
 
 -   By pressing  + the selected list-entry is copied to the Clipboard.
 -   All XaAES-windows are resizable.
--   [Keyboard](/wiki/XaAES#Keyboard "wikilink") navigation in all lists:
+-   [[Keyboard|XaAES#Keyboard]] navigation in all lists:
     -   List is selected
         -     
             open tree

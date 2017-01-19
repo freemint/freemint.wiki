@@ -5,7 +5,7 @@ layout: wiki
 ---
 
 This page needs to be created! A starting point would be
-[this](/wiki/Paul's_guide "wikilink") guide written by Paul Wratt.
+[[this|Paul's_guide]] guide written by Paul Wratt.
 
 In the mean time, you can check FreeMiNT 1.16.1 beta [release
 notes](http://sparemint.org/sparemint/mint/kernel/1.16.1/readme.txt)

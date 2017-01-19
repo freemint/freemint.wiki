@@ -12,23 +12,23 @@ The FreeMiNT CVS repository contains the following projects:
 -   **FreeMiNT/XaAES** - the kernel and AES.
     -   [Disk and filesystem
         tools](/wiki/Disk_and_filesystem_tools "wikilink")
-    -   [TosWin2](/wiki/TosWin2 "wikilink")
-    -   [HypView](/wiki/HypView "wikilink")
+    -   [[TosWin2|TosWin2]]
+    -   [[HypView|HypView]]
 -   **Libraries**
     -   **[mintlib](mintlib "wikilink")** - MiNT's "libc".
-    -   **[FDLIBM](/wiki/FDLIBM "wikilink")** - MiNT's "libm".
+    -   **[[FDLIBM|FDLIBM]]** - MiNT's "libm".
     -   **[GEMlib](http://arnaud.bercegeay.free.fr/gemlib/)** - AES and
         VDI bindings.
-    -   **[GEMma](/wiki/GEMma "wikilink")** - GEM dialog library as shared
+    -   **[[GEMma|GEMma]]** - GEM dialog library as shared
         library (SLB).
-    -   **[CFLib](/wiki/CFLib "wikilink")** - GEM dialog library/toolkit.
+    -   **[[CFLib|CFLib]]** - GEM dialog library/toolkit.
 -   **Tools**
     -   **[mintbin](mintbin "wikilink")** - MiNT helper tools; mainly
         outdated (not needed anymore) but two of them are still valid:
         [stack](stack "wikilink") and [flags](flags "wikilink").
-    -   **[Phoenix](/wiki/Phoenix "wikilink")** - relational database.
+    -   **[[Phoenix|Phoenix]]** - relational database.
     -   **[qed](qed "wikilink")** - text editor.
-    -   **[Smurf](/wiki/Smurf "wikilink")** - image processing.
+    -   **[[Smurf|Smurf]]** - image processing.
     -   **[vlogin](vlogin "wikilink")** - graphical login for MiNTOS.
         Incomplete and apparently abandoned.
     -   **[xg](xg "wikilink")** - X-server for MiNT. Runs X-applications
@@ -134,7 +134,7 @@ SpareMiNT CVS
 Whole [SpareMiNT website](http://sparemint.org/sparemint) is placed in
 CVS so you can make use [patch](patch "wikilink") and
 [diff](diff "wikilink") tools for making changes and send them to
-[FreeMiNT mailing list](/wiki/FreeMiNT_mailing_list "wikilink").
+[[FreeMiNT mailing list|FreeMiNT_mailing_list]].
 
 How to access the CVS
 ---------------------

@@ -13,7 +13,7 @@ Contains the full path to the system directory.
 
 <!-- -->
 
-[PATH](/wiki/PATH "wikilink")  
+[[PATH|PATH]]  
 Contains one or more locations where the binarys are kept
 
 <!-- -->
@@ -28,20 +28,20 @@ Is initially set to the same value as SYSDIR.
 
 <!-- -->
 
-[UNIXMODE](/wiki/UNIXMODE "wikilink")  
+[[UNIXMODE|UNIXMODE]]  
 Set to "/brUs" initially.
 
 <!-- -->
 
-[PCONVERT](/wiki/PCONVERT "wikilink")  
+[[PCONVERT|PCONVERT]]  
 Set to "PATH,HOME,SHELL".
 
 <!-- -->
 
-[PS1](/wiki/PS1 "wikilink")  
+[[PS1|PS1]]  
 Set the promt.
 
 <!-- -->
 
-[PWD](/wiki/PWD "wikilink")  
+[[PWD|PWD]]  
 Print working directory

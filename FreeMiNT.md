@@ -19,12 +19,12 @@ adopted by Atari Corp. It is compatible with
 functionality not available in any other TOS-compatible operating
 system.
 
--   [The origins of FreeMiNT](/wiki/The_origins_of_FreeMiNT "wikilink")
+-   [[The origins of FreeMiNT|The_origins_of_FreeMiNT]]
 -   Read more about [compatibility](compatibility "wikilink")
--   [Features](/wiki/Features "wikilink")
+-   [[Features|Features]]
 
 **The current release is FreeMiNT 1.18.0. See the
-[downloads-section](/wiki/FreeMiNT_downloads "wikilink") for details.**
+[[downloads-section|FreeMiNT_downloads]] for details.**
 
 FreeMiNT vs SpareMiNT
 ---------------------
@@ -32,7 +32,7 @@ FreeMiNT vs SpareMiNT
 **FreeMiNT** is the name of the actual operating system, consisting of a
 [kernel](http://en.wikipedia.org/wiki/Kernel_%28computing%29) and a
 [GEM](http://en.wikipedia.org/wiki/Graphical_Environment_Manager)
-compatible AES ([XaAES](/wiki/XaAES "wikilink")). This is all you have to
+compatible AES ([[XaAES|XaAES]]). This is all you have to
 install if you only want to be able to run GEM-programs concurrently
 (ie. multi-tasking).
 

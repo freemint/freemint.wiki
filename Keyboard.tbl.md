@@ -25,7 +25,7 @@ mean ASCII value 0, not the character "0".
 ### Header
 
 The first two bytes will always contain the hexadecimal value 2772. Byte
-three is zero, and byte four is the [AKP code](/wiki/AKP_code "wikilink") of
+three is zero, and byte four is the [[AKP code|AKP_code]] of
 keyboard language.
 
 ### Standard tables

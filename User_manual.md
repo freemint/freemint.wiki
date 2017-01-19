@@ -12,7 +12,7 @@ computers and clones. It is compatible with TOS, but adds a lot of new
 functionality not available in any other TOS-compatible operating
 system.
 
--   Allows any number of GEM (with [XaAES](/wiki/XaAES "wikilink") running)
+-   Allows any number of GEM (with [[XaAES|XaAES]] running)
     and TOS programs to run concurrently.
 -   Has memory protection to improve security and stability.
 -   Has built in network support and drivers for all existing networking
@@ -33,8 +33,8 @@ also replace most of
 [BIOS](http://removers.free.fr/wikipendium/wakka.php?wiki=BIOS) and
 [XBIOS](http://removers.free.fr/wikipendium/wakka.php?wiki=XBIOS). The
 ROM AES can be replaced by the FreeMiNT kernel module
-[XaAES](/wiki/XaAES "wikilink") or by some other AES like
-[N.AES](/wiki/N.AES "wikilink") or [MyAES](MyAES "wikilink").
+[[XaAES|XaAES]] or by some other AES like
+[[N.AES|N.AES]] or [MyAES](MyAES "wikilink").
 
 FreeMiNT implements all features from TOS. It also adds a lot of it's
 own, like networking, multiuser support, process control and most
@@ -45,7 +45,7 @@ Installation
 
 See the [installation guide](installation_guide "wikilink") for details
 on how to install FreeMiNT on your computer. Get the latest version from
-the [FreeMiNT downloads](/wiki/FreeMiNT_downloads "wikilink").
+the [[FreeMiNT downloads|FreeMiNT_downloads]].
 
 The unified filesystem (**U:\\**)
 ---------------------------------
@@ -95,7 +95,7 @@ protection an extremely useful feature for two reasons:
 -   As a developer tool. Memory protection will tell you when you forgot
     to initialize a pointer ;)
 
-More about [memory protection](/wiki/Memory_Protection "wikilink").
+More about [[memory protection|Memory_Protection]].
 
 However, some programs needs to access other programs' memory due to how
 they're designed. GEM programs and accessories often interacts this way.
@@ -152,7 +152,7 @@ version, and one for the release version.
 
 **Warning:** since version 1.16.0 FreeMiNT ignores "**multitos**" folder
 in the root of your boot-drive (done for backward compatibility with
-[MultiTOS](/wiki/MultiTOS "wikilink")).
+[[MultiTOS|MultiTOS]]).
 
 Configuration
 -------------
@@ -168,8 +168,8 @@ pressing the key next to the menu entry.
     when you don't want/need to boot FreeMiNT.
 2.  Load external XFS: Normally set to **yes**. If set to **no**,
     filesystem drivers are not loaded. You will then not be able to
-    access other filesystems than [FAT](/wiki/FAT "wikilink") and
-    [FAT32](/wiki/FAT32 "wikilink").
+    access other filesystems than [[FAT|FAT]] and
+    [[FAT32|FAT32]].
 3.  Load external XDD. Normally set to **yes**. If set to **no**, no
     device drivers will be loaded.
 4.  Execute AUTO PRGs: Normally set to **yes**. If set to **no**,
@@ -212,7 +212,7 @@ file is where you start.
 
 **xaaes\\[xaaes.cnf](xaaes.cnf "wikilink")**  
 Similar to **mint.cnf**, this file contains settings relevant to
-[XaAES](/wiki/XaAES "wikilink").
+[[XaAES|XaAES]].
 
 ### Keyboard layout
 
@@ -220,7 +220,7 @@ If your language is not directly supported by TOS, or if you use
 non-standard keyboard (e.g. a PC- or Mac-keyboard) you will probably
 need to modify the keyboard layout in FreeMiNT to match the physical
 layout of your keyboard. Traditionally this has been done by a small
-auto folder [TSR](/wiki/TSR "wikilink") that installs a new keymap. This will
+auto folder [[TSR|TSR]] that installs a new keymap. This will
 also work with FreeMiNT, but a safer way of remapping the keyboard is to
 let FreeMiNT do it by loading a keyboard layout file during boot. If the
 file **[keyboard.tbl](keyboard.tbl "wikilink")** is present in the
@@ -231,8 +231,8 @@ This has a few advantages over the traditional TSR-solution:
 
 -   Clean and safe.
 -   The ALT-key can be used as a modifier.
--   On the [Milan](/wiki/Milan "wikilink") and under
-    [ARAnyM](/wiki/ARAnyM "wikilink"), the AltGr-key can also be used as a
+-   On the [[Milan|Milan]] and under
+    [[ARAnyM|ARAnyM]], the AltGr-key can also be used as a
     [modifier](modifier "wikilink").
 -   [Deadkeys](http://en.wikipedia.org/wiki/Dead_key) are supported,
     very handy if your language has more than a handful of accented
@@ -267,16 +267,16 @@ Currently supported filesystems:
     [host.xfs](host.xfs "wikilink"))
 
 When you partition a hard drive for use with GEM, all partitions are
-usually set up with the [FAT](/wiki/FAT "wikilink") filesystem. If you want to
+usually set up with the [[FAT|FAT]] filesystem. If you want to
 use other filesystems, you have to do two things:
 
 1.  Copy the required filesystem driver to the [system
     folder](system_folder "wikilink").
 2.  Initialize at least one partition with the new filesystem.
 
-[Case sensitivity](/wiki/Case_sensitivity "wikilink")
+[[Case sensitivity|Case_sensitivity]]
 
-[File and Path name Lengths](/wiki/File_and_Path_name_Lengths "wikilink")
+[[File and Path name Lengths|File_and_Path_name_Lengths]]
 
 ### VFAT and FAT32
 
@@ -301,7 +301,7 @@ filesystem. FAT32 partitions can not be accessed from TOS.
 VFAT/FAT32 in FreeMiNT is fully compatible with Windows VFAT/FAT32, so
 if you use a harddisk driver that understands PC-partitioned disks you
 can directly attach a disk formatted under Windows as FAT32 to Atari and
-read/write files from/to it. [MagiC](/wiki/MagiC "wikilink") offers similar
+read/write files from/to it. [[MagiC|MagiC]] offers similar
 option but it's much slower with accessing such drive.
 
 **Limits**
@@ -318,7 +318,7 @@ option but it's much slower with accessing such drive.
 
 This filesystem is used by linux. It has several advantages over FAT,
 and if you want to install e.g.
-[EasyMiNT](/wiki/SpareMiNT_derivates "wikilink") it's mandatory. This
+[[EasyMiNT|SpareMiNT_derivates]] it's mandatory. This
 partition type is required if you intend to install SpareMiNT (RPM),
 GentooMiNT, or build software that uses advanced make and configure
 scripts. To use this filesystem perform the following steps:
@@ -399,12 +399,12 @@ The following device drivers are a part of the FreeMiNT project:
     (Milan).
 -   [xconout2.xdd](xconout2.xdd "wikilink") - implements
     u:/dev/xconout2. This must be installed if you use
-    [TosWin2](/wiki/TosWin2 "wikilink")'s console window.
+    [[TosWin2|TosWin2]]'s console window.
 -   dummy.xdd - Just a test driver, no need to install.
--   [inet4.xdd](inet4.xdd "wikilink") - [TCP/IP](/wiki/TCP/IP "wikilink")
+-   [[inet4.xdd](inet4.xdd "wikilink") - [TCP/IP|TCP/IP]]
     interface. This is an exception from the other drivers. It does not
     provide a hardware driver directly, but implements the
-    [TCP/IP](/wiki/TCP/IP "wikilink") networking protocol.
+    [[TCP/IP|TCP/IP]] networking protocol.
 
 ### Network hardware drivers
 
@@ -425,7 +425,7 @@ project:
     ethernet adapter.
 -   [lance.xif](lance.xif "wikilink")
 -   [pamsdma.xif](pamsdma.xif "wikilink")
--   [biodma.xif](/wiki/BioDMA "wikilink") - Driver for the BioData ACSI
+-   [[biodma.xif|BioDMA]] - Driver for the BioData ACSI
     ethernet adapter.
 -   [riebl\*.xif](riebl.xif "wikilink") - Suite of drivers for the
     various Riebl ethernet adapters.
@@ -441,7 +441,7 @@ project:
     PLIP protocol is not compatible with the PLIP protocol as
     implemented under Linux.
 
-[Third party network drivers.](/wiki/Third_party_network_drivers. "wikilink")
+[[Third party network drivers.|Third_party_network_drivers.]]
 
 System extensions
 -----------------
@@ -454,9 +454,9 @@ applications to use networking.
 
 ### XaAES
 
-[XaAES](/wiki/XaAES "wikilink") is a FreeMiNT [kernel
+[[XaAES|XaAES]] is a FreeMiNT [kernel
 module](kernel_module "wikilink") which replaces the AES. The
-documentation is available [here](/wiki/XaAES "wikilink").
+documentation is available [[here|XaAES]].
 
 Time management
 ---------------
@@ -472,15 +472,15 @@ On stock computers you can run FreeMiNT without any additions. However,
 accelerated computers, clones or virtual machines often needs some
 additional tools or special considerations to run FreeMiNT.
 
--   [Afterburner](/wiki/Afterburner "wikilink")
--   [Hades](/wiki/Hades "wikilink")
--   [Milan](/wiki/Milan "wikilink")
--   [CT2](/wiki/CT2 "wikilink")
--   [CT60/63](/wiki/CT60/63 "wikilink")
--   [Falcon/FX](/wiki/Falcon/FX "wikilink")
--   [FireBee](/wiki/FireBee "wikilink")
--   [ARAnyM](/wiki/ARAnyM "wikilink")
--   [Hatari](/wiki/Hatari "wikilink")
+-   [[Afterburner|Afterburner]]
+-   [[Hades|Hades]]
+-   [[Milan|Milan]]
+-   [[CT2|CT2]]
+-   [[CT60/63|CT60/63]]
+-   [[Falcon/FX|Falcon/FX]]
+-   [[FireBee|FireBee]]
+-   [[ARAnyM|ARAnyM]]
+-   [[Hatari|Hatari]]
 
 Tips & tricks
 -------------

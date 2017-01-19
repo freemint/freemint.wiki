@@ -45,6 +45,6 @@ WORD *namelen*;
 | **Return Value** | **Dreadlabel()** returns **E\_OK** on success or a negative GEMDOS error code otherwise.               |
 | **Comments**     | Not all filesystems understand the concept of a disk label.                                            |
 |                  |                                                                                                        |
-| **See Also**     | **[Dwritelabel](/wiki/Dwritelabel "wikilink")()**                                                            |
+| **See Also**     | **[[Dwritelabel|Dwritelabel]]()**                                                            |
 
 

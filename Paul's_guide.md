@@ -18,7 +18,7 @@ System Requirements
 
 CPU : 68000, 68030, 68040 or 68060.  
 RAM : 4Mb is minimum, atleast 14Mb is recommended.  
-Disk space : 3Mb free on your boot partition. To install [SpareMiNT](/wiki/SpareMiNT "wikilink") or [EasyMiNT](http://atari.st-katharina-apotheke.de/) a free partition of atleast 244Mb is also required.  
+Disk space : 3Mb free on your boot partition. To install [[SpareMiNT|SpareMiNT]] or [EasyMiNT](http://atari.st-katharina-apotheke.de/) a free partition of atleast 244Mb is also required.  
 
 ### Emulators and Setups
 
@@ -248,13 +248,13 @@ For a standard Atari ST/STe the following files should be used:
 ### Atari Falcon and TT/030
 
 For a standard Atari Falcon 030, Falcon fitted with
-[CT2](/wiki/CT2 "wikilink") or [BlowUp FX](Falcon/FX "wikilink") and Atari
+[[CT2|CT2]] or [BlowUp FX](Falcon/FX "wikilink") and Atari
 TT/030 the following files should be used:
 
 -   mint030.prg - the kernel compiled for any 68030 processor
 -   xaaes030.km - the XaAES kernel module for any 68030 processor
 
-### Atari Falcon [CT60/CT63](/wiki/CT60/63 "wikilink")
+### Atari Falcon [[CT60/CT63|CT60/63]]
 
 For a Falcon fitted with a CT60 or CT63 the following files should be
 used:
@@ -262,33 +262,33 @@ used:
 -   mint060.prg - the kernel compiled for any 68060 processor
 -   xaaes060.km - the XaAES kernel module for any 68060 processor
 
-### Atari Falcon with [Afterburner](/wiki/Afterburner "wikilink")
+### Atari Falcon with [[Afterburner|Afterburner]]
 
-For a Falcon fitted with an [Afterburner](/wiki/Afterburner "wikilink") the
+For a Falcon fitted with an [[Afterburner|Afterburner]] the
 following files must be used:
 
 -   mint040.prg - kernel compiled for any 68040 processor
 -   xaaes040.km - the XaAES kernel module for any 68040 processor
 
-### [Milan](/wiki/Milan "wikilink")
+### [[Milan|Milan]]
 
-For a [Milan](/wiki/Milan "wikilink") - both Milan040 and Milan060 - the
+For a [[Milan|Milan]] - both Milan040 and Milan060 - the
 following files should be used:
 
 -   mintmil.prg - the kernel compiled for any Milan
 -   xaaes040.km - the XaAES kernel module for any 68040 processor
 
-### [Hades](/wiki/Hades "wikilink") 040
+### [[Hades|Hades]] 040
 
-For a [Hades](/wiki/Hades "wikilink") fitted with a 68040 the following files
+For a [[Hades|Hades]] fitted with a 68040 the following files
 should be used:
 
 -   mint040.prg - the kernel compiled for any 040 processor
 -   xaaes040.km - the XaAES kernel module for any 68040 processor
 
-### [Hades](/wiki/Hades "wikilink") 060
+### [[Hades|Hades]] 060
 
-For a [Hades](/wiki/Hades "wikilink") fitted with a 68060 the following files
+For a [[Hades|Hades]] fitted with a 68060 the following files
 should be used:
 
 -   mint060.prg - the kernel compiled for any 060 processor

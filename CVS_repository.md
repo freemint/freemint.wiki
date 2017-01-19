@@ -63,4 +63,4 @@ cvs -z5 -d:pserver:cvsanon@sparemint.org:/mint co sparemint
 See Also
 --------
 
-The wiki [CVS](/wiki/CVS "wikilink") page.
+The wiki [[CVS|CVS]] page.

@@ -55,6 +55,6 @@ WORD *pri*; '''
 |                  |                                                                                                                                                                                                                               |
 | **Comments**     | This call makes calls **Pnice()** and **Prenice()** obsolete.                                                                                                                                                                 |
 |                  |                                                                                                                                                                                                                               |
-| **See Also**     | **[Pgetpriority()](/wiki/Pgetpriority() "wikilink")**                                                                                                                                                                               |
+| **See Also**     | **[[Pgetpriority()|Pgetpriority()]]**                                                                                                                                                                               |
 
 

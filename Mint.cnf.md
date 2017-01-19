@@ -47,7 +47,7 @@ filesystem drivers are loaded at this point, so the progam to be
 executed can be located on any valid filesystem. However, GEM is not
 initialized at this point so only TOS programs can be executed. This
 command is normally used to run programs or scripts to initialize e.g.
-[MiNTnet](/wiki/MiNTnet "wikilink") or other system services. Example:
+[[MiNTnet|MiNTnet]] or other system services. Example:
 
 ``` bash
 exec c:\mint\bin\sh.ttp c:/mint/bin/fscheck.sh

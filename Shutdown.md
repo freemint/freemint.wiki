@@ -49,6 +49,6 @@ tags:
 |                  |                                                                                                                                                                                               |
 | **Comments**     | You need root privileges to shut the system down.                                                                                                                                             |
 |                  |                                                                                                                                                                                               |
-| **See Also**     | **[Sync](/wiki/Sync "wikilink")()**                                                                                                                                                                 |
+| **See Also**     | **[[Sync|Sync]]()**                                                                                                                                                                 |
 
 

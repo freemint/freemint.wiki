@@ -13,7 +13,7 @@ Installation
 ============
 
 -   Copy mgw.prg to your MultiTOS or MiNT folder on your boot device
--   Add the following lines to your [Mint.cnf](/wiki/Mint.cnf "wikilink")
+-   Add the following lines to your [[Mint.cnf|Mint.cnf]]
 
 ``` bash
 # start Draconis to MiNT-Net gateway

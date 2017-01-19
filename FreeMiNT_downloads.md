@@ -17,7 +17,7 @@ described in the [installation guide](installation_guide "wikilink").
 
 The current stable version is FreeMiNT 1.18.0.
 
--   [Details](/wiki/Details "wikilink")
+-   [[Details|Details]]
 -   Download [FreeMiNT 1.18.0](http://www.freemint.org/builds/freemint/)
 
 Development Downloads

@@ -34,6 +34,6 @@ tags:
 |                  |                                                                                                 |
 | **Caveats**      | The **Slbclose()** call must me made from user mode, or **SIGSYS** will be generated otherwise. |
 |                  |                                                                                                 |
-| **See Also**     | **[Slbopen](/wiki/Slbopen "wikilink")()**                                                             |
+| **See Also**     | **[[Slbopen|Slbopen]]()**                                                             |
 
 

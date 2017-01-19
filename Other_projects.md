@@ -8,10 +8,10 @@ fVDI CVS
 ========
 
 [fVDI](http://www.klockars.net/fvdi.html) is natural supplement for
-[SpareMiNT](/wiki/SpareMiNT "wikilink") based setups, especially on
+[[SpareMiNT|SpareMiNT]] based setups, especially on
 [ARAnyM](http://aranym.sourceforge.net/)/[AFROS](http://aranym.sourceforge.net/afros.html)
 where it offers accelerated blitting capabilities. It is also the only
-supported and developed [VDI](/wiki/VDI "wikilink") so far.
+supported and developed [[VDI|VDI]] so far.
 
 How to access the CVS
 ---------------------

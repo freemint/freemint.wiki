@@ -10,10 +10,10 @@ Introduction
 Contribution to any Free Software / Open Source project (where FreeMiNT
 is no exception) consists mainly from submitting so called "patches".
 This submission is generally done in some public mailing list, in our
-case [FreeMiNT mailing list](/wiki/FreeMiNT_mailing_list "wikilink") where
+case [[FreeMiNT mailing list|FreeMiNT_mailing_list]] where
 these patches are send as attachments with some explanation what they
 change and why. Another (preferred) way is to create / update an issue
-in [Bugtracker](/wiki/Bugtracker "wikilink").
+in [[Bugtracker|Bugtracker]].
 
 Patch is (usually) small text file which contains differences between
 your (changed) file and file in its original state. These differences
@@ -92,7 +92,7 @@ Making patches offline was typical for times before
 
 <!-- -->
 
--   [Create a patch](/wiki/Create_a_patch "wikilink").
+-   [[Create a patch|Create_a_patch]].
 
 Submitting rules
 ----------------

@@ -285,7 +285,7 @@ that are compiled for FreeMiNT 1.16.0.
 
 FreeMiNT 1.16.0 doesn't use the underlying TOS for file system access
 anymore. The kernel will only use it's own (V)FAT(32) file system
-driver. The old TOSFS is removed, the [NEWFATFS](/wiki/NEWFATFS "wikilink")
+driver. The old TOSFS is removed, the [[NEWFATFS|NEWFATFS]]
 directive in the MINT.CNF file will be ignored if present.
 
 #### New options

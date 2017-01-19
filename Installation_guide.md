@@ -19,14 +19,14 @@ Depending on your needs, FreeMiNT can be set up in many different ways.
 There are three common FreeMiNT setups:
 
 1.  Basic setup, booting into the Atari TOS desktop.
-2.  Basic setup but with [XaAES](/wiki/XaAES "wikilink") replacing the TOS
+2.  Basic setup but with [[XaAES|XaAES]] replacing the TOS
     desktop and AES.
 3.  Full "unix-like" setup. Not recommended on 68000-machines.
 
 The first two are covered by this installation guide. The last is
 covered by the [SpareMiNT installation
 guide](/wiki/Installing_SpareMiNT "wikilink") or by other FreeMiNT
-distributions like [EasyMiNT](/wiki/SpareMiNT_derivates "wikilink") (based on
+distributions like [[EasyMiNT|SpareMiNT_derivates]] (based on
 SpareMiNT and highly recommended!) or
 [Gentoo](http://gentoo.atariforge.net).
 
@@ -63,13 +63,13 @@ drive. You only need enough to unpack the FreeMiNT archive.
 **Exception** - some systems requires additional drivers or system tools
 to be installed before you can install FreeMiNT. Don't disable these!
 
--   [Afterburner](/wiki/Afterburner "wikilink")
--   [Hades](/wiki/Hades "wikilink")
--   [Milan](/wiki/Milan "wikilink")
--   [CT2](/wiki/CT2 "wikilink")
--   [CT60/63](/wiki/CT60/63 "wikilink")
--   [Falcon/FX](/wiki/Falcon/FX "wikilink")
--   [FireBee](/wiki/FireBee "wikilink")
+-   [[Afterburner|Afterburner]]
+-   [[Hades|Hades]]
+-   [[Milan|Milan]]
+-   [[CT2|CT2]]
+-   [[CT60/63|CT60/63]]
+-   [[Falcon/FX|Falcon/FX]]
+-   [[FireBee|FireBee]]
 
 ### 2. Unpack archive
 
@@ -89,7 +89,7 @@ Open the **MINT**-folder. You will find a program called
 questions you need to answer.
 
 1.  The path to your [home folder](home_folder "wikilink") (optional).
-2.  Do you want to use [XaAES](/wiki/XaAES "wikilink")? (recommended!)
+2.  Do you want to use [[XaAES|XaAES]]? (recommended!)
     1.  The path to your desktop program (optional).
     2.  The path where you keep your accessories (optional).
     3.  Left- or righthanded mouse.

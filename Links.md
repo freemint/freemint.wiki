@@ -44,7 +44,7 @@ and not apps here) out there, please expand this list.
 
 ### IRC
 
--   Our [IRC-Server](/wiki/IRC-Server "wikilink")
+-   Our [[IRC-Server|IRC-Server]]
 
 ### Other
 

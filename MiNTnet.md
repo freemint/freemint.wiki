@@ -122,7 +122,7 @@ details in **/etc/sysconfig/defaultroute**.
 After you have your machine connected to the internet, and the IP
 address method decided on, the next thing is to provide a gateway that
 supports any applications that might use it.
-[GlueSTiK](/wiki/GlueSTiK "wikilink") is currently found in the **tools**
+[[GlueSTiK|GlueSTiK]] is currently found in the **tools**
 folder of any FreeMiNT distribution archive, which allows internet
 access to applications and utilities using the STiK or Sting TCP/IP
 stack. *MGW* (MiNTnet GateWay), also in the **tools** folder, allow

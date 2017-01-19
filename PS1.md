@@ -10,7 +10,7 @@ layout: wiki
 |            a screenshot of xaaes 1.18-alpha and toswin2           |
 
 PS1 sets the prompt when you are using a console like
-[TosWin2](/wiki/TosWin2 "wikilink") or [Conholio](Conholio "wikilink") and the
+[[TosWin2|TosWin2]] or [Conholio](Conholio "wikilink") and the
 bash. By default it displays who you are, which computer u are using and
 where you are on the filesystem. See the exaple below to display the
 settings.
@@ -23,7 +23,7 @@ echo $PS1
 In this example, the escape sequences **\\u** is the username of the
 current user ( ragnar here, see image ), **\\h** is the hostname up to
 the first *.* ( here, thorwal.aventurien.lan only thorwal will be
-displayed ) and **$[PWD](/wiki/PWD "wikilink")** is the working directory.
+displayed ) and **$[[PWD|PWD]]** is the working directory.
 
 The "@", ":" and "&gt;" separates each variable from eacho other and
 makes the look easier to understand.
