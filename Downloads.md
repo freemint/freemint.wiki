@@ -13,7 +13,7 @@ to other distros belongs in the "Links"-section. -Jo Even)*
 
 SpareMiNT packages can be downloaded via
 [HTTP](#http-downloads) and [FTP](#ftp-downloads)
-as binary package or [[source distributions|#Source_Downloads]].
+as binary package or [source distributions](#source-downloads).
 
 Distributions
 -------------
