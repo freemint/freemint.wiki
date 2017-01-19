@@ -38,7 +38,7 @@ some cases you'd want to do this manually. If so, please check [[this guide|Inst
 Installing FreeMiNT
 -------------------
 
-**NB! This installation guide refers to a [setup utility](installer "wikilink") that's still in development. July 2011: I
+**NB! This installation guide refers to a [[setup utility|installer]] that's still in development. July 2011: I
 have stopped working on this tool until the FreeMiNT build has been
 revised. There might not be any need for an installer in the future :)**
 
@@ -85,7 +85,7 @@ Open the **MINT**-folder. You will find a program called
 **install.prg**. Start this program. It will now ask you a series of
 questions you need to answer.
 
-1.  The path to your [home folder](home_folder "wikilink") (optional).
+1.  The path to your [[home folder|home_folder]] (optional).
 2.  Do you want to use [[XaAES|XaAES]]? (recommended!)
     1.  The path to your desktop program (optional).
     2.  The path where you keep your accessories (optional).

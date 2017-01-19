@@ -18,7 +18,7 @@ Feature list
 -   When installing from scratch:
     -   Asks the user a few questions (desktop, some paths).
     -   Edits mint.cnf and xaaes.cnf accordingly.
-    -   If the [tools](minttool.zip "wikilink") are present, the system
+    -   If the [[tools|minttool.zip]] are present, the system
         is set up to use them (TosWin, fscheck).
 -   When upgrading an existing installation:
     -   Binary files are overwritten.

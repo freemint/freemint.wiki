@@ -350,7 +350,7 @@ Original SpareMiNT installation docs
 **These docs are only kept for historical reasons.**
 
 These documents assumes that FreeMiNT has been installed as described in
-the [installation guide](installation_guide "wikilink").
+the [[installation guide|installation_guide]].
 
 -   [Setup RPM](http://www.sparemint.org/sparemint/misc/rpm-install.txt)
 -   [Install

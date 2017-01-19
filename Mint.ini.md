@@ -6,7 +6,7 @@ layout: wiki
 
 This file is automatically created, so any comments you might add will
 be lost the next time FreeMiNT alters this file. There is normally no
-need to edit this file manually, all options can be set in the [boot menu](boot_menu "wikilink"). The only exception is the boot delay, which
+need to edit this file manually, all options can be set in the [[boot menu|boot_menu]]. The only exception is the boot delay, which
 can only be altered by editing this file.
 
 Example **mint.ini**:

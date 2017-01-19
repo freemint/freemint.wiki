@@ -12,8 +12,8 @@ to other distros belongs in the "Links"-section. -Jo Even)*
 ------------------------------------------------------------------------
 
 SpareMiNT packages can be downloaded via
-[HTTP](#HTTP_Downloads "wikilink") and [FTP](#FTP_Downloads "wikilink")
-as binary package or [source distributions](#Source_Downloads "wikilink").
+[[HTTP](#HTTP_Downloads "wikilink") and [FTP|#FTP_Downloads]]
+as binary package or [[source distributions|#Source_Downloads]].
 
 Distributions
 -------------
@@ -34,7 +34,7 @@ SpareMiNT distribution maintainer).
 
 For those of you wishing to contribute to the distribution, a fully
 functioning SRPM package needs to be supplied complete with MiNT
-patches. If you are unsure as to what or how to contribute, see [how to contribute](how_to_contribute "wikilink") and the [waiting packages list](http://www.sparemint.org/sparemint/html/todo.html#waiting)
+patches. If you are unsure as to what or how to contribute, see [[how to contribute|how_to_contribute]] and the [waiting packages list](http://www.sparemint.org/sparemint/html/todo.html#waiting)
 
 HTTP Downloads
 --------------

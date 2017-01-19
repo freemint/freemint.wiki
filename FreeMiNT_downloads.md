@@ -10,7 +10,7 @@ Binary downloads
 ----------------
 
 These archives contains all files necessary to install FreeMiNT/XaAES as
-described in the [installation guide](installation_guide "wikilink").
+described in the [[installation guide|installation_guide]].
 
 ### Current Stable Version
 

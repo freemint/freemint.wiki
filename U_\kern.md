@@ -10,7 +10,7 @@ tags:
 FreeMiNT 1.15.5 mainly as an expanded replacement for /proc.
 
 Folders inside the */kern* provide extended information about separate
-processes, with [/kern/self](#.2Fkern.2Fself "wikilink") being special.
+processes, with [[/kern/self|#.2Fkern.2Fself]] being special.
 Files present in the */kern* directory contain global information about
 the system. These are:
 

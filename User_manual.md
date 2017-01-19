@@ -43,7 +43,7 @@ importantly the ability to run several programs concurrently.
 Installation
 ------------
 
-See the [installation guide](installation_guide "wikilink") for details
+See the [[installation guide|installation_guide]] for details
 on how to install FreeMiNT on your computer. Get the latest version from
 the [[FreeMiNT downloads|FreeMiNT_downloads]].
 
@@ -58,19 +58,19 @@ drive letter U. All drives are available as directories under this
 following directories are present in this filesystem by default:
 
 -   **proc** - every running program (or "process") has it's own file in
-    this directory. The file suffix in [proc](u:\proc "wikilink") is the
+    this directory. The file suffix in [[proc|u:\proc]] is the
     the process ID. You can manipulate some aspects of the process
     through this file, e.g. killing the process by deleting it's entry
     in "u:\\proc\\".
--   **kern** - similar to u:\\proc, [kern](u:\kern "wikilink") is a
+-   **kern** - similar to u:\\proc, [[kern|u:\kern]] is a
     newer system compatible to Linux'
     [procfs](http://en.wikipedia.org/wiki/Procfs) to ease porting of
     unix programs.
--   **dev** - [devices](#Device_drivers "wikilink") like the serial port
+-   **dev** - [[devices|#Device_drivers]] like the serial port
     or keyboard can be accessed through their files in this directory.
     Most device drivers (\*.xdd files) are also accessed through this
     directory.
--   **pipe** - [pipes](u:\pipes "wikilink") are always created in this
+-   **pipe** - [[pipes|u:\pipes]] are always created in this
     directory.
 -   **shm** - [shared
     memory](http://en.wikipedia.org/wiki/Shared_memory) is accessed
@@ -179,8 +179,8 @@ pressing the key next to the menu entry.
 6.  Init step by step: If set to **yes**, booting will be paused after
     each step until you press a key. Useful when debugging the boot
     sequence.
-7.  Debug/trace level: Applies only to [debug kernels](debug_kernels "wikilink"). Sets debug level.
-8.  Debug output dev.: Applies only to [debug kernels](debug_kernels "wikilink"). Select debug output device.
+7.  Debug/trace level: Applies only to [[debug kernels|debug_kernels]]. Sets debug level.
+8.  Debug output dev.: Applies only to [[debug kernels|debug_kernels]]. Select debug output device.
 9.  Remember settings: If set to **yes**, the selections you've made in
     the boot menu will be saved to [[mint.ini|mint.ini]].
 
@@ -192,7 +192,7 @@ editor.
 ### The Configuration Files
 
 There are three configuration files in FreeMiNT. All of them are located
-in the [system folder](system_folder "wikilink"). These files are only
+in the [[system folder|system_folder]]. These files are only
 read when the system starts, so for any changes to take effect the
 system must be restarted.
 
@@ -220,7 +220,7 @@ auto folder [[TSR|TSR]] that installs a new keymap. This will
 also work with FreeMiNT, but a safer way of remapping the keyboard is to
 let FreeMiNT do it by loading a keyboard layout file during boot. If the
 file **[[keyboard.tbl|keyboard.tbl]]** is present in the
-[system folder](system_folder "wikilink"), it will be used as the
+[[system folder|system_folder]], it will be used as the
 default keyboard layout in FreeMiNT.
 
 This has a few advantages over the traditional TSR-solution:
@@ -241,14 +241,14 @@ create, edit and install FreeMiNT keyboard tables.
 Since kernel 1-17-0, keyboard.tbl files for several different keyboard
 layouts (ready to use) can be found in the [[FreeMiNT build|FreeMiNT_downloads]].
 
--   Read more about the [keytable file format](keyboard.tbl "wikilink").
+-   Read more about the [[keytable file format|keyboard.tbl]].
 
 Filesystems and filesystem drivers
 ----------------------------------
 
 Filesystems are implemented as kernel modules. Filesystem kernel modules
 can be identified by the .xfs file extension. Usually you just have to
-place the filesystem kernel module into the [system folder](system_folder "wikilink") to enable support for an specific file
+place the filesystem kernel module into the [[system folder|system_folder]] to enable support for an specific file
 system.
 
 Currently supported filesystems:
@@ -264,7 +264,7 @@ When you partition a hard drive for use with GEM, all partitions are
 usually set up with the [[FAT|FAT]] filesystem. If you want to
 use other filesystems, you have to do two things:
 
-1.  Copy the required filesystem driver to the [system folder](system_folder "wikilink").
+1.  Copy the required filesystem driver to the [[system folder|system_folder]].
 2.  Initialize at least one partition with the new filesystem.
 
 [[Case sensitivity|Case_sensitivity]]
@@ -364,7 +364,7 @@ Samba shared folders over a network.
 Device drivers
 --------------
 
-Device drivers are [kernel modules](kernel_modules "wikilink") that
+Device drivers are [[kernel modules|kernel_modules]] that
 provides the operating system and/or user applications with an interface
 to a specific piece of hardware. The drivers are located in the system
 folder. Currently there are two types of hardware drivers:
@@ -382,7 +382,7 @@ The following device drivers are a part of the FreeMiNT project:
 
 -   [[audiodev.xdd|audiodev.xdd]] - /dev/audio for all Ataris.
 -   [[dsp56k.xdd|dsp56k.xdd]] - Falcon DSP Device driver.
--   [flop\_raw.xdd](flop_raw.xdd "wikilink") - Raw floppy access.
+-   [[flop\_raw.xdd|flop_raw.xdd]] - Raw floppy access.
 -   [[lp.xdd|lp.xdd]] - Parallel interface driver.
 -   [[mfp.xdd|mfp.xdd]] - MFP Serial Port driver, for systems
     having MFP serial ports (ST, Mega ST, Mega STE, Hades, FireBee).
@@ -420,7 +420,7 @@ project:
 -   [[pamsdma.xif|pamsdma.xif]]
 -   [[biodma.xif|BioDMA]] - Driver for the BioData ACSI
     ethernet adapter.
--   [riebl\*.xif](riebl.xif "wikilink") - Suite of drivers for the
+-   [[riebl\*.xif|riebl.xif]] - Suite of drivers for the
     various Riebl ethernet adapters.
 -   [[rtl8012.xif|rtl8012.xif]] - Driver for the Genius
     ROMport ethernet adapter.
@@ -447,7 +447,7 @@ applications to use networking.
 
 ### XaAES
 
-[[XaAES|XaAES]] is a FreeMiNT [kernel module](kernel_module "wikilink") which replaces the AES. The
+[[[XaAES|XaAES]] is a FreeMiNT [kernel module|kernel_module]] which replaces the AES. The
 documentation is available [[here|XaAES]].
 
 Time management
@@ -492,7 +492,7 @@ Tips & tricks
 -   To save memory, reduce the caches of HDDriver to a minimum. FreeMiNT
     has it's own, much better, unified cache management. The HDDriver
     caches are not used at all under FreeMiNT. To increase the FreeMiNT
-    [buffer cache](buffer_cache "wikilink") use the *mint.cnf* directive
+    [[buffer cache|buffer_cache]] use the *mint.cnf* directive
     'CACHE'.
 
 <!-- -->

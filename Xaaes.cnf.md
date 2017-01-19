@@ -9,7 +9,7 @@ xaaes.cnf
 
 This lets you set several runtime-options for XaAES and its clients and
 start programs at start-up. It uses mostly the same syntax as is used in
-mint.cnf. Have a look at the [xaaes.cnf example file.](xaaes.cnf_example_file. "wikilink") how it should look like.
+mint.cnf. Have a look at the [[xaaes.cnf example file.|xaaes.cnf_example_file.]] how it should look like.
 
 Commands are not case sensitive unless otherwise mentioned.
 

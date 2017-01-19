@@ -5,8 +5,8 @@ layout: wiki
 ---
 
 Welcome to the FreeMiNT installation guide. The files for specific
-platforms are [listed here](#Specific_Installation_Files "wikilink") and
-those looking to use alternate AES should [look here](#Using_other_AES "wikilink"). For those of you wanting a change of
+platforms are [[listed here|#Specific_Installation_Files]] and
+those looking to use alternate AES should [[look here|#Using_other_AES]]. For those of you wanting a change of
 pace or for development and testing purposes, you can get the latest
 [cvs kernel builds here](http://freemint.org/) (Note: if you are new to
 MiNT, they are considered Development Only, and therefore may not be
@@ -65,7 +65,7 @@ simpler AFROS style installation as used by ARAnyM.
     This can be fVDI or NVDI with a suitable screen driver for your
     hardware
 
-For more detailed information on see the [FreeMiNT User Manual](user_manual#Mint_Configuration "wikilink").
+For more detailed information on see the [[FreeMiNT User Manual|user_manual#Mint_Configuration]].
 
 ### Quick Start Guide
 
@@ -87,13 +87,13 @@ kernel to the desktop using XaAES:
 -   C:\\mint\\1-17-cur\\xaaes\\moose.adi - the XaAES mouse driver with
     wheel support
 
-Scroll down to see a list of [Specific Installation Files](#Specific_Installation_Files "wikilink") for your supported
+Scroll down to see a list of [[Specific Installation Files|#Specific_Installation_Files]] for your supported
 platform.
 
 Using other AES
 ---------------
 
-The FreeMiNT kernel can be used with [other AES replacements](other_AES_replacements "wikilink") apart from XaAES,
+The FreeMiNT kernel can be used with [[other AES replacements|other_AES_replacements]] apart from XaAES,
 specifically the standard one contained in your platforms TOS ROM, but
 also the older N.AES and the newer MyAES.
 
@@ -195,7 +195,7 @@ Driver Descriptions
 Below are listed the many available driver for filesystems, network
 interfaces (cards), and other devices. If you are looking for drivers
 specific to a platform, check the
-[\#Specific\_Installation\_Files](#Specific_Installation_Files "wikilink")
+[[\#Specific\_Installation\_Files|#Specific_Installation_Files]]
 listed further down this page.
 
 ### .XFS filesystem drivers
@@ -218,7 +218,7 @@ listed further down this page.
 
 -   [[dsp56k.xdd|dsp56k.xdd]] - a generic 56k DSP sound driver
     (Falcon)
--   [flop\_raw.xdd](flop_raw.xdd "wikilink") - a generic floppy disk
+-   [[flop\_raw.xdd|flop_raw.xdd]] - a generic floppy disk
     driver
 -   [[inet4.xdd|inet4.xdd]] - a generic IPv4 TCP/IP driver
 -   [[lp.xdd|lp.xdd]] - a generic local printer port driver
@@ -244,7 +244,7 @@ For a standard Atari ST/STe the following files should be used:
 ### Atari Falcon and TT/030
 
 For a standard Atari Falcon 030, Falcon fitted with
-[[CT2|CT2]] or [BlowUp FX](Falcon/FX "wikilink") and Atari
+[[[CT2|CT2]] or [BlowUp FX|Falcon/FX]] and Atari
 TT/030 the following files should be used:
 
 -   mint030.prg - the kernel compiled for any 68030 processor

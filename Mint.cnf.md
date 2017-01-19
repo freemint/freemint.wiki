@@ -6,7 +6,7 @@ layout: wiki
 
 This file contains a set of commands and variables that determines how
 FreeMiNT will behave when started. The file can be edited with a text
-editor. Have a look at the [mint.cnf example file.](mint.cnf_example_file. "wikilink") how it should look like.
+editor. Have a look at the [[mint.cnf example file.|mint.cnf_example_file.]] how it should look like.
 
 ### Commands
 
@@ -71,7 +71,7 @@ ren u:\dev\modem2 u:\dev\ttyS1
 
 Be careful when doing this. Some programs might expect the devices to
 have their default names, and will not find the device if it has been
-renamed. It might be better to create a [symbolic link](symbolic_link "wikilink") to the device instead.
+renamed. It might be better to create a [[symbolic link|symbolic_link]] to the device instead.
 
 sln
 Create a symbolic link ([[symlink|symlink]]) on the unified
@@ -91,7 +91,7 @@ the desktop or the [[ln|ln]] shell command to create permanent
 symlinks on ordinary partitions.
 
 setenv
-Define an [environment variable](environment_variable "wikilink").
+Define an [[environment variable|environment_variable]].
 Syntax:
 
 ``` bash
@@ -108,7 +108,7 @@ messages from the AES. Default is NO.
 `FDC_HIDE_B=YES`
 
 FS\_CACHE\_SIZE
-Specifies the size of [disk cache](disk_cache "wikilink") in kilobytes
+Specifies the size of [[disk cache|disk_cache]] in kilobytes
 for the internal caching module. Default is 128.
 
 `FS_CACHE_SIZE=512`

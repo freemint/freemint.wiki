@@ -8,7 +8,7 @@ layout: wiki
 Widgets](http://www.ohloh.net/projects/FreeMiNT/widgets)** to your wiki
 page.
 
-It was created by [Sergey Chernyshev](mediawikiwiki:User:Sergey_Chernyshev "wikilink").
+It was created by [[Sergey Chernyshev|mediawikiwiki:User:Sergey_Chernyshev]].
 
 To insert this widget, use the following code:
 

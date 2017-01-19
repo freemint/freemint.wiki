@@ -102,7 +102,7 @@ Kernel modules
 --------------
 
 As of the 30th March, 2011, only the kernel itself and the
-[[XaAES|XaAES]] [kernel module](kernel_module "wikilink") is
+[[[XaAES|XaAES]] [kernel module|kernel_module]] is
 compiled for the CPU specific for the target architecture. All other
 modules (device drivers, filesystem drivers etc) and tools are compiled
 for the 68000.
