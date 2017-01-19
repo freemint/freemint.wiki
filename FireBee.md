@@ -2,8 +2,7 @@ FreeMiNT 1.18 is working on the FireBee :)
 
 -   Runs under FireTOS and EmuTOS.
 -   Memory protection not supported yet.
--   Network driver supplied, but only works when FreeMiNT runs on top of
-    FireTOS.
+-   Network driver supplied, works on top of FireTOS as well as (with the help of bascook.prg which is part of the BaS_gcc FireBee firmware) EmuTOS.
 
 How to get the current partially patched FreeMiNT working on the FireBee
 ------------------------------------------------------------------------
