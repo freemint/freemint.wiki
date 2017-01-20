@@ -13,6 +13,7 @@ With these being done, you're more or less set, no need to do anything else. If 
 
 * update / expand / fix the [[FreeMiNT wiki|FreeMiNT]] (no restrictions there, all you need is a github account)
 * update / expand / fix / cleanup the [documentation](https://github.com/freemint/freemint/tree/master/doc)
+* help with [the project website](https://freemint.github.io) (source: https://github.com/freemint/freemint.github.io)
 * fix and or implement a new feature in the code ([kernel](https://github.com/freemint/freemint/tree/master/sys), [XaAES](https://github.com/freemint/freemint/tree/master/xaaes), [tools](https://github.com/freemint/freemint/tree/master/tools))
 * take a look into [Issues](https://github.com/freemint/freemint/issues)
 
