@@ -1,5 +1,7 @@
 Welcome to the FreeMiNT wiki! It's work in progress, there are following interesting starting points:
 
+[[Newcomer's corner]]
+
 [[Git introduction by Vincent Rivière]]
 
 [[Github basics and guidelines]]
