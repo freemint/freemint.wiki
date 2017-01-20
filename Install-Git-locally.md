@@ -72,9 +72,7 @@ Then you can export it using the above command
 
 ### Upload your public key to github
 
-**TODO**
-
-*Beware* there is a small delay. You may have to wait between 1 and 10 minutes before the key becomes effective. Don't get crazy if SSH still asks for password! After that delay, your local Git and SSH tools can access github without password.
+This is actually well covered in the [official documentation](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/).
 
 ### Download the github sources
 `git clone git@github.com:freemint/freemint.git freemint`
