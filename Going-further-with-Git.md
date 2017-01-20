@@ -15,7 +15,7 @@ branch is called `master`, while the remote github repository is considered as a
 
 1. Git can completely rework the history: `squash` several commits into one, split a single commit into several ones, move commits across branches, etc. The keyword is `rebase`. This way, we can keep the history clean. Internally, it is exactly as if Git creates patches between versions and applies them elsewhere.
 
-1. Git can work with multiple `remote` repositories. Usually, we have a single remote which is github. But Git can easily pull objects from multiple repositories, know several remotes, etc. **/TODO: this needs to be explained better for github/**
+1. Git can work with multiple `remote` repositories. Usually, we have a single remote which is locate on the development server (e.g. SourceForge). But Git can easily pull objects from multiple repositories, know several remotes, etc. This feature is the basic idea behind [[Github's way of handling remote directories|Github-basics-and-guidelines#the-fundamental-difference-against-sourceforge-repositories]] where we actually have our own repository and create pull requests against the official one.
 
 1. The local repository is stored in the `.git` directory at the root of the current working directory. It is remarkable to note how efficiently it is compressed. All the 13 years history of EmuTOS is stored in less
 than 6 MB after aggressive repack, with all versions of all files. And extracting anything is lightspeed.
