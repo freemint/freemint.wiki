@@ -108,7 +108,7 @@ Bonus:
 And finally, a few commands to update your local repository with new commits from github:
 
 ### Get new commits only (this will *not* modify the sources in your working directory)
-git fetch
+`git fetch`
 
 Then you can use `git log` to see what changed on github
 
