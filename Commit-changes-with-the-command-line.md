@@ -9,7 +9,7 @@ conflicts, making your local files unusable. Then you will have to deal with bac
 
 With Git, the philosophy is radically different. *First*, you must commit your work locally. This is because Git needs to know your changes before it can help you. When your work is safely in the local Git database, you can safely merge, go backwards, etc.
 
-With CVS, the rule was: commit only clean things. This was because the commit operation put your changes directly to the official sources. But with Git, your commits are stored locally. You can make several commits and rework them as you wish. Then, when you are satisfied with your local commits, you can *push* them to the official github repository. **/TODO: again some adjustment to github/**
+With CVS, the rule was: commit only clean things. This was because the commit operation put your changes directly to the official sources. But with Git, your commits are stored locally. You can make several commits and rework them as you wish. Then, when you are satisfied with your local commits, you can *push* them to the official repository. Github takes this even further, you're allowed to push anything you like and when satisfied with state of things, *then* do a pull request. More details [[here|Github basics and guidelines]].
 
 Concretely:
 
