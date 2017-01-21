@@ -9,8 +9,8 @@ External links
 
 -   [tos.hyp](http://toshyp.atari.org/) - Extensive online system and
     programming docs for all TOS/GEM compatible operating systems.
--   \[<http://phoenix.inf.upol.cz/~opichals/libhyp/hypview.cgi?url=http%3A%2F%2Fmembers.chello.nl%2Fh.robbers%2Fahcc_hyp.zip&hideimages=0&hidemenu=0&dstenc>=
-    AHCC hyp\] - made web browsable by
+-   [AHCC hyp](http://phoenix.inf.upol.cz/~opichals/libhyp/hypview.cgi?url=http%3A%2F%2Fmembers.chello.nl%2Fh.robbers%2Fahcc_hyp.zip) -
+    made web browsable by
     [libhyp](http://phoenix.inf.upol.cz/~opichals/libhyp/)
 -   [Atari Document Archive](http://dev-docs.atariforge.org/) - many
     documents for hardware, software and programming (download only)
