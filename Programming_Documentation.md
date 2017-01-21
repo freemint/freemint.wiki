@@ -13,7 +13,7 @@ External links
     made web browsable by
     [libhyp](http://phoenix.inf.upol.cz/~opichals/libhyp/)
 -   [Atari Document Archive](http://dev-docs.atariforge.org/) - many
-    documents for hardware, software and programming (download only)
+    documents for hardware, software and programming (download only and searchable)
 -   [Bus Error](http://bus-error.nokturnal.pl/) - Atari 16/32 bit
     development info page, incl. minimised libc example (ie tiny
     binaries)
@@ -31,5 +31,3 @@ External links
 -   [libhyp](http://phoenix.inf.upol.cz/~opichals/libhyp/) - makes .HYP
     or the first one found in an archive (.ZIP, .LZH), web browsable
     (and searchable)
--   [Atari Documentation Archive](http://dev-docs.atariforge.org/) - A large collection
-    of documentation covering programming, hardware, and other related topics.
