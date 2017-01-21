@@ -31,4 +31,5 @@ External links
 -   [libhyp](http://phoenix.inf.upol.cz/~opichals/libhyp/) - makes .HYP
     or the first one found in an archive (.ZIP, .LZH), web browsable
     (and searchable)
-
+-   [Atari Documentation Archive](http://dev-docs.atariforge.org/) - A large collection
+    of documentation covering programming, hardware, and other related topics.
