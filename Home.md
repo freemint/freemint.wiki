@@ -1,4 +1,4 @@
-Welcome to the FreeMiNT wiki! It's work in progress, there are following interesting starting points:
+Welcome to the FreeMiNT wiki! It's a work in progress, here are the some interesting starting points:
 
 [[Newcomer's corner]]
 
