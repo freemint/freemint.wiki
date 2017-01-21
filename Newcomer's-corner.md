@@ -15,10 +15,10 @@ With these being done, you're more or less set, no need to do anything else. If 
 * update / expand / fix the [[FreeMiNT wiki|FreeMiNT]] (no restrictions there, all you need is a github account)
 * update / expand / fix / cleanup the [documentation](https://github.com/freemint/freemint/tree/master/doc)
 * help with [the project website](https://freemint.github.io) (source: https://github.com/freemint/freemint.github.io)
-* fix and or implement a new feature in the code ([kernel](https://github.com/freemint/freemint/tree/master/sys), [XaAES](https://github.com/freemint/freemint/tree/master/xaaes), [tools](https://github.com/freemint/freemint/tree/master/tools))
+* fix a bug or implement new feature in the code ([kernel](https://github.com/freemint/freemint/tree/master/sys), [XaAES](https://github.com/freemint/freemint/tree/master/xaaes), [tools](https://github.com/freemint/freemint/tree/master/tools))
 * take a look into [Issues](https://github.com/freemint/freemint/issues)
 
 ### About FreeMiNT
-* [[FreeMint wiki|FreeMiNT]]
+* [[FreeMiNT wiki|FreeMiNT]]
 * [FreeMiNT documentation](https://github.com/freemint/freemint/tree/master/doc), especially [FreeMiNT for absolute beginners](http://phoenix.inf.upol.cz/~opichals/libhyp/hypview.cgi?url=https%3A%2F%2Fgithub.com%2Ffreemint%2Ffreemint%2Fraw%2Fmaster%2Fdoc%2Fbeginner%2Fmint-en.hyp&hideimages=0&hidemenu=0&dstenc=), [mint.txt](https://github.com/freemint/freemint/blob/master/doc/programmer/mint.txt), [xaaes.txt](https://github.com/freemint/freemint/blob/master/doc/xaaes/xaaes.txt)
 * [The XaAES Unofficial Page](http://xaaes.atariforge.org/)
