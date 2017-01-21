@@ -6,6 +6,8 @@ Welcome to the FreeMiNT wiki! It's work in progress, there are following interes
 
 [[Github basics and guidelines]]
 
+[Git binaries for m68k/m68020-60/5475 CPUs](https://github.com/freemint/git/releases)
+
 and
 
 [[Original FreeMiNT wiki from SpareMiNT|FreeMiNT]]
