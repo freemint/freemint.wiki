@@ -112,7 +112,7 @@ And finally, a few commands to update your local repository with new commits fro
 
 Then you can use `git log` to see what changed on github
 
-### Get new commits from SourceForge *and* modify your working directory
+### Get new commits from GitHub *and* modify your working directory
 `git pull`
 
 This may cause conflicts with your locally committed or uncommitted changes
