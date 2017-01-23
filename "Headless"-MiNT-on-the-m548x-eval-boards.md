@@ -45,6 +45,7 @@ Prepare the source tree for the m548x MiNT flavour (change sys/KERNELDEFS):
     KERNELDEFS = -DM68040 -DNO_FAKE_SUPER -DC_ONLY -DPCI_BIOS -DNO_AKP_KEYBOARD
 
 Compile:
+
     cd ../freemint/sys
     M68K_ATARI_MINT_CROSS=yes make col
     m68k-atari-mint-strip .compile_col/mintv4e.prg
