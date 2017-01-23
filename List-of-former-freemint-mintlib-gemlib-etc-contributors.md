@@ -4,3 +4,4 @@
 | pwratt        | Paul Wratt | paul.wratt@gmail.com |
 | a_bercegeay   | Arnaud Bercegeay | arnaud.bercegeay@gmail.com |
 | standa        | Standa Opichal | opichals@gmail.com |
+| pdonze        | Philipp Donze  | philippdonze@gmx.ch |
