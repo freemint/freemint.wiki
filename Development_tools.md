@@ -32,10 +32,10 @@ support.
 
 For a long time version 2.95.3 was the only official version used for
 building FreeMiNT but currently FreeMiNT community can use even newest
-versions (currently 4.5.1). Official version can be found
-[here](http://www.atariforge.net/sparemint/html/packages/gcc.html),
+versions (currently 4.6.4). Official version can be found
+[here](https://freemint.github.io/sparemint/sparemint/html/packages/gcc.html),
 unofficial builds for example
-[here](http://mikro.atari.org/download.htm) (currently 4.4.3).
+[here](http://mikro.atari.org/download.htm) (currently 4.6.4).
 
 The downside is that current GCC is a very heavy and complex suite of
 tools, requiring lots of RAM and a quick CPU to be usable. Cross
