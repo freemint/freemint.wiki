@@ -76,12 +76,12 @@ Debugging Tools
 
 -   [GDB](http://www.atariforge.net/sparemint/html/packages/gdb.html)
     -   This is probably the prefered way to debug applications compiled
-        with GCC.
+        with GCC. Unfortunately, it works reliably only with programs compiled with the old (official) gcc, i.e. 2.9.5.
 -   [Paral debugger](http://www.asrael.franken.de/paral.html)
     -   Graphical debugger for FreeMiNT - a bit outdated.
 -   [Digger](http://digger.atari.org)
     -   A very good interactive disassembler.
--   [1](http://sourceforge.net/projects/adebug/)
+-   [A-Debug](http://sourceforge.net/projects/adebug/)
     -   modern re-release (with source) on A-Debug.
 
 Resource Editors
@@ -93,7 +93,7 @@ Resource Editors
     latest version of ResourceMaster. Released as Freeware
 -   RCS 2.4 - Caldera Resource Construction Set, sources have been
     released under GPL and where used to create an port to Atari OS.
-    [Inofficial Download including sources and
+    [Unofficial Download including sources and
     binaries](http://www.mbernstein.de/download/pc/rcs.lzh) / [Official
     link to version 3.0](http://www.seasip.info/Gem/gengem.html)
 
