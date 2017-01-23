@@ -74,7 +74,7 @@ pkg-config tool to your Cross-Compiler environment, read [[Setting up an FreeMiN
 Debugging Tools
 ---------------
 
--   [GDB](http://www.atariforge.net/sparemint/html/packages/gdb.html)
+-   [GDB](https://freemint.github.io/sparemint/sparemint/html/packages/gdb.html)
     -   This is probably the prefered way to debug applications compiled
         with GCC. Unfortunately, it works reliably only with programs compiled with the old (official) gcc, i.e. 2.9.5.
 -   [Paral debugger](http://www.asrael.franken.de/paral.html)
