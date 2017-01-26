@@ -15,10 +15,3 @@ and
 More or less translated from MediaWiki, most of the links and anchors should work but it's possible here and there something is broken. And of course, many things need to be updated (CVS, bug reporting, contributing, ...).
 
 These will be eventually merged into one so we can have a proper main page here.
-
-<hr>
-To make the transition interesting for (former) developers (and to make the git log pretty), you can put your name into this list which will be used for final github repository setup:
-
-[[List of former freemint/mintlib/gemlib etc contributors]]
-
-So you can use aggregators like [Open Hub](https://www.openhub.net/) to demonstrate your contribution. In theory we could do this via email/mailing list but it just complicates things.
