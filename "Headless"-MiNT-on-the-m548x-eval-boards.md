@@ -1,5 +1,3 @@
-# Headless MiNT on the m548x ColdFire evaluation boards
-
 MiNT is supported "headless" (without a graphics card/video display) on the m548x evaluation boards that were available from FreeScale. These boards can use MiNT from a serial ASCII console or through a networked terminal (i.e. an ssh connection).
 
 Originally providing 64Mb of SDRAM (usable as 14 MB ST RAM and 46 MB Alternate RAM, 2 MBytes are used by the firmware), and an (up to) 200 MHz ColdFire microcontroller, these machines provide a pretty fast TOS/MiNT environment.
