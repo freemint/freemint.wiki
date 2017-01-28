@@ -11,7 +11,7 @@ changes. Now they are clean Git branches, and my work is committed locally. So a
 1. Git is expert at merging branches. The keyword is `merge`. When branches have diverged for parallel developments, Git can easily merge them to reintegrate the work to the master branch. Actually, your local
 branch is called `master`, while the remote github repository is considered as another branch called `origin/master`. When you push your work, you actually merge with the remote repository.
 
-1. The Git database is actually an oriented graph of `commit` objects. Each object points to 1 or more parents. You can see the that graph when using `git log --oneline --graph --all`. Git can easily move the working directory to any node of the graph, keywords are `checkout` and `reset`.
+1. The Git database is actually an oriented graph of `commit` objects. Each object points to 1 or more parents. You can see the graph when using `git log --oneline --graph --all`. Git can easily move the working directory to any node of the graph, keywords are `checkout` and `reset`.
 
 1. Git can completely rework the history: `squash` several commits into one, split a single commit into several ones, move commits across branches, etc. The keyword is `rebase`. This way, we can keep the history clean. Internally, it is exactly as if Git creates patches between versions and applies them elsewhere.
 
