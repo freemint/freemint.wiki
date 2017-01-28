@@ -29,7 +29,7 @@ As there is no maintained list of current Atari related repositories on
 the net, here is a list compiled by Paul Wratt as of 27-Aug-09. Feel
 free to correct / add items.
 
-It is recommeded, when more than one cvs source tree is being worked on
+It is recommended, when more than one cvs source tree is being worked on
 to use the following format for ALL cvs commands
 
 ``` bash
@@ -40,7 +40,7 @@ cvs -z3 -d:pserver:anoncvs@cvs.someserver.net:/_PATH_TO_CVS_ROOT/ _COMMAND_
 This means not setting a CVSROOT environment variable and using relative
 pathing. A reminder is needed because "login" is required so that cvs
 know which server it is supposed to be working with, otherwise cvs will
-use the last login source. This is the main reason (besides deleteing
+use the last login source. This is the main reason (besides deleting
 folders) for using svn over cvs. By using the initial server connection
 string in its version control structure, only "simple" commands need be
 issued ("svn update", "svn commit -m \_message\_")
@@ -141,7 +141,7 @@ cvs -d :pserver:anonymous@draconisatari.cvs.sourceforge.net:/cvsroot/draconisata
 git clone git://git.code.sf.net/p/emutos/code emutos
 ```
 
-[GEM Remote (control MiNT/TOS remotly from Linux/CYGWIN)](http://removers.cvs.sourceforge.net:/viewvc/removers/)
+[GEM Remote (control MiNT/TOS remotely from Linux/CYGWIN)](http://removers.cvs.sourceforge.net:/viewvc/removers/)
 ----------------------------------------------------------------------------------------------------------------
 
 ``` bash
