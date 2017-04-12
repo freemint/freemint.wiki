@@ -8,6 +8,8 @@ Welcome to the FreeMiNT wiki! It's a work in progress, here are some interesting
 
 [Git binaries for m68k/m68020-60/5475 CPUs](https://github.com/freemint/git/releases)
 
+[[FreeMiNT builds/continuous integration explained]]
+
 and
 
 [[Original FreeMiNT wiki from SpareMiNT|FreeMiNT]]
