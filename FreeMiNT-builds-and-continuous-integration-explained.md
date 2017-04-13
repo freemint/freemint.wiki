@@ -57,9 +57,10 @@ This can be changed later.
 When developing the scripts, I had the following goals in mind:
 * as reusable as possible, i.e. minimum copy&pasting for projects with nearly identical setup (same base repository, similar build process, same output repository, ...)
 * working flawlessly in all possible scenarios: after regular commits, in PRs, in forked repositories and in forked repositories' PRs with zero or minimal changes; this most important goal is of course avoid of uploading someone else's build outputs into the official FreeMiNT repository
+* making the results automatically visible via FreeMiNT's website or directly in the given PR
 
 Let's look at the deployment in greater detail:
-1. **Regular commits**: we assume the IV and key as `.travis/deploy.sh`'s arguments are present and valid, i.e. we can access the FreeMiNT output repository with them
+1. **Regular commits**: we assume the IV and key as `.travis/deploy.sh`'s arguments are present and valid, i.e. we can access `freemint.github.io` repository with them
 1. **Regular PRs**: we assume the IV and key as `.travis/deploy.sh`'s arguments are not present (empty), i.e. we use the public deploy key for `travis-pr` repository as described in previous chapter
 1. **Commits to freshly forked repository**: here we must be careful -- we don't have the IV and key present but on the other hand we want to be sure not to push anything into the official `travis-pr` repository, so in this scenario *we don't publish/deploy anything*, see below for instructions how to make this work again on forked repositories
 1. **PRs to freshly forked repository**: while this is not so common scenario, in theory it can happen -- again, we don't want to push anything into the official `travis-pr` repository, so in this scenario *we don't publish/deploy anything*, see below for instructions how to make this work again on forked repositories
