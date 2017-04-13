@@ -66,6 +66,7 @@ This can be changed later.
 
 When developing the scripts, I had the following goals in mind:
 * as reusable as possible, i.e. minimum copy&pasting for projects with nearly identical setup (same base repository, similar build process, same output repository, ...)
+* being able to test the build step and deployment step separately
 * working flawlessly in all possible scenarios: after regular commits, in PRs, in forked repositories and in forked repositories' PRs with zero or minimal changes; this most important goal is of course avoid of uploading someone else's build outputs into the official FreeMiNT repository
 * making the results automatically visible via FreeMiNT's website or directly in the given PR
 
