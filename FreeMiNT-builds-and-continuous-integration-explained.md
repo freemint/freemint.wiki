@@ -46,6 +46,16 @@ So what happens in the `travis` script after each commit to any of the [supporte
 
 ### Snapshots from PRs
 
+PRs are in many aspects similar to regular branches (and therefore to regular commits), however there's on *huge* drawback: we can't use any encrypted environment variables, i.e. we can't simply decrypt the deploy key and push the build output to the same repository as regular builds. Having the deploy key in unencrypted form would allow anyone with funny ideas to alter the FreeMiNT Project's website, delete all its content and so on.
+
+After an exhaustive research I've come up with the least harmful solution: made a special one-purpose repository called `travis-pr`, serving as a storage place for (temporary by nature) PR builds. This repository has its deploy key publicly available and it's downloaded (and used) by each of the travis scripts when PR is detected.
+
+All the other benefits (like history of builds for each PR which are just another folders within `travis-pr`) are kept.
+
+There's one more problem to solve: how to announce the PR build's URL in given PR? Of course we could introduce some kind of agreement that all PRs are available at \<some specific url\>/\<pull request number\> but who would remind new users/testers about it every time? Fortunately, there's a way to automate this: we can mention specific pull request in a commit message and this commit message can contain an clickable url!
+
+So what do we do is that every time a build output is pushed into `travis-pr`, its commit message contains URL to itself + given pull request's ID to have it mentioned on PR's discussion page as another comment (usually one of the first ones, after the list of commits). Pure magic! (and weeks of trial and error ;-))
+
 ## Releases
 
 Releases can be automated as well. There's an option to automatically upload files into [github pages](https://docs.travis-ci.com/user/deployment/pages) as well as tagged builds into [github releases](https://docs.travis-ci.com/user/deployment/releases). I've decided not to follow this path (and do the uploading via classic `git push` + manage releases manually) because it's not possible to use anonymous (and easy to replace) deploy keys, only tokens tight to a specific user.
