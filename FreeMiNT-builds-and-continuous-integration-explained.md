@@ -69,11 +69,9 @@ When developing the scripts, I had the following goals in mind:
 * working flawlessly in all possible scenarios: after regular commits, in PRs, in forked repositories and in forked repositories' PRs with zero or minimal changes; this most important goal is of course avoid of uploading someone else's build outputs into the official FreeMiNT repository
 * making the results automatically visible via FreeMiNT's website or directly in the given PR
 
-Let's look at the deployment in greater detail:
-1. **Regular commits**: we assume the IV and key as `.travis/deploy.sh`'s arguments are present and valid, i.e. we can access `freemint.github.io` repository with them
-1. **Regular PRs**: we assume the IV and key as `.travis/deploy.sh`'s arguments are not present (empty), i.e. we use the public deploy key for `travis-pr` repository as described in previous chapter
-1. **Commits to freshly forked repository**: here we must be careful -- we don't have the IV and key present but on the other hand we want to be sure not to push anything into the official `travis-pr` repository, so in this scenario *we don't publish/deploy anything*, see below for instructions how to make this work again on forked repositories
-1. **PRs to freshly forked repository**: while this is not so common scenario, in theory it can happen -- again, we don't want to push anything into the official `travis-pr` repository, so in this scenario *we don't publish/deploy anything*, see below for instructions how to make this work again on forked repositories
+When committing to the official repository (by maintainers) or making a PR against it (by contributors), it's rather straightforward: travis either decrypts `freemint.github.io`'s deploy key or use the public one from `travis-pr`.
+
+When forking the official repository and making a commit, we certainly don't want to publish anything anywhere unless the person who has forked the repository decides so (see below). If someone tries to create a PR to *that* repository, obviously we don't want to upload the output to the official `travis-pr`.
 
 ### Making the deployment work in a forked repository
 
@@ -81,7 +79,6 @@ It's actually pretty easy but you need some boiler plate before you start. Say y
 * fork `mintlib`
 * fork the supporting repositories: `travis-pr`, `travis-scripts` and `freemint.github.io`
 * setup [deploy keys](https://developer.github.com/guides/managing-deploy-keys/#deploy-keys) for `freemint.github.io` and `travis-pr` and optionally [encrypt them](https://docs.travis-ci.com/user/encryption-keys/)
-* store `travis-pr`'s deploy key into its root as `pr-deploy-key` and `freemint.github.io`'s deploy key as `mintlib/.deploy-key`
-* edit `mintlib/.travis.yml`, change `USER=freemint` to `USER=<your github name>` and commit
+* store (overwrite) `travis-pr`'s deploy key into its root as `pr-deploy-key` and `freemint.github.io`'s deploy key as `mintlib/.deploy-key`
 
 That's it! This will make use of aforementioned helper repositories, i.e. output of your builds will magically appear  there.
