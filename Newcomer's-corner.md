@@ -3,7 +3,7 @@ If you're totally new to the world of git and github, this change may be quite o
 ### Initial setup
 Here is a few basic tips what to do if you're here for the first time:
 
-* Sign up for the [FreeMiNT Mailing List](http://mail.atariforge.org/mailman/listinfo/freemint-list), a follow-up of the original MiNT Mailing List; its fate has been not decided yet, for now it remains the communication platform for the FreeMiNT project (and any more or less related things, generally any Atari programming question is welcome there)
+* Sign up for the [FreeMiNT Mailing List](https://sourceforge.net/p/freemint/mailman/freemint-discuss), a follow-up of the original MiNT Mailing List; its fate has been not decided yet, for now it remains the communication platform for the FreeMiNT project (and any more or less related things, generally any Atari programming question is welcome there)
 * create a github account
 * go to https://github.com/freemint/freemint and press the **Watch** button; this way you'll get [notifications](https://help.github.com/articles/watching-repositories/) about any new issue in the [Issues section](https://github.com/freemint/freemint/issues). You will also get notifications about new pull requests.
 * most likely you will want to setup some email rules so important emails don't get lost in the sea of github notifications: https://help.github.com/articles/about-notification-emails/
