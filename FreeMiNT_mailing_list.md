@@ -1,9 +1,10 @@
 Important! New mailing list
 ---------------------------
 
-The old mailing list server at fishpool.fi is dead. You can subscribe to
-the new
-[Freemint-list](http://mail.atariforge.org/mailman/listinfo/freemint-list).
+So even the new mailing list is now replaced! atariforge.org is unfortunately too unreliable these days. You can subscribe to the new [freemint-discuss list](https://sourceforge.net/p/freemint/mailman/freemint-discuss/).
+
+The old mailing list server at fishpool.fi is dead. ~~You can subscribe to the new
+[Freemint-list](http://mail.atariforge.org/mailman/listinfo/freemint-list)~~.
 
 This is where discussions regarding FreeMiNT development take place. You
 may submit bug reports, inform people of your programming efforts, help
@@ -20,4 +21,5 @@ The FreeMiNT Mailing List Archives
 -   [Archive on mikro.atari.org](http://mikro.atari.org/mint).  
     Archived from January 1993 to March 2016 by Miro Kropáček. Offers
     better formatting.
-
+-   [Short-lived Freemint-list archives](http://mail.atariforge.org/pipermail/freemint-list).
+    Archived from May 2016 to October 2017.
