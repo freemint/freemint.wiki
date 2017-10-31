@@ -1,9 +1,8 @@
 Important! New mailing list
 ---------------------------
 
-The old mailing list server at fishpool.fi is dead. You can subscribe to
-the new
-[Freemint-list](http://mail.atariforge.org/mailman/listinfo/freemint-list).
+The old mailing list server at fishpool.fi is dead. Also the short-lived mailing list server at atariforge.org is dead. You can subscribe to the new
+[freemint-discuss](https://sourceforge.net/p/freemint/mailman/freemint-discuss).
 
 FreeMiNT is a free, open-source operating system for 16/32bit Atari
 computers and clones, based on the original
