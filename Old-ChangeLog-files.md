@@ -1,8 +1,8 @@
-[ChangeLog.#0.50-1.12](https://github.com/freemint/freemint/wiki/ChangeLog.%230.50-1.12)
+[ChangeLog.#0.50-1.12](https://github.com/freemint/freemint/wiki/ChangeLog.%230.50%E2%80%901.12)
 
-[ChangeLog.#1.12-1.12.6](https://github.com/freemint/freemint/wiki/ChangeLog.%231.12-1.12.6)
+[ChangeLog.#1.12-1.12.6](https://github.com/freemint/freemint/wiki/ChangeLog.%231.12%E2%80%901.12.6)
 
-[ChangeLog.#1.13-1.15.9](https://github.com/freemint/freemint/wiki/ChangeLog.%231.13-1.15.9)
+[ChangeLog.#1.13-1.15.9](https://github.com/freemint/freemint/wiki/ChangeLog.%231.13%E2%80%901.15.9)
 
 [ChangeLog.#1.15.10](https://github.com/freemint/freemint/wiki/ChangeLog.%231.15.10)
 
