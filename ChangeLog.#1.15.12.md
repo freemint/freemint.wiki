@@ -1,4 +1,4 @@
-´´´
+```
 2001-07-31 Tuesday 23:40  Frank Naumann <fnaumann@freemint.de>
 
 	* sys/buildinfo/version.h:
