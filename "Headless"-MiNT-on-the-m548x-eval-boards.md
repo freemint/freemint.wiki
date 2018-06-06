@@ -6,15 +6,15 @@ Originally providing 64Mb of SDRAM (usable as 14 MB ST RAM and 46 MB Alternate R
 
 * the machine, obviously
 * a cross compiling environment (using either Vincent's m68k-atari-mint toolchain or an m68k-elf toolchain)
-* BaS_gcc (available here: http://www.atariforge.org/gf/project/firebee/scmsvn/?action=browse&path=%2Ftrunk%2FBaS_gcc%2F). This is the firmware 
-* EmuTOS (from the usual place: https://sourceforge.net/projects/emutos/files/emutos/)
+* BaS_gcc (available here: https://github.com/firebee-org/BaS_gcc). This is the firmware 
+* EmuTOS (from the usual place: https://github.com/emutos/emutos)
 * a BDM device (used to program the on-board ColdFire flash chip)
 
 ## Building the Software
 ### BaS_gcc
 Download and compile BaS_gcc:
 
-    svn co http://atariforge.org/svn/firebee/trunk/BaS_gcc   
+    git clone https://github.com/firebee-org/BaS_gcc
     cd BaS_gcc
     make m5484lite
 
@@ -24,7 +24,7 @@ This should give you a m5484lite/bas.s19 Motorola S-Record file that you need to
 
 Download and compile EmuTOS:
 
-    git clone git://git.code.sf.net/p/emutos/code
+    git clone https://github.com/emutos/emutos
     cd emutos
     make m548x-bas
 
