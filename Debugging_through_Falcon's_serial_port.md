@@ -1,8 +1,7 @@
 1.  The first thing you need is a debug kernel which has all the debug
     info included in the binary. By default the debug kernel built is
     only valid for 040 and 060 CPUs, so if you don't have an accelerator
-    with one of those CPUs you will need to edit the file [markup
-    KERNELDEFS](http://sparemint.org/cgi-bin/cvsweb/freemint/sys/KERNELDEFS?rev=1.47&content-type=text/x-cvsweb)
+    with one of those CPUs you will need to edit the file [[KERNELDEFS|https://github.com/freemint/freemint/blob/master/sys/KERNELDEFS]]
     to get the right kernel for you.
 2.  Deactivate the module scc.xdd from your system directory. SCC is the
     chip responsible for serial communication in the Falcon. Computers
