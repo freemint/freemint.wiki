@@ -7,7 +7,7 @@ from August 22, 1990.
 
 ### Introduction
 
-The [Pexec()](http://toshyp.atari.org/en/00500b.html#Pexec) function of
+The [Pexec()](https://freemint.github.io/tos.hyp/en/gemdos_process.html#Pexec) function of
 GEMDOS allows a program to pass to a child process a command line up to
 125 characters long, with arguments separated by spaces. No provision is
 made in GEMDOS for the child to know its own name. This makes it
