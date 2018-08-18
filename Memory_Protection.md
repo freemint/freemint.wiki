@@ -5,7 +5,7 @@ file in freemint's doc directory
 </div>
 Memory protection works on a per-process basis. Unless it uses the
 specialmode bits in
-[Mxalloc()](http://toshyp.atari.org/en/00500c.html#Mxalloc), a process'
+[Mxalloc()](https://freemint.github.io/tos.hyp/en/gemdos_memory.html#Mxalloc), a process'
 entire text+data+bss and any memory it allocates will be of the same
 type. There are four types of memory:
 
@@ -61,7 +61,7 @@ anyone can freely access it.
 
 By default, all processes load into private memory. If a program
 terminates and remains resident with the
-[Ptermres()](http://toshyp.atari.org/en/00500b.html#Ptermres) system
+[Ptermres()](https://freemint.github.io/tos.hyp/en/gemdos_process.html#Ptermres) system
 call, then its private memory will be converted to Super memory; that's
 because TSRs won't work in private memory.
 

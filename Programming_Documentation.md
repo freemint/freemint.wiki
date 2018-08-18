@@ -7,11 +7,12 @@
 External links
 --------------
 
--   [tos.hyp](http://toshyp.atari.org/) - Extensive online system and
+-   [tos.hyp](https://freemint.github.io/tos.hyp/) - Extensive online system and
     programming docs for all TOS/GEM compatible operating systems.
 -   [AHCC hyp](http://phoenix.inf.upol.cz/~opichals/libhyp/hypview.cgi?url=http%3A%2F%2Fmembers.chello.nl%2Fh.robbers%2Fahcc_hyp.zip) -
     made web browsable by
-    [libhyp](http://phoenix.inf.upol.cz/~opichals/libhyp/)
+    [libhyp](http://phoenix.inf.upol.cz/~opichals/libhyp/) and
+    [HyperText File Viewer](http://tho-otto.de/hypview/)
 -   [Atari Document Archive](http://dev-docs.atariforge.org/) - many
     documents for hardware, software and programming (download only and searchable)
 -   [Bus Error](http://bus-error.nokturnal.pl/) - Atari 16/32 bit

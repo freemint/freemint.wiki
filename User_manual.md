@@ -112,7 +112,7 @@ is also private memory. This behaviour can be modified in two ways:
     belonging to this program.
 2.  The program itself can specify the type of protection for allocated
     memory by allocating the memory using
-    [Mxalloc()](http://toshyp.atari.org/en/00500c.html#Mxalloc).
+    [Mxalloc()](https://freemint.github.io/tos.hyp/en/gemdos_memory.html#Mxalloc).
 
 The **MiNT** System Folder
 --------------------------

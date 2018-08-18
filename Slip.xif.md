@@ -8,7 +8,7 @@ Modm0dev by T. Bousch does this, Mint pty's work too. All the Mint
 builtin serial devices support this in Mint versions &gt;= 1.11. If you
 are going to use the Mint builtin devices, ie */dev/modem\[12\]* or
 */dev/serial\[12\]*, note the following: The Mint builtin serial devices
-use the BIOS [Bcon](http://toshyp.atari.org/en/About_the_BIOS.html)\*
+use the BIOS [Bcon](https://freemint.github.io/tos.hyp/en/About_the_BIOS.html)\*
 functions. They are rather slow and buggy. So if you want to do SLIP at
 19200 baud or higher you WILL NEED to get a replacement for them. I use
 hsmodem4 by Harun Scheutzow, a set of programs that replace the TOS
@@ -38,7 +38,7 @@ dirty work for you, eg set the tty into raw mode, choose a free SLIP
 interface, attach the tty device to the SLIP interface, setup the SLIP
 interface, make routing table entries. After having done this slattach
 usually waits until it receives one of the following signals: [SIGINT,
-SIGQUIT, SIGTERM, SIGHUP](http://toshyp.atari.org/en/005007.html). Then
+SIGQUIT, SIGTERM, SIGHUP](https://freemint.github.io/tos.hyp/en/gemdos_signals.html). Then
 it shuts down the SLIP interface, resets the tty modes, deletes routing
 table entries and hangs up the line (dropping DTR works ONLY with
 */dem/modem1* and modm0dev, so be careful!) and exits.
@@ -110,7 +110,7 @@ that's because of some oddities with the MintLib and the login program.
 
 2.  Earlier versions of the MintLibs shell bang emulation code call the
     interpreter (*/bin/sh*) with
-    [argv\[0\]](http://toshyp.atari.org/en/005011.html) as the file to
+    [argv\[0\]](https://freemint.github.io/tos.hyp/en/gemdos_argv.html) as the file to
     emulate -- which is "-slip" because of */usr/bin/login*. (Cured in
     PL 44). -&gt; Must use <u>\#!/bin/sh /etc/slip</u> instead of
     <u>\#!/bin/sh</u>

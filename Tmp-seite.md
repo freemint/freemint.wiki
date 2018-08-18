@@ -351,14 +351,14 @@ blocked; a blocked signal is not acted upon until it is unblocked.
 
 A signal is said to be sent to a process when the exceptional condition
 related to that signal occurs, or when another process sends the signal
-with the [Pkill()](http://toshyp.atari.org/en/00500b.html#Pkill) system
+with the [Pkill()](https://freemint.github.io/tos.hyp/en/gemdos_process.html#Pkill) system
 call. The signal is said to be delivered to the process when that
 process wakes up and begins to take whatever actions are appropriate for
 the signal. Note that there may be a considerable time interval between
 the sending of a signal and its delivery. For example, if process A has
 blocked the SIGHUP signal (signal 1), then no SIGHUP will be delivered
 to it until it has unblocked that signal, even if process B sends it
-SIGHUP with the [Pkill()](http://toshyp.atari.org/en/00500b.html#Pkill)
+SIGHUP with the [Pkill()](https://freemint.github.io/tos.hyp/en/gemdos_process.html#Pkill)
 system call. Note also that a signal is not necessarily delivered the
 same number of times that it is sent. If both process B and process C
 send SIGHUP to process A, when process A unblocks SIGHUP only one SIGHUP

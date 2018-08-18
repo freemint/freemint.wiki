@@ -2,7 +2,7 @@ The device is for Falcon030, obviously, references to the F030 DSP host
 interface (I mean absolute addresses) are hard-compiled, the driver
 actually only checks the Cookie Jar to see if it is running on a Falcon
 (strictly speaking: if the Cookie
-[\_SND](http://toshyp.atari.org/en/003007.html#Cookie_2C_20_SND)
+[\_SND](https://freemint.github.io/tos.hyp/en/bios_cookiejar.html#Cookie_2C_20_SND)
 indicates DSP). I have no clue, whether the DSP cards for Milan/Hades
 are compatible at the hardware registers level with the Falcon.
 
@@ -26,13 +26,13 @@ incompatible pointer type". Ignore them.
 **Hints**
 
 -   when the DSP is locked by TOS,
-    [Fopen()](http://toshyp.atari.org/en/005009.html#Fopen) to the
+    [Fopen()](https://freemint.github.io/tos.hyp/en/gemdos_file.html#Fopen) to the
     /dev/dsp56k returns EBUSY (-2 or so)
 -   Fopen(), when succeeds, automatically does
-    [Dsp\_Lock()](http://toshyp.atari.org/en/00400b.html#Dsp_Lock)
--   [Fclose()](http://toshyp.atari.org/en/005009.html#Fclose)
+    [Dsp\_Lock()](https://freemint.github.io/tos.hyp/en/xbios_dsp56001.html#Dsp_Lock)
+-   [Fclose()](https://freemint.github.io/tos.hyp/en/gemdos_file.html#Fclose)
     automatically does
-    [Dsp\_Unlock()](http://toshyp.atari.org/de/00400b.html#Dsp_Unlock)
--   calling [Pterm()](http://toshyp.atari.org/en/00500b.html#Pterm) with
+    [Dsp\_Unlock()](https://freemint.github.io/tos.hyp/en/xbios_dsp56001.html#Dsp_Unlock)
+-   calling [Pterm()](https://freemint.github.io/tos.hyp/en/gemdos_process.html#Pterm) with
     having an open file descriptor on the /dev/dsp56k causes DSP reset
 

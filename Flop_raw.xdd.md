@@ -17,7 +17,7 @@ drive A:, but you can alter all these things in the source and
 recompile.
 
 This is the modernized version of the floppy device driver. It lock now
-the drive with [Dlock](http://toshyp.atari.org/en/00500f.html#Dlock).
+the drive with [Dlock](https://freemint.github.io/tos.hyp/en/gemdos_directory.html#Dlock).
 
 The devices got fd0 (ex-ps0.. fd0 seems more logical to me), fh0 for HD
 1.44meg and fx0, a fat HD format (1.6meg = 20 sectors/track). If you
