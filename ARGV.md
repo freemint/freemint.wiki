@@ -435,7 +435,7 @@ A Final Note
 ------------
 
 This specification was formulated with careful deliberation, and with
-input from several companies and evelopers who have created development
+input from several companies and developers who have created development
 tools for GEMDOS. The Mark Williams extended argument passing scheme was
 the main influence for this specification, because it has been in use,
 and supported by Mark Williams and other companies for several years.
