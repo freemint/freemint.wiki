@@ -6,4 +6,4 @@ This includes FreeMiNT.
 TT030, with partition images for the chosen machines hard drives.
 
 More information and download from - [Hatari
-website](http://hatari.berlios.de/)
+website](https://hatari.tuxfamily.org/)
