@@ -1,6 +1,6 @@
 This is a guide written by Vincent in 2015 when EmuTOS moved from CVS to Git. I find it very easy to read, so I'm going to borrow large parts of his guide and adapt it to github environment.
 
-[[Basic command-line usage]]
+[[Basic git commands]]
 
 [[Use Git Gui to commit changes]]
 
