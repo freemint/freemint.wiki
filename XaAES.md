@@ -10,7 +10,7 @@ there.
 
 You may find additional information here:
 
--   [Unofficial XaAES](http://xaaes.atariforge.net/docs.php)
+-   [Unofficial XaAES](http://xaaes.gokmase.com/docs.php)
 
 Installation
 ------------
