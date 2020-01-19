@@ -68,7 +68,7 @@ xaaes-startup-directory:
     icons
 
 The system-resource-file has a version-number (currently 0.1.6).
-The resource file name defined in [[xaaes.cnf|XaAES#xaaescnf]] is used
+The file name defined in [[xaaes.cnf|XaAES#xaaescnf]] is used
 to load this reosurce file, if not present *xaaes.rsc* is used.
 
 There is also a resource file for monochrome display (*xa\_mono.rsc*)
