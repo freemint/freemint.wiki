@@ -67,10 +67,9 @@ xaaes-startup-directory:
 -   **xa\_xtobj.rsc** - resource containing the extended AES object
     icons
 
-The system resource file has a version number (currently 0.0.14), which
-gives *xaaes014.rsc*. If this file is not found the name defined in
-[[xaaes.cnf|XaAES#xaaescnf]] is used if present. If not,
-*xaaes.rsc* is used.
+The system-resource-file has a version-number (currently 0.1.6).
+The resource file name defined in [[xaaes.cnf|XaAES#xaaescnf]] is used
+to load this reosurce file, if not present *xaaes.rsc* is used.
 
 There is also a resource file for monochrome display (*xa\_mono.rsc*)
 that reportedly saves memory. Some assistance in updating these
