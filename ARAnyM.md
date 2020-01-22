@@ -8,7 +8,7 @@ workstation or even a portable computer.
 *ARAnyM* can be set up to boot FreeMiNT in a simple way using host OS
 paths as drives (like [AFROS](http://aranym.org/livecd.html)), or in a
 more tradition way using SCSI/IDE partition image files (like
-[EasyMiNT](http://atari.st-katharina-apotheke.de/home.php?lang=en&headline=EasyMiNT&texte=easymint)).
+[EasyMiNT](https://atari.grossmaggul.de/home.php?lang=ge&headline=EasyMiNT&texte=easymint)).
 When using the later method, actual devices can be used instead on
 partition image files.
 
