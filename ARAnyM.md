@@ -13,4 +13,4 @@ When using the later method, actual devices can be used instead on
 partition image files.
 
 More information and download from - [ARAnyM
-website](http://aranym.org).
+website](https://aranym.github.io/).
