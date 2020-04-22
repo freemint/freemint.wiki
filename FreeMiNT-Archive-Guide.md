@@ -28,7 +28,7 @@ Disk space : 3Mb free on your boot partition. To install [[SpareMiNT|SpareMiNT]]
         Hatari's GEMDOS based host file system access cannot work with
         MiNT, so one needs to use disk images.
 -   For a clean pre-built and simple starting point [ARAnyM
-    AFROS](http://aranym.org/AFROS) can be used. Optionally you can
+    AFROS]([AFROS-LiveCD](https://aranym.github.io/livecd.html)) can be used. Optionally you can
     upgrade the kernel and XaAES with more recent versions.
 -   If you prefer a fully installed SpareMiNT distribution with
     graphical installer,
@@ -129,7 +129,7 @@ structure is correctly in place (as outlined above) when using an AES
 replacement, or that a suitable console program is available, like
 */bin/bash* in a SpareMiNT distribution.
 
-On BeePi v1.0, EasyMiNT with FreeMiNT 1.19.0, the correct file is *u:/etc/ttytab*. 
+On BeePi v1.0, EasyARAMiNT with FreeMiNT 1.19.0, the correct file is *u:/etc/ttytab*. 
 To start XaAES it should contain:
 
 -   console "u:/c/mint/1-19-cur/xaaes/xaloader.prg" tw52 on secure
