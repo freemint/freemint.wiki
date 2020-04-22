@@ -16,7 +16,7 @@ So what github did is to allow everyone to have its own *server* repository, ins
 1. Press **Fork** button
 1. Go to the forked repository (yours) (https://github.com/mikrosk/freemint in my case)
 1. Click **Clone or download**
-1. `git clone git@github.com:mikrosk/freemint.git`
+1. `git clone git@github.com:mikrosk/freemint.git` or `git clone https://github.com/mikrosk/freemint.git`
 1. Do whatever you want -- rewrite your commits, history, create and delete branches, ...
 1. When done, github will notice that there are some changes against **upstream** `master` (upstream = the original owner of the repository/code) and offer you a button with **Pull request**
 1. There you can review your changes, describe your change, solve conflicts and press **Create pull request**
