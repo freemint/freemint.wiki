@@ -1,5 +1,5 @@
 Welcome to the FreeMiNT installation guide. The files for specific
-platforms are [[listed below|Paul's_guide#specific_installation_files]] and
+platforms are [[listed below|FreeMiNT Archive Guide#specific_installation_files]] and
 those looking to use alternate AES should [[look here|Other_AES_replacements]]. For those of you wanting a change of
 pace or for development and testing purposes, you can get the latest
 [cvs kernel builds here](http://freemint.org/) (Note: if you are new to
@@ -9,7 +9,7 @@ stable).
 System Requirements
 -------------------
 
-CPU : 68000, 68030, 68040 or 68060.
+CPU : 68000, 68030, 68040, 68060 or ColdFire.
 RAM : 4Mb is minimum, atleast 14Mb is recommended.
 Disk space : 3Mb free on your boot partition. To install [[SpareMiNT|SpareMiNT]] or [EasyMiNT](http://atari.st-katharina-apotheke.de/) a free partition of atleast 244Mb is also required.
 
@@ -39,11 +39,17 @@ Disk space : 3Mb free on your boot partition. To install [[SpareMiNT|SpareMiNT]]
 Installation Overview
 ---------------------
 
-As of v1.16, the FreeMiNT kernel can be installed to a default current
+As of v1.16, the FreeMiNT kernel can also be installed to a default current
 folder, for example:
 
+-   C:\\mint\\1-16-3
 -   C:\\mint\\1-16-cur
+-   C:\\mint\\1-17-0
 -   C:\\mint\\1-17-cur
+-   C:\\mint\\1-18-0
+-   C:\\mint\\1-18-cur
+-   C:\\mint\\1-19-0
+-   C:\\mint\\1-19-cur
 
 For immediate access to a working MiNT kernel, either a console or an
 AES must be started from within the MiNT configuration. The process of
@@ -81,7 +87,7 @@ kernel to the desktop using XaAES:
 -   C:\\mint\\1-17-cur\\xaaes\\moose.adi - the XaAES mouse driver with
     wheel support
 
-Scroll down to see a list of [[Specific Installation Files|Paul's_guide#specific_installation_files]] for your supported
+Scroll down to see a list of [[Specific Installation Files|FreeMiNT Archive Guide#specific_installation_files]] for your supported
 platform.
 
 Using other AES
@@ -196,7 +202,7 @@ Driver Descriptions
 Below are listed the many available driver for filesystems, network
 interfaces (cards), and other devices. If you are looking for drivers
 specific to a platform, check the
-[[Specific Installation Files|Paul's_guide#specific_installation_files]]
+[[Specific Installation Files|FreeMiNT Archive Guide#specific_installation_files]]
 listed further down this page.
 
 ### .XFS filesystem drivers
