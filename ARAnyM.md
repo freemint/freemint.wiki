@@ -6,11 +6,12 @@ IBM clone (read it as "PC" :-), an Apple, an Unix server, a graphics
 workstation or even a portable computer.
 
 *ARAnyM* can be set up to boot FreeMiNT in a simple way using host OS
-paths as drives (like [AFROS](https://aranym.github.io/afros.html)), or in a
+paths as drives (like [AFROS](https://aranym.github.io/AFROS)), or in a
 more tradition way using SCSI/IDE partition image files (like
-[EasyMiNT](https://atari.grossmaggul.de/home.php?lang=ge&headline=EasyMiNT&texte=easymint)).
+[EasyARAMiNT](https://atari.grossmaggul.de/home.php?lang=ge&headline=EasyMiNT&texte=easymint)).
 When using the later method, actual devices can be used instead on
 partition image files.
 
-More information and download from - [ARAnyM
-website](https://aranym.github.io/).
+More information and download from - [ARAnyM website](https://aranym.github.io/).
+
+https://aranym.github.io/
