@@ -9,9 +9,10 @@ stable).
 System Requirements
 -------------------
 
-CPU : 68000, 68030, 68040, 68060 or ColdFire.
-RAM : 4Mb is minimum, atleast 14Mb is recommended.
-Disk space : 3Mb free on your boot partition. To install [[SpareMiNT|SpareMiNT]] or [[EasyMiNT|EasyMiNT]] a free partition of at least 244Mb is also required.
+-  CPU : 68000, 68030, 68040, 68060 or ColdFire.
+-  RAM : 4Mb is minimum, atleast 14Mb is recommended.
+-  Disk space : 3Mb free on your boot partition.
+To install [[SpareMiNT|SpareMiNT]] or [[EasyMiNT|EasyMiNT]] a free partition of at least 244Mb is also required.
 
 ### Emulators and Setups
 
@@ -27,14 +28,20 @@ Disk space : 3Mb free on your boot partition. To install [[SpareMiNT|SpareMiNT]]
         more accurate HW emulation and a full-featured debugger.
         Hatari's GEMDOS based host file system access cannot work with
         MiNT, so one needs to use disk images.
--   For a clean pre-built and simple starting point [ARAnyM
-    AFROS]([AFROS-LiveCD](https://aranym.github.io/livecd.html)) can be used. Optionally you can
+-   For a clean pre-built and simple starting point ARAnyM AFROS can be used, like [AFROS-LiveCD](https://aranym.github.io/livecd.html). Optionally you can
     upgrade the kernel and XaAES with more recent versions.
 -   If you prefer a fully installed SpareMiNT distribution with
-    graphical installer,
-    [[EasyMiNT|EasyMiNT]] is the place to
+    graphical installer, [[EasyMiNT|EasyMiNT]] is the place to
     start. EasyMiNT comes with a stable FreeMiNT version, but can be
     updated with more recent versions.
+-   PAKMiNT is a distribution that does not use SpareMiNT, where ARAnyM 
+    is set up to function like a Falcon with 040 accelerator, and provides
+    Atari ST side OpenGL applications.
+-   KrippleMiNT and KrapMiNT are based on older FreeMiNT kernals, but can be updated.
+    RPMiNT is an effort to provide completely updated (2020) RPM packages, based on
+    (now dated) SpareMiNT packages. GentooMiNT should also work with current kernels.
+    It may be possible to upgrade a KPMG MiNT installation, but make backups first, 
+    and post about success or failures.
 
 Installation Overview
 ---------------------
