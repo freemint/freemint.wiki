@@ -11,7 +11,7 @@ System Requirements
 
 CPU : 68000, 68030, 68040, 68060 or ColdFire.
 RAM : 4Mb is minimum, atleast 14Mb is recommended.
-Disk space : 3Mb free on your boot partition. To install [[SpareMiNT|SpareMiNT]] or [EasyMiNT](http://atari.st-katharina-apotheke.de/) a free partition of atleast 244Mb is also required.
+Disk space : 3Mb free on your boot partition. To install [[SpareMiNT|SpareMiNT]] or [[EasyMiNT|EasyMiNT]] a free partition of at least 244Mb is also required.
 
 ### Emulators and Setups
 
@@ -32,7 +32,7 @@ Disk space : 3Mb free on your boot partition. To install [[SpareMiNT|SpareMiNT]]
     upgrade the kernel and XaAES with more recent versions.
 -   If you prefer a fully installed SpareMiNT distribution with
     graphical installer,
-    [EasyMiNT](http://atari.st-katharina-apotheke.de/) is the place to
+    [[EasyMiNT|EasyMiNT]] is the place to
     start. EasyMiNT comes with a stable FreeMiNT version, but can be
     updated with more recent versions.
 
@@ -290,9 +290,9 @@ should be used:
 -   mint060.prg - the kernel compiled for any 060 processor
 -   xaaes060.km - the XaAES kernel module for any 68060 processor
 
-### ARAnyM
+### [[ARAnyM|ARAnyM]]
 
-For a ARAnyM which emulates a 68040 the following files should be used.
+For a [[ARAnyM|ARAnyM]] which emulates a 68040 the following files should be used.
 
 -   mintara.prg - the kernel compiled specifically for ARAnyM (includes NatFeat)
 -   xaaes040.km - the XaAES kernel module for any 68040 processor
@@ -306,5 +306,5 @@ For a ARAnyM which emulates a 68040 the following files should be used.
 -   nfstderr.xdd - the Native Features Standard Error redirection driver
 -   xconout2.xdd - extended console output driver
 
-To use the DSP56K sound driver on ARAnyM, you also need **zmagxsnd.prg** to be executed
+To use the DSP56K sound driver on [[ARAnyM|ARAnyM]], you also need **zmagxsnd.prg** to be executed
 in the *mint.cnf*. There is also a Native Features JPEG acceleration driver **nfjpeg.prg**.
