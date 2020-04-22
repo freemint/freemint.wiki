@@ -1,3 +1,8 @@
+XaAES is the default Application Environment Service (AES) provided with 
+each FreeMiNT kernel package, but it is not required. By setting 
+**GEM=TOS** in *mint.cnf*, you can use the ROM AES. It will however still 
+only run one GEM application at a time, unless it is multi-tasking aware.
+
 ### Using [MyAES](http://myaes.lutece.net/)
 
 To use [MyAES](http://myaes.lutece.net/) with the default settings and
@@ -38,3 +43,7 @@ to get to the desktop.
 
 Does anyone have experience with using Geneva with recent kernels? It
 used to work pretty well with 1.15.x.
+
+### [oAESis](http://atari-forum.com/viewtopic.php?f=14&t=37345&p=383341&hilit=oAESis#p383341)
+
+Untested, may work with modern FreeMiNT kernels.
