@@ -12,7 +12,7 @@ show you how to install it on your computer:
 There is an "about freemint" section on this this wiki covering various
 FreeMiNT topics. Make sure you check it out first!
 
-[[Installing FreeMiNT by Hand|Paul's_guide]]  
+[[Installing FreeMiNT by Hand|FreeMiNT Archive Guide]]  
 If you're about to install FreeMiNT, be sure to look at this page. It's
 an excellent set of installation notes detailing everything from system
 requirements to specific files and drivers to install.
@@ -21,7 +21,7 @@ requirements to specific files and drivers to install.
 Even if a little outdated, Probe House Software's website has a great
 section on installing FreeMiNT (freemint-1.16.1-beta).
 
-[FreeMiNT Release Notes](http://sparemint.org/sparemint/mint/kernel/1.16.1/readme.txt)  
+[[FreeMiNT Release Notes|FreeMiNT 1.16.0 readme]]
 The official kernel release notes (v1.16.1) are a bit more technical
 source of information. Be sure to check "Installation" section.
 
