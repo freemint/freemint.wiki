@@ -290,6 +290,17 @@ should be used:
 -   mint060.prg - the kernel compiled for any 060 processor
 -   xaaes060.km - the XaAES kernel module for any 68060 processor
 
+
+### [[ColdFire v4e]]
+
+When FireBee is running FireTOS, you can use the FreeMiNT kernel compiled for the Atari Falcon 030.
+
+For native [[FireBee (MC5474)]], [[MC5484 & MC5485 Evlauation Boards|"Headless" MiNT on the m548x eval boards]] 
+the following files are used:
+
+-   mintv4e.prg - the kernel compiled specifically with v4e instruction set (68040 subset)
+-   xaaes040.km - the XaAES kernel module with ColdFire v4e safe 68040 instructions
+
 ### [[ARAnyM|ARAnyM]]
 
 For a [[ARAnyM|ARAnyM]] which emulates a 68040 the following files should be used.
