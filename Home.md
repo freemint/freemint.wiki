@@ -1,5 +1,7 @@
 Welcome to the FreeMiNT wiki! It's a work in progress, here are some interesting starting points:
 
+[freemint.github.io](https://freemint.github.io/)
+
 [[FreeMiNT Platforms]]
 
 [[Newcomer's corner]]
@@ -10,7 +12,7 @@ Welcome to the FreeMiNT wiki! It's a work in progress, here are some interesting
 
 [[Github basics and guidelines]]
 
-[Git binaries for m68k/m68020-60/5475 CPUs](https://github.com/freemint/git/releases)
+[Releases for m68k/m68020-60/5475 CPUs](https://github.com/freemint/git/releases)
 
 [[FreeMiNT builds and continuous integration explained]]
 
