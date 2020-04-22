@@ -12,7 +12,7 @@ System Requirements
 -  CPU : 68000, 68030, 68040, 68060 or ColdFire.
 -  RAM : 4Mb is minimum, atleast 14Mb is recommended.
 -  Disk space : 3Mb free on your boot partition.
-To install [[SpareMiNT|SpareMiNT]] or [[EasyMiNT|EasyMiNT]] a free partition of at least 244Mb is also required.
+-  To install [[SpareMiNT|SpareMiNT]] or [[EasyMiNT|EasyMiNT]] a free partition of at least 244Mb is also required.
 
 ### Emulators and Setups
 
