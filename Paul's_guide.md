@@ -1,6 +1,6 @@
 Welcome to the FreeMiNT installation guide. The files for specific
-platforms are [[listed here|#Specific_Installation_Files]] and
-those looking to use alternate AES should [[look here|#Using_other_AES]]. For those of you wanting a change of
+platforms are [[listed below|Paul's_guide#specific_installation_files]] and
+those looking to use alternate AES should [[look here|Other_AES_replacements]]. For those of you wanting a change of
 pace or for development and testing purposes, you can get the latest
 [cvs kernel builds here](http://freemint.org/) (Note: if you are new to
 MiNT, they are considered Development Only, and therefore may not be
@@ -81,7 +81,7 @@ kernel to the desktop using XaAES:
 -   C:\\mint\\1-17-cur\\xaaes\\moose.adi - the XaAES mouse driver with
     wheel support
 
-Scroll down to see a list of [[Specific Installation Files|#Specific_Installation_Files]] for your supported
+Scroll down to see a list of [[Specific Installation Files|Paul's_guide#specific_installation_files]] for your supported
 platform.
 
 Using other AES
@@ -105,25 +105,33 @@ is needed to get to the desktop.
 Using INIT
 ----------
 
-the command line tool *init*, usually found in *u:/bin/init* was
+The command line tool *init*, usually found in *u:/bin/init* was
 originally the only way to get to a usable front end for the MiNT
 kernel, which was a console by default. Because of its history, *init*
 can also used to *initialize* other parts of the system, with its final
 task being to run either a console command line prompt, or one of the
-previously mentioned AES replacments.
+previously mentioned AES replacments. This is the traditional way
+SpareMiNT has used *init*. However the newer EasyMint distributions moves 
+a lot of initialization to the *mint.cnf* file, before *init* is started.
 
 To use *init* to with the FreeMiNT kernel as the popular EasyMiNT
 distribution does, the default *mint.cnf* setting
 *init=u:/c/xaaes/xaloader.prg* needs to be changed to
 *init=u:/bin/init*. The next task is to replace the correct setting in
-the file *u:/etc/getty* and make sure the appropriate file system
-structure us correctly in place as outlined above when using an AES
+the correct file, and make sure the appropriate file system
+structure is correctly in place (as outlined above) when using an AES
 replacement, or that a suitable console program is available, like
 */bin/bash* in a SpareMiNT distribution.
 
-Whatever choice you make here as to weather you want to start a console,
-or a desktop, the correct path is needed to the chosen program on the
-line found in */etc/getty* starting with:
+On BeePi, EasyMiNT with FreeMiNT 1.19.0, the correct file is *u:/etc/ttytab*. 
+To start XaAES it should contain:
+
+-   console "u:/c/mint/1-19-cur/xaaes/xaloader.prg" tw52 on secure
+
+In SpareMiNT with FreeMiNT 1.16.3, whatever choice you make here as to 
+weather you want to start a console,
+or a desktop, in the file */etc/getty*, the correct path needs to the 
+set for that program on the line found starting with:
 
 -   tty0 =
 
@@ -158,11 +166,10 @@ renamed, just place one in the auto folder, or set *bootloader=* to the
 correct path in the ARAnyM configuration file:
 
 -   mintara.prg - an ARAnyM specific binary
--   mintdeb.prg - a Debian specific binary *(Isn't this a debug kernel??
-    -Jo Even)*
+-   mintdeb.prg - a Debug version binary
 -   mintmil.prg - a Milan specific binary
--   mintst.prg - a 68000 based Atar ST or STe binary
--   mint000.prg - a generic 68000 binary (including Debian 68k)
+-   mintst.prg - a 68000 based Atari ST or STe binary
+-   mint000.prg - a generic 68000 binary
 -   mint020.prg - a generic 68020 binary
 -   mint030.prg - a generic 68030 binary
 -   mint040.prg - a generic 68040 binary
@@ -176,12 +183,12 @@ chosen, it must be named *xaaes.km*, so some renaming of files may be
 involved before you can successfully use your chosen kernel module:
 
 -   xaaes.km - a generic 68030 binary (including Falcon and TT/030)
--   xaaesdeb.km - a Debian specific binary *(Debug version? -Jo Even)*
+-   xaaesdeb.km - a Debug verson binary
 -   xaaesozk.km - a custom Milan binary as used by developer Odd Skancke
--   xaaesst.km - a 68000 based Atari ST or STe binary
+-   xaaesst.km - a Atari (Mega) ST/e 68000 based binary
 -   xaaes000.km - a generic 68000 binary
--   xaaes040.km - a generic 68040 binary (including Milan and ARAnyM)
--   xaaes060.km - a generic 68060 binary
+-   xaaes040.km - a generic 68040 binary (including Hades, Milan and ARAnyM)
+-   xaaes060.km - a generic 68060 binary (including CT60/CT62, Hades and Milan)
 
 Driver Descriptions
 -------------------
@@ -189,35 +196,28 @@ Driver Descriptions
 Below are listed the many available driver for filesystems, network
 interfaces (cards), and other devices. If you are looking for drivers
 specific to a platform, check the
-[[\#Specific\_Installation\_Files|#Specific_Installation_Files]]
+[[Specific Installation Files|Paul's_guide#specific_installation_files]]
 listed further down this page.
 
 ### .XFS filesystem drivers
 
--   [[aranym.xfs|aranym.xfs]] - the ARAnyM specific file
-    system driver
--   [[ext2.xfs|ext2.xfs]] - a Linux partition extension 2 file
-    system driver
--   [[hostfs.xfs|hostfs.xfs]] - the ARAnyM HostFS file system
-    driver
+-   [[aranym.xfs|aranym.xfs]] - the ARAnyM specific file system driver
+-   [[ext2.xfs|ext2.xfs]] - a Linux partition extension 2 file system driver
+-   [[hostfs.xfs|hostfs.xfs]] - the ARAnyM HostFS file system driver
 -   [[minix.xfs|minix.xfs]] - a Minix file system driver
 -   [[nfs.xfs|nfs.xfs]] - a network file system driver
 
 ### .XIF network interface drivers
 
--   [[nfeth.xif|nfeth.xif]] - the Natural Features ethernet
-    networking interface
+-   [[nfeth.xif|nfeth.xif]] - the Native Features ethernet networking interface
 
 ### .XDD device drivers
 
--   [[dsp56k.xdd|dsp56k.xdd]] - a generic 56k DSP sound driver
-    (Falcon)
--   [[flop\_raw.xdd|flop_raw.xdd]] - a generic floppy disk
-    driver
+-   [[dsp56k.xdd|dsp56k.xdd]] - a generic 56k DSP sound driver (Falcon/AranyM)
+-   [[flop\_raw.xdd|flop_raw.xdd]] - a generic floppy disk driver
 -   [[inet4.xdd|inet4.xdd]] - a generic IPv4 TCP/IP driver
 -   [[lp.xdd|lp.xdd]] - a generic local printer port driver
--   [[nfstderr.xdd|nfstderr.xdd]] - the Natural Features
-    Standard Error redirection driver
+-   [[nfstderr.xdd|nfstderr.xdd]] - the Native Features Standard Error redirection driver
 -   [[xconout2.xdd|xconout2.xdd]] - extended console output
     driver
 
@@ -288,17 +288,17 @@ should be used:
 
 For a ARAnyM which emulates a 68040 the following files should be used.
 
--   mintara.prg - the kernel compiled for ARAnyM
+-   mintara.prg - the kernel compiled specifically for ARAnyM (includes NatFeat)
 -   xaaes040.km - the XaAES kernel module for any 68040 processor
 -   aranym.xfs - the ARAnyM specific file system driver
 -   hostfs.xfs - the ARAnyM HostFS file system driver
--   nfeth.xif - the Natural Features ethernet networking interface
--   dsp56k.xdd - a generic 56k DSP sound driver *(What's the state of
-    aranym's DSP emulation? -Jo Even)*
+-   nfeth.xif - the Native Features ethernet networking interface
+-   dsp56k.xdd - a generic 56k DSP sound driver
 -   flop\_raw.xdd - a generic floppy disk driver
 -   inet4.xdd - a generic IPv4 TCP/IP driver
 -   lp.xdd - a generic local printer port driver
--   nfstderr.xdd - the Natural Features Standard Error redirection
-    driver
+-   nfstderr.xdd - the Native Features Standard Error redirection driver
 -   xconout2.xdd - extended console output driver
 
+To use the DSP56K sound driver on ARAnyM, you also need **zmagxsnd.prg** to be executed
+in the *mint.cnf*. There is also a Native Features JPEG acceleration driver **nfjpeg.prg**.
