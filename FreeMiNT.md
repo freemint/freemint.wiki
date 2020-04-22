@@ -16,8 +16,7 @@ system.
 -   Read more about [[compatibility|compatibility]]
 -   [[Features|Features]]
 
-**The current release is FreeMiNT 1.18.0. See the
-[[downloads-section|FreeMiNT_downloads]] for details.**
+**The current release is FreeMiNT 1.19.0. See the [[downloads-section|FreeMiNT_downloads]] for details.**
 
 FreeMiNT vs SpareMiNT
 ---------------------
