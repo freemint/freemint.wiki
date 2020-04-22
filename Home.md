@@ -1,5 +1,7 @@
 Welcome to the FreeMiNT wiki! It's a work in progress, here are some interesting starting points:
 
+[[FreeMiNT Platflorms]]
+
 [[Newcomer's corner]]
 
 [[FreeMiNT Archive Guide]]
