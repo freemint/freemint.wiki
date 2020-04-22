@@ -103,8 +103,7 @@ Combined with changing the default *mint.cnf* setting
 *init=u:/c/xaaes/xaloader.prg* to *gem=rom* the following are all that
 is needed to get to the desktop.
 
--   C:\\auto\\mint.prg - the chosen kernel placed last in your *auto*
-    folder
+-   C:\\auto\\mint.prg - the chosen kernel placed last in your *auto* folder
 -   C:\\mint\\1-17-cur - the default path of a 1.17 kernel distribution
 -   C:\\mint\\1-17-cur\\mint.cnf - the FreeMiNT configuaration file
 
@@ -117,10 +116,11 @@ kernel, which was a console by default. Because of its history, *init*
 can also used to *initialize* other parts of the system, with its final
 task being to run either a console command line prompt, or one of the
 previously mentioned AES replacments. This is the traditional way
-SpareMiNT has used *init*. However the newer EasyMint distributions moves 
+[[SpareMiNT|SpareMiNT]] has used *init*. However the newer [[EasyMint|EasyMint]] distributions moves 
 a lot of initialization to the *mint.cnf* file, before *init* is started.
+[AFROS](https://aranym.github.io/AFROS) does not use *init*.
 
-To use *init* to with the FreeMiNT kernel as the popular EasyMiNT
+To use *init* to with the FreeMiNT kernel as the EasyMiNT
 distribution does, the default *mint.cnf* setting
 *init=u:/c/xaaes/xaloader.prg* needs to be changed to
 *init=u:/bin/init*. The next task is to replace the correct setting in
@@ -129,7 +129,7 @@ structure is correctly in place (as outlined above) when using an AES
 replacement, or that a suitable console program is available, like
 */bin/bash* in a SpareMiNT distribution.
 
-On BeePi, EasyMiNT with FreeMiNT 1.19.0, the correct file is *u:/etc/ttytab*. 
+On BeePi v1.0, EasyMiNT with FreeMiNT 1.19.0, the correct file is *u:/etc/ttytab*. 
 To start XaAES it should contain:
 
 -   console "u:/c/mint/1-19-cur/xaaes/xaloader.prg" tw52 on secure
