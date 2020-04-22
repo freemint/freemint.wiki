@@ -5,8 +5,10 @@ command line tools. The motto of EasyMiNT is "first install and then
 learn". The only requirements for using EasyMiNT is that you know how to
 unpack a ZIP archive, to know how to copy files and to create a LNX or
 RAW partition with your harddisk tool. EasyMiNT is based on the
-Sparemint packages, it will install the packages needed to have a
-running MiNT system.
+SpareMiNT packages, it will install the packages needed to have a
+running MiNT system. [BeePi v1.0 and BeeKey](https://sites.google.com/site/emaappsarch/) 
+are preinstalled with an ARAnyM 
+specific version of EasyMiNT, called *EasyARAMiNT*.
 
 Download from - [EasyMiNT
 Website](http://atari.st-katharina-apotheke.de/home.php?lang=en&headline=EasyMiNT&texte=easymint)
