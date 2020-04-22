@@ -1,4 +1,4 @@
-EasyMiNT is a GEM based installer for MiNT/Sparemint. With EasyMiNT
+EasyMiNT is a GEM based installer for FreeMiNT kernel and SpareMiNT RPM packages. With EasyMiNT
 you're only a few mouse clicks away from a real MiNT system. EasyMiNT is
 for the beginner, who doesn't want to edit scripts or use cryptic
 command line tools. The motto of EasyMiNT is "first install and then
@@ -10,3 +10,5 @@ running MiNT system.
 
 Download from - [EasyMiNT
 Website](http://atari.st-katharina-apotheke.de/home.php?lang=en&headline=EasyMiNT&texte=easymint)
+
+http://atari.st-katharina-apotheke.de/
