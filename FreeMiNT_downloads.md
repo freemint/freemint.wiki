@@ -56,9 +56,25 @@ tool.
 
 -   [VanillaMiNT website](http://atari.nvg.org/VanillaMiNT/)
 
-### AFROS
+### GentooMiNT
 
-FreeMiNT based operating system optimized for ARAnyM.
+Distribution based on packaging system used by Gentoo, 68020-060.
 
--   [AFROS](http://aranym.org/afros.html)
+### KrapMiNT
+
+Hyper minimalistic MiNT distro with only networking and TOSWIN2.
+
+### PAKMiNT
+
+Based on AFROS, Atari Falcon 030 style distibution, includes Atari ST OpenGL applications, 68020-060.
+
+### EasyARAMiNT
+
+EasyMiNT based operating system optimized for ARAnyM, 68020-060.
+
+### AFROS LiveCD
+
+AtariST Free OS, free and open source GEM applications, with mininal SpareMiNT
+
+-   [AFROS LiveCD](http://aranym.org/ivecd.html)
 
