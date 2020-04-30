@@ -6,6 +6,8 @@ Welcome to the FreeMiNT wiki! It's a work in progress, here are some interesting
 
 [[Newcomer's corner]]
 
+[[FreeMiNT User Manual|User_manual]]
+
 [[FreeMiNT Archive Guide]]
 
 [[Git introduction by Vincent Rivière]]
