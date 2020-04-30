@@ -10,9 +10,9 @@ Welcome to the FreeMiNT wiki! It's a work in progress, here are some interesting
 
 [[FreeMiNT Archive Guide]]
 
-[[Git introduction by Vincent Rivière]]
-
 [[Github basics and guidelines]]
+
+[[Git introduction by Vincent Rivière]]
 
 [Releases for m68k/m68020-60/5475 CPUs](https://github.com/freemint/git/releases)
 
