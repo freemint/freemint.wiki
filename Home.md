@@ -2,9 +2,9 @@ Welcome to the FreeMiNT wiki! It's a work in progress, here are some interesting
 
 [freemint.github.io](https://freemint.github.io/)
 
-[[FreeMiNT Platforms]]
-
 [[Newcomer's corner]]
+
+[[FreeMiNT Platforms]]
 
 [[FreeMiNT User Manual|User_manual]]
 
