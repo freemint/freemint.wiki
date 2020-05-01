@@ -1,10 +1,11 @@
 *kernfs* aka *kernel filesystem* is the `/kern` directory. It was added in
-FreeMiNT 1.15.5 mainly as an expanded replacement for /proc.
+FreeMiNT 1.15.5 mainly as an expanded replacement for `/proc`, which in MiNT is a
+simplified process list.
 
 Folders inside the `/kern` filesystem provide extended information about separate
 processes, with `/kern/self` being special, and is synonymous with `/proc` on Linux.
 Files present in the `U:/kern` directory contain kernel information about
-the system. Some files contain NUL as EOL character, like **sysdir** and
+the system. Some files use NUL as the EOL terminator, like **sysdir** and
 *some* file contents in a single process directory (eg `/kern/2/environ` ). 
 The contents of `/kern` are:
 
