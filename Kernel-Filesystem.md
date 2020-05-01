@@ -1,10 +1,13 @@
-*kernfs* aka *kernel filesystem* is the /kern directory. It was added in
+*kernfs* aka *kernel filesystem* is the `/kern` directory. It was added in
 FreeMiNT 1.15.5 mainly as an expanded replacement for /proc.
 
-Folders inside the */kern* provide extended information about separate
-processes, with [[/kern/self|#.2Fkern.2Fself]] being special.
-Files present in the */kern* directory contain global information about
-the system. These are:
+Folders inside the `/kern` filesystem provide extended information about separate
+processes, with `/kern/self` being special, and is synonymous with `/proc` on Linux.
+Files present in the `U:/kern` directory contain kernel information about
+the system. Some files contain NUL as EOL character, like **sysdir** and
+*some* file contents in a single process directory (eg `/kern/2/environ` ). 
+The contents of `/kern` are:
+
 
 /kern/buildinfo
 ---------------
@@ -14,30 +17,42 @@ which were used to compile the kernel.
 
 Examples:
 
-``` dos
+```
+> cat /kern/buildinfo
 CC: gcc version 2.95.2 19991024 (release)
 CFLAGS: -mshort -m68030 -O2 -fomit-frame-pointer
 CDEFS: -DMULTITOS -DVERBOSE_BOOT -DTRAPS_PRIVATE -DCRYPTO_CODE
        -DBOOT_MENU -DONLY030 -DCPU030
 ```
 
-``` dos
+```
+> cat /kern/buildinfo
 CC: gcc version 2.95.3 20010315 (release)
 CFLAGS: -mshort -g -m68020-60 -O2 -fomit-frame-pointer
 CDEFS: -D__KERNEL__ -DLANG_ENGLISH -DSYSCALL_REENTRANT -DVERBOSE_BOOT -DCRYPTO_CODE -DSOFT_UNITABLE -DBUILTIN_SHELL -DARANYM -DM68040 -DDEBUG_INFO
 ```
 
-``` dos
+```
+> cat /kern/buildinfo
 CC: gcc version 4.5.2 (Gentoo 4.5.2 p1.0, pie-0.4.5)
 CFLAGS: -mshort -g -m68020-60 -O2 -fomit-frame-pointer
 CDEFS: -D__KERNEL__ -DLANG_ENGLISH -DSOFT_UNITABLE -DARANYM -DDEBUG_INFO -DM68040 -DWITH_HOSTFS -DBOOTSTRAPABLE -DC_ONLY
 ```
 
-``` dos
+```
+> cat /kern/buildinfo
 CC: gcc version 4.5.3 (MiNT 20110429) (GCC)
 CFLAGS: -m68000 -Werror -mshort -g -O2 -fomit-frame-pointer
 CDEFS: -D__KERNEL__ -DLANG_ENGLISH -DVERBOSE_BOOT -DWITH_SINGLE_TASK_SUPPORT -DM68000 -DNO_RAMFS -DNO_FAKE_SUPER
 ```
+
+```
+> cat /kern/buildinfo
+CC: gcc version 4.8.5 (Gentoo 4.8.5 p1.3, pie-0.6.2)
+CFLAGS: -m68040 -Werror -mshort -g -O2 -fomit-frame-pointer
+CDEFS: -D__KERNEL__ -DLANG_ENGLISH -DVERBOSE_BOOT -DWITH_MMU_SUPPORT -DWITH_SINGLE_TASK_SUPPORT -DCRYPTO_CODE  -DSOFT_UNITABLE -DBUILTIN_SHELL -DARANYM -DM68040 -DWITH_HOSTFS -DBOOTSTRAPABLE -DC_ONLY
+```
+
 
 /kern/cookiejar
 ---------------
@@ -45,9 +60,19 @@ CDEFS: -D__KERNEL__ -DLANG_ENGLISH -DVERBOSE_BOOT -DWITH_SINGLE_TASK_SUPPORT -DM
 The cookie jar slots listed in the order they have been installed, for
 example:
 
-| Falcon030:                    | ARAnyM:                       |
-|-------------------------------|-------------------------------|
-| ``` dos
+<table>
+<tr>
+<th>
+Falcon030 example:</th>
+<th>
+ARAnyM example:
+</th>
+</tr>
+<tr>
+<td>
+
+ ```
+ > cat /kern/cookiejar
  # Slots available: 1024
  # Slots used:        20
  0x5F435055 (_CPU): 0x0000001E
@@ -70,7 +95,17 @@ example:
  0x6E414553 (nAES): 0x002EA000
  0x45644449 (EdDI): 0x0005EEE6
  0x44485354 (DHST): 0x00000006
- ```                            | ``` dos
+ 
+ 
+ 
+ 
+ ```
+
+</td>
+<td>
+
+  ```
+  > cat /kern/cookiejar
   # Slots available: 1024
   # Slots used:        24
   0x5F435055 (_CPU): 0x00000028
@@ -97,55 +132,102 @@ example:
   0x44435344 (DCSD): 0x0106A02C
   0x66564449 (fVDI): 0x0106A00C
   0x6E414553 (nAES): 0x01096000
-  ```                            |
+```
+
+</td>
+</tr>
+</table>
 
 Each line, except the first two, contains the cookie jar tag in
 *hexadecimal*, then the same value in ASCII, and then the entry value in
 *hex*, respectively.
 
+
 /kern/cpuinfo
 -------------
 
-Here the basic information about the CPU is provided, it may look like
-this :
+Here the basic information about the CPU is provided, it may look like this :
+<table>
+<tr>
+<th>
+Falcon030 example:</th>
+<th>
+ARAnyM example:
+</th>
+<th>
+Mega STE example:
+</th>
+</tr>
+<tr>
+<td>
 
-| Falcon030 example: | ARAnyM example:                | Mega STE example:            |
-|--------------------|--------------------------------|------------------------------|
-| ``` dos
+ ```
+ > cat /kern/cpuinfo
  CPU:        68030
  MMU:        68030
  FPU:        68882
  Clockspeed: 16 MHz
  BogoMips:   3.96
- ```                 | ``` dos
+ 
+ ```
+
+</td>
+<td>
+
+  ```
+  > cat /kern/cpuinfo
   CPU:        68040
   MMU:        68040
   FPU:        68040
   Clocking:   121.0MHz
   BogoMIPS:   80.69
   Calibration:    40345600 loops
-  ```                             | ``` dos
+  ```
+
+</td>
+<td>
+
+   ```
+   > cat /kern/cpuinfo
    CPU:        68000
    MMU:        none
    FPU:        none
    Clocking:   8.0MHz
    BogoMIPS:   0.83
    Calibration:    415000 loops
-   ```                           |
+   ```
+
+</td>
+</tr>
+</table>
 
 The *BogoMIPS* field contains an approximate information about the CPU
 speed measured in million instructions per second.
 
+
 /kern/filesystems
 -----------------
 
-This is a list of installed *file systems* (ie. including drives)
-mounted on *u:* (/). Unlike Linux, most of these will not be present in
-*/etc/fstab* when using a fill distribution. It may look like this:
+This is a list of installed *file system drivers* loaded by 
+the FreeMiNT kernel at boot time. It may look like this:
 
-| EasyMiNT example:               | ARAnyM example:                                                      |
-|---------------------------------|----------------------------------------------------------------------|
-| ``` dos
+<table>
+<tr>
+<th>
+EasyMiNT example:
+</th>
+<th>
+ARAnyM example:
+</th>
+<th>
+BeePi example:
+</th>
+</tr>
+<tr>
+<td>
+
+ ```
+ > cat /kern/filesystems
          Minix-FS
          hostfs-xfs
          unknown
@@ -158,7 +240,14 @@ mounted on *u:* (/). Unlike Linux, most of these will not be present in
  nodev   pipe pseudo file-system
  nodev   bios pseudo file-system
          vfat-xfs
- ```                              | ``` dos
+ 
+ ```
+
+</td>
+<td>
+
+  ```
+  > cat /kern/filesystems
           unknown
           unknown
           unknown
@@ -173,22 +262,56 @@ mounted on *u:* (/). Unlike Linux, most of these will not be present in
           hostfs-xfs
           unknown
   ```
+</td>
+<td>
 
-  Here *unknown* is usually a host OS folder mapped as a drive letter.  |
+  ```
+  > cat /kern/filesystems
+          ext2-xfs
+  nodev   kern pseudo file-system
+  nodev   shm pseudo file-system
+          unknown
+  nodev   proc pseudo file-system
+  nodev   pipe pseudo file-system
+  nodev   bios pseudo file-system
+          hostfs-xfs
+          vfat-xfs
+  
+  
+  
+  
+  ```
+
+</td>
+</tr>
+</table>
+
+This is the same as the output of `cat /proc/filesystems` on Linux. 
+It is *not* a list of file systems or drives mounted on *U:* (/).
+
 
 /kern/hz
 --------
 
 The system timer resolution in ticks per second. It may look like this:
 
-``` dos
+```
+> cat /kern/hz
 200
 ```
+
 
 /kern/loadavg
 -------------
 
-This is the current *load average* information. The first three numbers
+This is the current *load average* information.Example contents:
+
+```
+> cat /kern/loadavg
+0.000 0.000 0.000 2/14 0
+```
+
+ The first three numbers
 provide the information about the average system load last 1, 5 and 15
 minutes respectively. The fourth one, presented as a fraction, is the
 number of the currently running processes relative to the total number
@@ -196,22 +319,18 @@ of processes, e.g. 4/25 means, that four processes are running, out of
 25 total. This is continuously changing as processes are scheduled. The
 last number currently always equals 0.
 
-Example contents:
-
-``` dos
-0.000 0.000 0.000 2/14 0
-```
 
 /kern/memdebug
 --------------
 
-May not be present on every MiNT setup. It provides a list of *memory
+May not be present on every MiNT setup, unless running a *debug kernel*. It provides a list of *memory
 allocations* useful for debugging purposes. It may look similar to the
 following extract:
 
 Example contents:
 
-``` dos
+```
+> cat /kern/memdebug
 core memory dump: starting at region 12A4C8
      8192 bytes at   13C000: next   12A5A0 [0 links, mflags    2]
      8192 bytes at   13E000: next   12A5C4 [0 links, mflags    2]
@@ -235,22 +354,22 @@ alt memory dump: starting at region 12A4EC
 /kern/meminfo
 -------------
 
-Presents a readable summary of *memory information*.
+Presents a readable summary of *memory information*, the same information presented in the *XaAES Task List* dialog (**^L** keyboard shortcut), and similar to Linux or BSD.
 
-| MiNT example:                              | Linux example:              |
-|--------------------------------------------|-----------------------------|
-| ``` dos
-       total:      used:       free:
- Mem:     147447808     9830400   137617408
- Swap:            0           0           0
+<table>
+<tr>
+<th>
+Linux example:
+</th>
+<th>
+MiNT example:
+</th>
+</tr>
+<tr>
+<td>
 
- MemTotal:    143992 kB
- MemFree:     134392 kB
- FastTotal:   131072 kB
- FastFree:    121496 kB
- CoreTotal:    12920 kB
- CoreFree:     12896 kB
- ```                                         | ``` dos
+  ```
+  $ cat /proc/meminfo
   MemTotal:         476492 kB
   MemFree:            5932 kB
   Buffers:            2076 kB
@@ -296,32 +415,94 @@ Presents a readable summary of *memory information*.
   Hugepagesize:       2048 kB
   DirectMap4k:       42432 kB
   DirectMap2M:      448512 kB
-  ```                          |
+  ```
+
+</td>
+<td>
+
+ ```
+ > cat /kern/meminfo
+       total:      used:       free:
+ Mem:     147447808     9830400   137617408
+ Swap:            0           0           0
+
+ MemTotal:    143992 kB
+ MemFree:     134392 kB
+ FastTotal:   131072 kB
+ FastFree:    121496 kB
+ CoreTotal:    12920 kB
+ CoreFree:     12896 kB
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ```
+
+</td>
+</tr>
+</table>
 
 /kern/stat
 ----------
 
-Similar to */proc/stat* on Linux, this currently only contains the
+Similar to `/proc/stat` on Linux, this currently only contains the
 kernel status for the CPU.
 
 Example contents:
 
-``` dos
+```
+> cat /kern/stat
 cpu           905         0     13855     46691
 ```
 
 /kern/sysdir
 ------------
 
-This is the pathname to the FreeMiNT system directory, either
-**u:/c/mint/** or the path to the current MiNT version, eg.
-**u:/c/mint/1-18-cur/**.
+This contains the path to the FreeMiNT system directory, and like some of 
+the files in a process directory, it is zero terminated (unlike the 
+rest of the files in the `/kern` folder). ie it contains 
+a NUL as an EOL character. It can be `u:/c/mint/`, version specific 
+like `u:/c/mint/1-16-3/`, or the path to a *current GIT MiNT version*, 
+like `u:/c/mint/1-19-cur/`. It always ends with a path seperator (`/`).
 
 Example contents:
 
-``` dos
+```
+> cat /kern/sysdir | xargs -0l1
 u:/c/mint/1-17-0/
 ```
+
 
 /kern/time
 ----------
@@ -332,9 +513,11 @@ value subtracted.
 
 Example contents:
 
-``` dos
+```
+> cat /kern/time
 1314263998.995000 1314263998.995000
 ```
+
 
 /kern/uptime
 ------------
@@ -343,25 +526,35 @@ The system *uptime* in minutes, and the total idling time in seconds.
 
 Example contents:
 
-``` dos
+```
+> cat /kern/uptime
 5.9386 259.950
 ```
+
 
 /kern/version
 -------------
 
-The system name, version number and compile time. Most of this
-information is also presented with the console command *uname -a* (if
-available).
+The kernel name, major and minor version number, maybe an email 
+address, the compiler, `#1` (micro version iteration?) and compile 
+time. Most of this information is also presented with the console 
+command `uname -a` (if available).
 
 Examples:
 
-``` dos
+```
+> cat /kern/version
 FreeMiNT version 1.16 (roo@pissnelke.apo.lan) (gcc version 2.95.3 20010315 (release)) #1 Wed Mar 29 18:22:15 Local time zone must be set--see zic manual page 2006
 ```
 
-``` dos
+```
+> cat /kern/version
 FreeMiNT version 1.18 (Bill.Gates@server.(none)) (gcc version 4.5.2 (Gentoo 4.5.2 p1.0, pie-0.4.5)) #1 Wed Aug 10 01:16:06 BST 2011
+```
+
+```
+> cat /kern/version
+FreeMiNT version 1.19 (gcc version 4.5.2 (Gentoo 4.8.5 p1.3, pie-0.6.2)) #1 Thu May 26 01:13:08 BST 2016
 ```
 
 /kern/welcome
@@ -373,7 +566,8 @@ sequences that provide some control over the presentation of the text
 
 Example contents:
 
-``` dos
+```
+> cat /kern/welcome
 �v
 �p This is FreeMiNT v1.18.0-ALPHA        �q
 compiled Aug 10 2011
@@ -392,17 +586,16 @@ This is not recommended and may not be
 supported in the future.
 ```
 
-Not Implimented Yet
--------------------
+/kern/devices
+-------------
 
-The following are not yet implemented.
-
--   **/kern/devices** - list of all *character devices* and *block
-    devices* in order of device number
+Although not implemented yet, it could contain a list of all *character devices* and 
+*block devices* in order of device number (like Linux and BSD).
 
 Linux example:
 
-``` dos
+``` 
+$ cat /proc/devices
 Character devices:
   1 mem
   4 /dev/vc/0
@@ -459,16 +652,22 @@ Block devices:
 254 mdp
 ```
 
--   **/kern/dma** - list of devices using *dma* (direct memory access)
-    hardware
+
+/kern/dma
+---------
+
+Although not implemented yet, this could contain a list of devices 
+using *direct memory access* (***dma***, like Linux and BSD) .
 
 Linux example:
 
-``` dos
+```
+$ cat /proc/dma
  2: floppy
  3: parport0
  4: cascade
 ```
+
 
 /kern/self
 ----------
@@ -477,19 +676,29 @@ This a special folder referring to the current process being run
 (*self*). It contains much information available elsewhere in a MiNT
 setup, like *process ID*, etc. but it also contains the full path of the
 *command* being run, the *environ*ment variables at start time, and
-other information specific to the process. The examples below were
-produced by *cat* and that various files in */kern/self/\**.
+other information specific to the process. Some useful files are zero terminated,
+ie. they use NUL as EOL termination (like `/kern/sysdir`), which makes 
+it easy to copy their text contents in C and Assembler, without needing extra code 
+to determine and replace line termination characters.
 
 Example contents:
 
-``` dos
-/kern/self/cmdline: (command line - 138 chars max)
- U:/bin/cat /kern/self/meminfo > /g/self/meminfo.txt
+Command line (138 characters max) of process 74 (`GEMJing`):
+``` 
+> cat /kern/74/cmdline | xargs -0l1                                
+ U:/c/MINT/BIN/GEMJING.PRG
+ U:/c/MINT/BIN/SOUND.SYS/START-UP.HSN
+```
 
-/kern/self/cwd: (directory - current working directory)
- {will take you to /g/self in this case}
+A soft link to the current working directory (***cwd***)) of process 1 (`init`):
+```
+> cd /kern/1/cwd
+ {will take you to / in this case}
+```
 
-/kern/self/environ: (\M seperated list of enviroment vars at startup)
+Enviroment variables at startup:
+```
+> cat /kern/self/environ | xargs -0l1 
 PWD=/g/self
 UNIXMODE=/brUs
 PCONVERT=PATH,HOME,SHELL
@@ -509,34 +718,60 @@ TERM=tw100
 PATH=u:\bin,u:\usr\bin,u:\usr\sbin,u:\sbin,u:\boot\mint\bin,u:\c\xaaes
 _=/bin/cat
 OLDPWD=/d/opt/toswin2
+```
 
-/kern/self/exe: (the actual binary being run)
- {binary data}
+The actual binary in memory (for process 1). It points an entry piont, so the size of it is always `0`:
+```
+> ls -l /kern/1/exe
+lr-x------  1  root  root          0 May 1 20:24 /kern/1/exe -> [0003]:553292404
+```
 
-/kern/self/fd: (file descriptors)
- {currently being used by the process}
+A folder containing the *file descriptors* (***fd***) used by the current process:
+```
+> ls /kern/self/fd
+ 0   1   2   3   4   251 252 253 254 255
+```
 
-/kern/self/fname: (the full path and filename)
+The full path and filename of the current process:
+```
+> cat /kern/self/fname | xargs -0l1 
  U:/bin/cat
+```
 
-/kern/self/mem: (the memory)
+```
+> cat /kern/self/mem:
  "Not yet implemented!"
+```
 
-/kern/self/meminfo: (the memory information for the process)
+The memory information for the current process:
+```
+> cat /kern/self/meminfo
 01646000-01648001   1 -----a 00000000 00:00 0
 01736000-01758001   1 -----a 00000000 00:00 0
 0160C000-0160E001   1 -----a 00000000 00:00 0
+```
 
-/kern/self/root: (the home path of the user running the binary)
+This is *not* home path of the user running the current process, but rather the root of the filesystem for the current process (which can be changed with `chroot` or `fakeroot` for various purposes):
+```
+> ls /kern/self/root
  {will take you to the /root in this case}
+```
 
-/kern/self/stat: (same as for /proc/?/stat - task managers look at these)
+Process status in machine readable format (task managers look at these). It also contains memory information, measure in bytes, and is listed in the same order as the human readable format:
+```
+> cat /kern/self/stat:
 85 (cat) R 64 85 85 85 7 0 0 0 0 20 10 0 0 0 0 0 3439562 3439562 94294 155648 155648 2147483647 24338688 24477696 27692 0 0 0 0 0 0 0
+```
 
-/kern/self/statm: (same as for /proc/?/statm)
+Process memory status, provides information about memory usage, measured in pages:
+```
+> cat /kern/self/statm
 19 19 0 12 0 6 0
+```
 
-/kern/self/status: (same as for /proc/?/status - human readable version of stat)
+Process status in human readable format:
+```
+> cat /kern/self/status
 Name:   cat
 State:  R (running)
 Pid:    87
