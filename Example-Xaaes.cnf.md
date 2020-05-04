@@ -29,10 +29,10 @@
 `# `  
 `# colors [0-15]`  
 `# `  
-`#  0 - white    4 - blue        8 - light gray   12 - dark blue`  
-`#  1 - black    5 - cyan        9 - dark gray    13 - dark cyan / teal`  
-`#  2 - red      6 - yellow     10 - dark red     14 - dark yellow`  
-`#  3 - green    7 - magenta    11 - dak green    15 - dark magenta`  
+`#. 0 - white .. 4 - blue ...... 8 - light gray . 12 - dark blue`  
+`#. 1 - black .. 5 - cyan ...... 9 - dark gray .. 13 - dark cyan / teal`  
+`#. 2 - red .... 6 - yellow ... 10 - dark red ... 14 - dark yellow`  
+`#. 3 - green .. 7 - magenta .. 11 - dak green .. 15 - dark magenta`  
 `#`  
 `###################################################################### `  
 `# `  
