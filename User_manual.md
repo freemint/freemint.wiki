@@ -152,7 +152,7 @@ Configuration
 
 ### The Boot Menu
 
-Hold down the left key while booting FreeMiNT to enter the boot menu.
+Hold down the left Shift key while booting FreeMiNT to enter the boot menu.
 There are nine options in this menu, all of them can be toggled by
 pressing the key next to the menu entry.
 
