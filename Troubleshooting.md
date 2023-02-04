@@ -84,7 +84,7 @@ when starting TOS, but does not run at all when booting FreeMiNT.
 
 **Solution:** Programs that are located after mint.prg in the autofolder
 will only be started if **Execute AUTO PRGs:** is set to **yes** in the
-[[boot-menu|boot-menu]].
+[[boot-menu|Boot_menu]].
 
 ------------------------------------------------------------------------
 
