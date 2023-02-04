@@ -164,6 +164,6 @@ dc.b    $1a,'@',$27,'[',$28,']',$00
 ### Other tools
 
 At the moment the only other tool that's capable of creating and editing
-keyboard.tbl is [KeyEdit](http://atari.nvg.org/download.html). It has a
+keyboard.tbl is [KeyEdit](https://atari.joska.no/KeyEdit/). It has a
 GEM-based interface and is very easy to use, but does not yet support
 deadkeys.
