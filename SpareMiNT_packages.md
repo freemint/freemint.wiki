@@ -39,8 +39,7 @@ Mirrors
 
 to assist in the speed of access to the SpareMiNT repository can be
 mirrored in other parts of the world on different servers. If you can
-assist in this task, to see what is required please check out [SpareMiNT
-- Host a Mirror](http://sparemint.org/sparemint/mirrors.html)
+assist in this task, to see what is required please check out [SpareMiNT - Host a Mirror](https://freemint.github.io/sparemint/sparemint/mirrors.html)
 
 -   <http://sparemint.atariforge.net/> - AtariForge.net - primary site,
     USA
