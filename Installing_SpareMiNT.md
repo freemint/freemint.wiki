@@ -346,10 +346,10 @@ Original SpareMiNT installation docs
 These documents assumes that FreeMiNT has been installed as described in
 the [[installation guide|installation_guide]].
 
--   [Setup RPM](http://www.sparemint.org/sparemint/misc/rpm-install.txt)
+-   [Setup RPM](https://github.com/freemint/sparemint/blob/master/sparemint/misc/rpm-install.txt)
 -   [Install
-    SpareMiNT](http://www.sparemint.org/sparemint/misc/rpm-setup.txt)
+    SpareMiNT](https://github.com/freemint/sparemint/blob/master/sparemint/misc/rpm-setup.txt)
 -   [Frequently Asked
-    Questions](http://www.sparemint.org/sparemint/misc/FAQ.MiNT) about
+    Questions](https://github.com/freemint/sparemint/blob/master/sparemint/misc/FAQ.MiNT) about
     RPM on FreeMiNT.
 
