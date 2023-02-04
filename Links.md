@@ -4,17 +4,17 @@
     The most popular FreeMiNT distribution. Easy to install, yet
     flexible and very complete. It's actually based on SpareMiNT
     packages, so this is an easy way to get started with SpareMiNT.
--   [AFROS](http://aranym.sourceforge.net/afros.html)  
-    FreeMiNT-based distribution targeted at [ARAnyM](http://aranym.org/)
+-   [AFROS](https://aranym.github.io/afros.html)  
+    FreeMiNT-based distribution targeted at [ARAnyM](https://aranym.github.io/)
     users.
 
 ### Tools
 
--   [Teradesk](http://solair.eunet.yu/~vdjole/teradesk.htm)  
+-   [Teradesk](http://solair.eunet.rs/~vdjole/teradesk.htm)  
     A free desktop for all TOS-compatible operating systems.
--   [Taskbar](http://atari.nvg.org/Taskbar/)  
+-   [Taskbar](https://atari.joska.no/Taskbar/)  
     Task manager and start-menu for FreeMiNT/XaAES.
--   [KeyEdit](http://atari.nvg.org/download/KeyEdit-1.1.zip)  
+-   [KeyEdit](https://atari.joska.no/KeyEdit/KeyEdit-1.3.zip)  
     Edit, create and install keyboard layouts for FreeMiNT/XaAES.
 -   [kernupgr.sh &
     mintupgr.sh](http://paulwratt.000space.com/pauls/atarist/scripts.php)  
