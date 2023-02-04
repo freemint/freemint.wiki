@@ -12,8 +12,8 @@ in [[Bugtracker|Bugtracker]].
 Patch is (usually) small text file which contains differences between
 your (changed) file and file in its original state. These differences
 are "encoded" in a special format which is understood by tools
-[patch](http://jungels.net/articles/diff-patch-ten-minutes.html) and
-[diff](http://jungels.net/articles/diff-patch-ten-minutes.html).
+[patch](http://stephenjungels.com/jungels.net/articles/diff-patch-ten-minutes.html) and
+[diff](http://stephenjungels.com/jungels.net/articles/diff-patch-ten-minutes.html).
 
 Development
 -----------
@@ -69,7 +69,7 @@ or submit it into bug tracker.
 ### Development environment without Internet access
 
 Making patches offline was typical for times before
-[ARAnyM](http://aranym.org) and network solutions like
+[ARAnyM](https://aranym.github.io/) and network solutions like
 [EtherNAT](http://nature.atari.org/ethernat.html) or
 [EtherNEC](http://hardware.atari.org/ether/) got available for public.
 
