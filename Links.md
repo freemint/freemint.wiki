@@ -26,15 +26,13 @@ and not apps here) out there, please expand this list.
 
 ### Communities
 
--   [Atari-Users](http://www.atari-users.net/)
--   [Atari Forums](http://www.atariforums.com/)
 -   [AtariForge](http://www.atariforge.org/)
 -   [AtariAge](http://www.atariage.com/)
 -   [atari-forum.com](http://atari-forum.com) with another wiki: [Atari
     Forum Wiki](http://www.atari-forum.com/wiki/index.php/Main_Page)
 -   [atari-home.de](http://www.atari-home.de/)
 -   [comp.sys.atari.st](http://groups.google.com/group/comp.sys.atari.st/)
--   [The unofficial XaAES page](http://xaaes.atariforge.net/)
+-   [The unofficial XaAES page](http://xaaes.gokmase.com/)
 
 ### IRC
 
