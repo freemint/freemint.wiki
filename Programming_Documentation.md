@@ -1,7 +1,7 @@
 -   [[Development docs|Development_docs]] - The FreeMiNT
     programming docs in the Wiki.
 -   [Programming
-    docs](http://sparemint.org/cgi-bin/cvsweb/freemint/doc/programmer/) -
+    docs](https://github.com/freemint/freemint/tree/master/doc/programmer) -
     The FreeMiNT programming docs in the CVS.
 
 External links
@@ -13,7 +13,7 @@ External links
     made web browsable by
     [libhyp](http://phoenix.inf.upol.cz/~opichals/libhyp/) and
     [HyperText File Viewer](http://tho-otto.de/hypview/)
--   [Atari Document Archive](http://dev-docs.atariforge.org/) - many
+-   [Atari Document Archive](https://docs.dev-docs.org/) - many
     documents for hardware, software and programming (download only and searchable)
 -   [Bus Error](http://bus-error.nokturnal.pl/) - Atari 16/32 bit
     development info page, incl. minimised libc example (ie tiny
