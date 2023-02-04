@@ -6,7 +6,7 @@ learn". The only requirements for using EasyMiNT is that you know how to
 unpack a ZIP archive, to know how to copy files and to create a LNX or
 RAW partition with your harddisk tool. EasyMiNT is based on the
 SpareMiNT packages, it will install the packages needed to have a
-running MiNT system. [BeePi v1.0 and BeeKey](https://sites.google.com/site/emaappsarch/) 
+running MiNT system. [BeePi v1.0 and BeeKey](https://sites.google.com/site/beebox68k/) 
 are preinstalled with an [[ARAnyM|ARAnyM]] 
 specific version of EasyMiNT, called *EasyARAMiNT*.
 
