@@ -17,7 +17,7 @@ If you're about to install FreeMiNT, be sure to look at this page. It's
 an excellent set of installation notes detailing everything from system
 requirements to specific files and drivers to install.
 
-[MiNT Installation Guide Intro](https://sites.google.com/site/probehouse/mint-os-for-atari)  
+[MiNT Installation Guide Intro](https://sites.google.com/site/probehouse/how-to-setup-mint-on-atari)  
 Even if a little outdated, Probe House Software's website has a great
 section on installing FreeMiNT (freemint-1.16.1-beta).
 
