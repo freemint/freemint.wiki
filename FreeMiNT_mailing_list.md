@@ -21,5 +21,5 @@ The FreeMiNT Mailing List Archives
 -   [Archive on mikro.atari.org](http://mikro.atari.org/mint).  
     Archived from January 1993 to March 2016 by Miro Kropáček. Offers
     better formatting.
--   [Short-lived Freemint-list archives](http://mail.atariforge.org/pipermail/freemint-list).
+-   [Short-lived Freemint-list archives](http://mikro.naprvyraz.sk/mint/freemint-list/index.html).
     Archived from May 2016 to October 2017.
