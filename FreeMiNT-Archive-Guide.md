@@ -1,6 +1,6 @@
 Welcome to the FreeMiNT installation guide. The files for specific
 platforms are [[listed below|FreeMiNT Archive Guide#specific_installation_files]] and
-those looking to use alternate AES should [[look here|Other_AES_replacements]]. For those of you wanting a change of
+those looking to use alternate AES should [[look here|Other-AES-replacements]]. For those of you wanting a change of
 pace or for development and testing purposes, you can get the latest
 [cvs kernel builds here](http://freemint.org/) (Note: if you are new to
 MiNT, they are considered Development Only, and therefore may not be
@@ -100,7 +100,7 @@ platform.
 Using other AES
 ---------------
 
-The FreeMiNT kernel can be used with [[other AES replacements|other_AES_replacements]] apart from XaAES,
+The FreeMiNT kernel can be used with [[other AES replacements|Other-AES-replacements]] apart from XaAES,
 specifically the standard one contained in your platforms TOS ROM, but
 also the older N.AES and the newer MyAES.
 
