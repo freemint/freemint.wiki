@@ -56,7 +56,7 @@ following directories are present in this filesystem by default:
     the process ID. You can manipulate some aspects of the process
     through this file, e.g. killing the process by deleting it's entry
     in "u:\\proc\\".
--   **kern** - similar to u:\\proc, [[kern|u:\kern]] is a
+-   **kern** - similar to u:\\proc, [[kern|Kernel-Filesystem]] is a
     newer system compatible to Linux'
     [procfs](http://en.wikipedia.org/wiki/Procfs) to ease porting of
     unix programs.
@@ -64,7 +64,7 @@ following directories are present in this filesystem by default:
     or keyboard can be accessed through their files in this directory.
     Most device drivers (\*.xdd files) are also accessed through this
     directory.
--   **pipe** - [[pipes|u:\pipes]] are always created in this
+-   **pipe** - [[pipes|Pipes]] are always created in this
     directory.
 -   **shm** - [shared
     memory](http://en.wikipedia.org/wiki/Shared_memory) is accessed
@@ -161,8 +161,8 @@ pressing the key next to the menu entry.
     when you don't want/need to boot FreeMiNT.
 2.  Load external XFS: Normally set to **yes**. If set to **no**,
     filesystem drivers are not loaded. You will then not be able to
-    access other filesystems than [[FAT|FAT]] and
-    [[FAT32|FAT32]].
+    access other filesystems than [[FAT|[FAT](http://en.wikipedia.org/wiki/File_Allocation_Table)]] and
+    [[FAT32|[FAT32](http://en.wikipedia.org/wiki/File_Allocation_Table#FAT32)]].
 3.  Load external XDD. Normally set to **yes**. If set to **no**, no
     device drivers will be loaded.
 4.  Execute AUTO PRGs: Normally set to **yes**. If set to **no**,
@@ -367,7 +367,7 @@ folder. Currently there are two types of hardware drivers:
 
 These drivers are recognized by their \*.xdd filename extension. One
 driver usually supports one specific piece of hardware, and installs a
-[[device|device]] for it in the **u:\\dev** directory. This
+[[device|Device_drivers]] for it in the **u:\\dev** directory. This
 device can then be accessed by user programs. It is advisable to only
 enable the drivers for installed hardware. To disable a driver, rename
 the filename extension to something else than .xdd.
@@ -388,7 +388,7 @@ The following device drivers are a part of the FreeMiNT project:
     u:/dev/xconout2. This must be installed if you use
     [[TosWin2|TosWin2]]'s console window.
 -   dummy.xdd - Just a test driver, no need to install.
--   [[[inet4.xdd|inet4.xdd]] - [TCP/IP|TCP/IP]]
+-   [[inet4.xdd|inet4.xdd]] - [[TCP/IP|TCP/IP]]
     interface. This is an exception from the other drivers. It does not
     provide a hardware driver directly, but implements the
     [[TCP/IP|TCP/IP]] networking protocol.
@@ -441,7 +441,7 @@ applications to use networking.
 
 ### XaAES
 
-[[[XaAES|XaAES]] is a FreeMiNT [kernel module|kernel_module]] which replaces the AES. The
+[[XaAES|XaAES]] is a FreeMiNT [[kernel module|kernel_module]] which replaces the AES. The
 documentation is available [[here|XaAES]].
 
 Time management
@@ -461,8 +461,8 @@ additional tools or special considerations to run FreeMiNT.
 -   [[Hades|Hades]]
 -   [[Milan|Milan]]
 -   [[CT2|CT2]]
--   [[CT60/63|CT60/63]]
--   [[Falcon/FX|Falcon/FX]]
+-   [[CT60/63|CT60-and-CT63]]
+-   [[Falcon/FX|Falcon_FX]]
 -   [[FireBee|FireBee]]
 -   [[ARAnyM|ARAnyM]]
 -   [[Hatari|Hatari]]
