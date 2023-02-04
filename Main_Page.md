@@ -1,1 +1,1 @@
-You should automatically be redirected to [FreeMiNT](/wiki/FreeMiNT/)
+You should automatically be redirected to [FreeMiNT](/freemint/freemint/wiki)
