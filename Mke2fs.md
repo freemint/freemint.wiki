@@ -6,7 +6,7 @@ to build EXT2 partitions.
 
 The use of latest *e2fsprogs* may cause problems on some systems (eg.
 FireBee), in which case you can use the [older
-package](http://sparemint.org/sparemint/mint/kernel/xfs/ext2fs/e2fsprogs-1.19-1.m68kmint.tar.gz)
+package](https://github.com/freemint/sparemint/tree/master/mint/kernel/xfs/ext2fs/e2fsprogs-1.19-1.m68kmint.tar.gz)
 (version 1.19 - 2000). This contains *mke2fs* version 1.25.
 
 It requires a hard disk driver that support at least XHDI level 1.10, a
