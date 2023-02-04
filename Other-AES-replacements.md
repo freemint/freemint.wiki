@@ -22,9 +22,9 @@ following file structure is needed to get to the desktop.
 -   C:\\gemsys\\myaes\\skins\\default - folder containing the default
     theme used by MyAES
 
-### Using [N.AES](http://www.woller.com/naes/n_aes1.html)
+### Using [N.AES](https://www.woller.com/n.aes.html)
 
-To use [N.AES](http://www.woller.com/naes/n_aes1.html) with the default
+To use [N.AES](https://www.woller.com/n.aes.html) with the default
 settings and installation path, the default *mint.cnf* setting
 *init=u:/c/xaaes/xaloader.prg* needs to be changed to
 *init=u:/c/gemsys/n.aes/naes.prg* the following are all that is needed
@@ -39,7 +39,7 @@ to get to the desktop.
     */etc/getty*
 -   C:\\n\_aes\\naes.cnf - the N.AES configuaration file (???)
 
-### Using Geneva
+### Using [Geneva](http://www4.pair.com/gribnif/downloads/geneva/)
 
 Does anyone have experience with using Geneva with recent kernels? It
 used to work pretty well with 1.15.x.
