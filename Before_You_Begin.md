@@ -30,7 +30,7 @@ Understanding SpareMiNT
 
 As you are aware by now, SpareMiNT can be thought of as a collection of
 free software packages for FreeMiNT. The packages are maintained in a
-central [repository](http://sparemint.org/sparemint/html/packages.html)
+central [repository](https://freemint.github.io/sparemint/sparemint/html/packages.html)
 and can be installed on your computer by a special tool called RedHat
 Package Manager or [RPM](http://rpm.org) for short.
 
