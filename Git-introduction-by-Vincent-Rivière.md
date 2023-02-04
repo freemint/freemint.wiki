@@ -12,4 +12,4 @@ This is a guide written by Vincent in 2015 when EmuTOS moved from CVS to Git. I 
 
 [[Commit changes with the command line]]
 
-Any questions about the commit process can be asked on the [FreeMiNT mailing list](http://mail.atariforge.org/mailman/listinfo/freemint-list).
+Any questions about the commit process can be asked on the [FreeMiNT mailing list](https://sourceforge.net/p/freemint/mailman/freemint-discuss/).
