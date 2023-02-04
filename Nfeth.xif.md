@@ -1,6 +1,6 @@
 The MiNT-Net xif driver for Native Features "ETHERNET" interface. This
 manual is very basic. There is a much more comprehensive manual at the
-[aranym wiki](http://wiki.aranym.org/manual#networking).
+[aranym wiki](https://github.com/aranym/aranym/wiki/manual#networking).
 
 Installation and usage on host side (linux):
 --------------------------------------------
@@ -51,6 +51,6 @@ linux driver: /usr/src/linux/Documentation/networking/tuntap.txt Some
 related info can be found at the following URLs:
 
 -   VTUN (virtual tunnel) <http://vtun.sourceforge.net/tun>
--   Hercules (s390 emulator) <http://www.conmicro.cx/hercules/>
+-   Hercules (s390 emulator) <http://www.hercules-390.eu/>
 
 Enjoy! The ARAnyM Team.
