@@ -1,8 +1,8 @@
 This page needs to be created! A starting point would be
-[[this|Paul's_guide]] guide written by Paul Wratt.
+[[this|FreeMiNT-Archive-Guide]] guide written by Paul Wratt.
 
 In the mean time, you can check FreeMiNT 1.16.1 beta [release
-notes](http://sparemint.org/sparemint/mint/kernel/1.16.1/readme.txt)
+notes](https://github.com/freemint/freemint/releases/download/beta-1_16_1/readme.txt)
 which contains information about the installation procedure for this
 release.
 
@@ -15,11 +15,11 @@ distribution.
 -   [Coldfire
     build](http://vincent.riviere.free.fr/soft/m68k-atari-mint/archives/mint/freemint/)
     by Vincent Riviere.
--   [FireBee FreeMiNT setup](http://atari.nvg.org/firebee-mint/) by Jo
+-   [FireBee FreeMiNT setup](https://atari.joska.no/firebee-mint/) by Jo
     Even Skarstein.
 
 ### Falcon030, TT
 
--   [VanillaMiNT](http://atari.nvg.org/VanillaMiNT/) by Jo Even
+-   [VanillaMiNT](https://atari.joska.no/VanillaMiNT/) by Jo Even
     Skarstein.
 
