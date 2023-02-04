@@ -3,7 +3,7 @@ Here are some notes on the new SLIP driver, slip.xif.
 Slip.xif is a new, hardware independent SLIP driver for MintNet. It uses
 Mint devices to write/read data to/from serial ports. Note that you can
 use only devices that support
-[Fselect()](http://toshyp.isource.net.nz/en/005009.html#Fselect)!
+[Fselect()](https://freemint.github.io/tos.hyp/en/gemdos_file.html#Fselect)!
 Modm0dev by T. Bousch does this, Mint pty's work too. All the Mint
 builtin serial devices support this in Mint versions &gt;= 1.11. If you
 are going to use the Mint builtin devices, ie */dev/modem\[12\]* or
