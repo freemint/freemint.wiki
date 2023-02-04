@@ -22,7 +22,7 @@ Is initially set to the same value as SYSDIR.
 
 <!-- -->
 
-[[UNIXMODE|UNIXMODE]]  
+[[UNIXMODE|The_UNIXMODE_Extended_Filename_Standard]]  
 Set to "/brUs" initially.
 
 <!-- -->
