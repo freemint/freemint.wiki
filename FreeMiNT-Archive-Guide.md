@@ -257,7 +257,7 @@ TT/030 the following files should be used:
 -   mint030.prg - the kernel compiled for any 68030 processor
 -   xaaes030.km - the XaAES kernel module for any 68030 processor
 
-### Atari Falcon [[CT60/CT63|CT60/63]]
+### Atari Falcon [[CT60/CT63|CT60-and-CT63]]
 
 For a Falcon fitted with a CT60 or CT63 the following files should be
 used:
