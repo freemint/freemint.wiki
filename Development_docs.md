@@ -94,7 +94,7 @@ Kernel modules
 --------------
 
 As of the 30th March, 2011, only the kernel itself and the
-[[[XaAES|XaAES]] [kernel module|kernel_module]] is
+[[XaAES|XaAES]] [[kernel module|kernel_module]] is
 compiled for the CPU specific for the target architecture. All other
 modules (device drivers, filesystem drivers etc) and tools are compiled
 for the 68000.
@@ -205,5 +205,5 @@ Debugging
 
 -   [[Control debug facilities|Control_debug_facilities]].
 -   [[Debug logging|Debug_logging]].
--   [[Debugging through Falcon's serial port|Debugging_through_Falcon's_serial_port]].
+-   [[Debugging through Falcon's serial port|Debugging-through-Falcon's-serial-port]].
 
