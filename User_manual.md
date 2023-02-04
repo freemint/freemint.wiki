@@ -161,8 +161,8 @@ pressing the key next to the menu entry.
     when you don't want/need to boot FreeMiNT.
 2.  Load external XFS: Normally set to **yes**. If set to **no**,
     filesystem drivers are not loaded. You will then not be able to
-    access other filesystems than [[FAT|[FAT](http://en.wikipedia.org/wiki/File_Allocation_Table)]] and
-    [[FAT32|[FAT32](http://en.wikipedia.org/wiki/File_Allocation_Table#FAT32)]].
+    access other filesystems than [FAT](http://en.wikipedia.org/wiki/File_Allocation_Table) and
+    [FAT32](http://en.wikipedia.org/wiki/File_Allocation_Table#FAT32).
 3.  Load external XDD. Normally set to **yes**. If set to **no**, no
     device drivers will be loaded.
 4.  Execute AUTO PRGs: Normally set to **yes**. If set to **no**,
