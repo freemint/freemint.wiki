@@ -58,8 +58,8 @@ to be installed before you can install FreeMiNT. Don't disable these!
 -   [[Hades|Hades]]
 -   [[Milan|Milan]]
 -   [[CT2|CT2]]
--   [[CT60/63|CT60/63]]
--   [[Falcon/FX|Falcon/FX]]
+-   [[CT60/63|CT60-and-CT63]]
+-   [[Falcon/FX|Falcon_FX]]
 -   [[FireBee|FireBee]]
 
 ### 2. Unpack archive
