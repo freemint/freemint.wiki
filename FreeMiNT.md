@@ -22,7 +22,7 @@ FreeMiNT vs SpareMiNT
 ---------------------
 
 **FreeMiNT** is the name of the actual operating system, consisting of a
-[kernel](http://en.wikipedia.org/wiki/Kernel_%28computing%29) and a
+[kernel](https://en.wikipedia.org/wiki/Kernel_(operating_system)) and a
 [GEM](http://en.wikipedia.org/wiki/Graphical_Environment_Manager)
 compatible AES ([[XaAES|XaAES]]). This is all you have to
 install if you only want to be able to run GEM-programs concurrently
@@ -52,7 +52,7 @@ other TOS-compatible operating systems don't.
     community.
 -   Runs on all Ataris, clones and emulators. Exotic hardware like the
     Afterburner or CT60 is supported.
--   FreeMiNT also runs on the [FireBee](http://acp.atari.org/) in either
+-   FreeMiNT also runs on the [FireBee](http://firebee.org/fb-bin/index?&lng=EN) in either
     68060 mode with FireTOS or native ColdFire mode with EmuTOS.
 
 About the Wiki
