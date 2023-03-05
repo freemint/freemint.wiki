@@ -6,8 +6,8 @@ are supported. See [[here|Development_tools]] for details.**
 
 Compiling a kernel for a specific machine is actually pretty easy!
 
-1.  Get the kernel sources ( via [[CVS|CVS_repository]] access
-    or from [nightly builds](http://freemint.org/)).
+1.  Get the kernel sources ( via [[git|GitHub_repository]] access
+    or from [nightly builds](https://freemint.github.io/)).
 2.  Unpack the sources and change into directory "sys".
 3.  If you want to compile a kernel for Milan, type: "make mil".
 4.  The compilation should start right now.
@@ -45,8 +45,8 @@ To compile the kernel and XaAES using the
 [[CrossCompiler|Development_tools#cross-compiler]] do the
 following steps
 
-1.  Get the kernel sources ( via [[CVS|CVS_repository]] access
-    or from [nightly builds](http://freemint.org/)).
+1.  Get the kernel sources ( via [[git|GitHub_repository]] access
+    or from [nightly builds](https://freemint.github.io/)).
 2.  Unpack the sources and change into directory "sys".
 3.  type **make CROSS=yes**
 4.  The compilation should start right now.
@@ -107,31 +107,29 @@ Devices that are not Filesystems or Network Interfaces, are compiled
 with the **XDD** extension and can be found in the following
 directories:
 
--   **[CVS/freemint/sys/xdd/](http://sparemint.org/cgi-bin/cvsweb/freemint/sys/xdd/)**
-    -   [audio/](http://sparemint.org/cgi-bin/cvsweb/freemint/sys/xdd/audio/) -
+-   **[/freemint/sys/xdd/](https://github.com/freemint/freemint/tree/master/sys/xdd)**
+    -   [audio/](https://github.com/freemint/freemint/tree/master/sys/xdd/audio) -
         (standard ST/E/Mega/TT/Falcon/FireBee/Hades) Yamaha YM2149 Sound
         Chip and (STE/MegaSTE/Falcon) DMA sound driver.
-    -   [dsp56k/](http://sparemint.org/cgi-bin/cvsweb/freemint/sys/xdd/dsp56k/) -
+    -   [dsp56k/](https://github.com/freemint/freemint/tree/master/sys/xdd/dsp56k) -
         Motorola DSP5600x based Digital Signal Processor
         ([dsp56k-gcc](http://www.rockbox.org/wiki/MotorolaDSP56k)).
-    -   [flop-raw/](http://sparemint.org/cgi-bin/cvsweb/freemint/sys/xdd/flop-raw/) -
+    -   [flop-raw/](https://github.com/freemint/freemint/tree/master/sys/xdd/flop-raw) -
         floppy device access.
-    -   [lp/](http://sparemint.org/cgi-bin/cvsweb/freemint/sys/xdd/lp/) -
+    -   [lp/](https://github.com/freemint/freemint/tree/master/sys/xdd/lp) -
         line printing device.
-    -   [mfp/](http://sparemint.org/cgi-bin/cvsweb/freemint/sys/xdd/mfp/) -
+    -   [mfp/](https://github.com/freemint/freemint/tree/master/sys/xdd/mfp) -
         (not ARAnyM) multi-function port serial driver.
-    -   [nfstderr/](http://sparemint.org/cgi-bin/cvsweb/freemint/sys/xdd/nfstderr/) -
+    -   [nfstderr/](https://github.com/freemint/freemint/tree/master/sys/xdd/nfstderr) -
         (ARAnyM/emulator) Native Features Standard Error redirect (to
         host console).
-    -   [scc/](http://sparemint.org/cgi-bin/cvsweb/freemint/sys/xdd/scc/) -
+    -   [scc/](https://github.com/freemint/freemint/tree/master/sys/xdd/scc) -
         (MegaSTE/TT/Falcon) SCC serial port controller.
-    -   [skeleton/](http://sparemint.org/cgi-bin/cvsweb/freemint/sys/xdd/skeleton/) -
+    -   [skeleton/](https://github.com/freemint/freemint/tree/master/sys/xdd/skeleton) -
         base, bare bones, for building a new device driver.
-    -   [uart/](http://sparemint.org/cgi-bin/cvsweb/freemint/sys/xdd/uart/) -
+    -   [uart/](https://github.com/freemint/freemint/tree/master/sys/xdd/uart) -
         (Milan) UART serial port controller.
-    -   [whlmoose/](http://sparemint.org/cgi-bin/cvsweb/freemint/sys/xdd/whlmoose/) -
-        mouse wheel driver (obsolete).
-    -   [xconout2/](http://sparemint.org/cgi-bin/cvsweb/freemint/sys/xdd/xconout2/) -
+    -   [xconout2/](https://github.com/freemint/freemint/tree/master/sys/xdd/xconout2) -
         console output, version 2.
 
 ### Filesystem drivers
@@ -143,20 +141,20 @@ Any new filesystem drivers should be added into ther own directory,
 using skeleton as a base starting point. The following filesystem
 drivers are available:
 
--   **[CVS/freemint/sys/xfs/](http://sparemint.org/cgi-bin/cvsweb/freemint/sys/xfs/)**
-    -   [aranym/](http://sparemint.org/cgi-bin/cvsweb/freemint/sys/xfs/aranym/) -
+-   **[/freemint/sys/xfs/](https://github.com/freemint/freemint/tree/master/sys/xfs)**
+    -   [aranym/](https://github.com/freemint/freemint/tree/master/sys/xfs/aranym) -
         ARAnyM file systems.
-    -   [ext2fs/](http://sparemint.org/cgi-bin/cvsweb/freemint/sys/xfs/ext2fs/) -
+    -   [ext2fs/](https://github.com/freemint/freemint/tree/master/sys/xfs/ext2fs) -
         Linux Extended partition type 2.
-    -   [hostfs/](http://sparemint.org/cgi-bin/cvsweb/freemint/sys/xfs/hostfs/) -
+    -   [hostfs/](https://github.com/freemint/freemint/tree/master/sys/xfs/hostfs) -
         ARAnyM hostfs file system.
-    -   [isofs/](http://sparemint.org/cgi-bin/cvsweb/freemint/sys/xfs/isofs/) -
+    -   [isofs/](https://github.com/freemint/freemint/tree/master/sys/xfs/isofs) -
         CD, DVD and images files using ISO-9660 filesystem.
-    -   [minixfs/](http://sparemint.org/cgi-bin/cvsweb/freemint/sys/xfs/minixfs/)
+    -   [minixfs/](https://github.com/freemint/freemint/tree/master/sys/xfs/minixfs)
         Minix file system.
-    -   [nfs/](http://sparemint.org/cgi-bin/cvsweb/freemint/sys/xfs/nfs/) -
+    -   [nfs/](https://github.com/freemint/freemint/tree/master/sys/xfs/nfs) -
         network file system.
-    -   [skeleton/](http://sparemint.org/cgi-bin/cvsweb/freemint/sys/xfs/skeleton/) -
+    -   [skeleton/](https://github.com/freemint/freemint/tree/master/sys/xfs/skeleton) -
         base, bare bones, for building a new file system driver.
 
 ### Network drivers
@@ -165,14 +163,23 @@ drivers are available:
 
 Network Interface drivers are compiled per CPU type with the **XIF**
 extension. Various network interface drivers can be found in
-**[CVS/freemint/sys/sockets/xif/](http://sparemint.org/cgi-bin/cvsweb/freemint/sys/sockets/xif/)**.
+**[/freemint/sys/sockets/xif/](https://github.com/freemint/freemint/tree/master/sys/sockets/xif)**.
 
 ### MiNT KM
+
+-   **\*.km**
 
 The MiNT Kernel provides a *kernel module* interface, for devices and
 drivers that require kernel access. Currently there are two modules
 using this interface, [[XaAES|XaAES]] and - from FreeMiNT 1.18
-- the USB stack.
+
+-   **[/freemint/sys/usb/](https://github.com/freemint/freemint/tree/master/sys/usb)**
+    -   [src.km/](https://github.com/freemint/freemint/tree/master/sys/usb/src.km) -
+        the USB stack.
+
+-   **[/freemint/xaaes/](https://github.com/freemint/freemint/tree/master/xaaes)**
+    -   [src.km/](https://github.com/freemint/freemint/tree/master/xaaes/src.km) -
+        the XaAES kernel module (see [[XaAES kernel module map]]).
 
 At the moment this interface is not fully defined or documented, except
 for those requirements for the above driver types, and those enabling
