@@ -6,9 +6,9 @@ On Debian/Ununtu systems, use:
 
 `sudo apt-get install git gitk git-gui`
 
-On plain Windows, install Git for Windows (a.k.a. MSysGit)
+On plain Windows, install Git for Windows
 
-https://msysgit.github.io/
+https://gitforwindows.org/
 
 On Windows/Cygwin, install the following packages:
 
