@@ -21,11 +21,11 @@ next tested status should be "Readable", then "Super", and finally
 <!-- -->
 
 -   GEM programs using the
-    [AV protocol](http://wikipendium.free.fr/av-protocol_en/av_prot.txt_AV_protocol)
+    [AV protocol](http://wikipendium.free.fr/av-protocol_en/av_prot.txt)
     or other message protocols. The AV protocol (and some other
     protocols like
-    [OLGA](http://libhyp.atari.org/hypview.cgi?url=http%3A%2F%2Fwikipendium.free.fr%2Folgaa%2Folga_e.hyp&hideimages=0&hidemenu=0&dstenc=utf8_OLGA)
-    or [DHST](http://wikipendium.free.fr/dhst/dhst_en.txt_DHST))
+    [OLGA](https://www.snailshell.de/OLGA/index_e.html)
+    or [DHST](http://wikipendium.free.fr/dhst/dhst_en.txt))
     pass pointers to information in it's own memory to other programs.
     The receiving program then reads from or writes to this memory
     location. If the sender doesn't know (or care) about memory
