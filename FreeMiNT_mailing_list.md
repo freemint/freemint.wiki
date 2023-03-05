@@ -15,11 +15,7 @@ posts.
 The FreeMiNT Mailing List Archives
 ----------------------------------
 
--   [FreeMiNT mailing
-    list](http://sparemint.org/mailinglist/Mailing-Lists/MiNT-List.index.html).  
-    Archived from January 1993 to January 2016.
 -   [Archive on mikro.atari.org](http://mikro.atari.org/mint).  
-    Archived from January 1993 to March 2016 by Miro Kropáček. Offers
-    better formatting.
+    Archived from January 1993 to March 2016 by Miro Kropáček.
 -   [Short-lived Freemint-list archives](http://mikro.naprvyraz.sk/mint/freemint-list/index.html).
     Archived from May 2016 to October 2017.
