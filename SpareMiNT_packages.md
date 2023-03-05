@@ -5,34 +5,20 @@ on the SunOS RPM based distribution, but since then more and more Linux
 based SRPM's have been ported.
 
 A complete list, with detailed examination available for each, is
-available [here](http://sparemint.org/sparemint/html/packages.html).
-
-A search engine for packages is available
-[here](http://paulwratt.110mb.com/atarist/mint/sparemint/packages/index.php).
-
-Uploads
--------
-
-<ftp://sparemint.org/incoming/> - Login: anonymous, Password: "none"
+available [here](https://freemint.github.io/sparemint/sparemint/html/packages.html).
 
 Downloads
 ---------
 
--   <http://sparemint.org/sparemint/RPMS/m68kmint/> - binary packages
-    (http:)
--   <ftp://sparemint.org/pub/sparemint/sparemint/RPMS/m68kmint/> -
-    binary packages (ftp)
--   <http://sparemint.org/sparemint/RPMS/noarch/> - non binary packages
-    (http)
--   <ftp://sparemint.org/pub/sparemint/sparemint/RPMS/noarh/> - non
-    binary packages (ftp)
+-   [/sparemint/RPMS/m68kmint](https://github.com/freemint/sparemint/tree/master/sparemint/RPMS/m68kmint) - binary packages
+    (https)
+-   [/sparemint/RPMS/noarch](https://github.com/freemint/sparemint/tree/master/sparemint/RPMS/noarch) - non binary packages
+    (https)
 
 Source Downloads
 ----------------
 
--   <http://sparemint.org/sparemint/SRPMS/> - source packages (http)
--   <ftp://sparemint.org/pub/sparemint/sparemint/SRPMS/> - source
-    packages (ftp)
+-   [/sparemint/SRPMS](https://github.com/freemint/sparemint/tree/master/sparemint/SRPMS) - source packages (https)
 
 Mirrors
 -------
@@ -41,6 +27,6 @@ to assist in the speed of access to the SpareMiNT repository can be
 mirrored in other parts of the world on different servers. If you can
 assist in this task, to see what is required please check out [SpareMiNT - Host a Mirror](https://freemint.github.io/sparemint/sparemint/mirrors.html)
 
--   <http://sparemint.atariforge.net/> - AtariForge.net - primary site,
+-   [SpareMiNT](https://freemint.github.io/sparemint/sparemint/index.html) - freemint.github.io - primary site,
     USA
 
