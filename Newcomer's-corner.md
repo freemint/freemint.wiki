@@ -20,5 +20,5 @@ With these being done, you're more or less set, no need to do anything else. If 
 
 ### About FreeMiNT
 * [[FreeMiNT wiki|FreeMiNT]]
-* [FreeMiNT documentation](https://github.com/freemint/freemint/tree/master/doc), especially [FreeMiNT for absolute beginners](http://phoenix.inf.upol.cz/~opichals/libhyp/hypview.cgi?url=https%3A%2F%2Fgithub.com%2Ffreemint%2Ffreemint%2Fraw%2Fmaster%2Fdoc%2Fbeginner%2Fmint-en.hyp&hideimages=0&hidemenu=0&dstenc=), [mint.txt](https://github.com/freemint/freemint/blob/master/doc/programmer/mint.txt), [xaaes.txt](https://github.com/freemint/freemint/blob/master/doc/xaaes/xaaes.txt)
-* [The XaAES Unofficial Page](http://xaaes.atariforge.org/)
+* [FreeMiNT documentation](https://github.com/freemint/freemint/tree/master/doc), especially [FreeMiNT for absolute beginners](http://tho-otto.de/hypview/hypview.cgi?url=%2Fhyp%2Fmint-en.hyp&hideimages=0&hidemenu=0&charset=utf8), [mint.txt](https://github.com/freemint/freemint/blob/master/doc/programmer/mint.txt), [xaaes.hyp](http://tho-otto.de/hypview/hypview.cgi?url=%2Fhyp%2Fxaaes.hyp&hideimages=0&hidemenu=0&charset=utf8)
+* [The XaAES Unofficial Page](http://xaaes.gokmase.com/)
