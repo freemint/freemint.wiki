@@ -9,7 +9,7 @@ External links
 
 -   [tos.hyp](https://freemint.github.io/tos.hyp/) - Extensive online system and
     programming docs for all TOS/GEM compatible operating systems.
--   [AHCC hyp](http://phoenix.inf.upol.cz/~opichals/libhyp/hypview.cgi?url=http%3A%2F%2Fmembers.chello.nl%2Fh.robbers%2Fahcc_hyp.zip) -
+-   [AHCC hyp](http://tho-otto.de/hypview/hypview.cgi?url=%2Fhyp%2Fahcc.hyp&hideimages=0&hidemenu=0&charset=utf8) -
     made web browsable by
     [libhyp](http://phoenix.inf.upol.cz/~opichals/libhyp/) and
     [HyperText File Viewer](http://tho-otto.de/hypview/)
