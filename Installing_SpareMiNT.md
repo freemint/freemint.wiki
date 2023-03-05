@@ -67,7 +67,7 @@ Directory structure
 -------------------
 
 Sparemint is intended to follow the Filesystem Hierarchy Standard (FHS,
-see <http://www.fhs.com/>). Sparemint packages will create directories
+see <https://refspecs.linuxfoundation.org/fhs.shtml>). Sparemint packages will create directories
 as needed (if they don't, please report that as a bug).
 
 There is one exception to that rule which is caused by a restriction in
