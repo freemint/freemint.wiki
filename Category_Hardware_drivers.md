@@ -9,3 +9,4 @@ Hardware device drivers for FreeMiNT
 -   [[Mfp.xdd]]
 -   [[Scc.xdd]]
 -   [[Uart.xdd]]
+-   [[Xconout2.xdd]]
