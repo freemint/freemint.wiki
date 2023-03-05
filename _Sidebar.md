@@ -29,7 +29,7 @@
   * [[Compatibility]]
 * [[Contributor Guide|How_to_contribute]]
   * [[Cross Compiler Environment|Setting_up_an_FreeMiNT_Cross-Compiler_Environment]]
-  * [[CVS repository|CVS_repository]]
+  * [[GitHub repository|GitHub_repository]]
   * [[Bugtracker]]
   * Git
     * [[Git introduction|Git-introduction-by-Vincent-Rivière]]
