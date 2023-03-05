@@ -1,6 +1,6 @@
 Currently available drivers for FreeMiNT:
 
--   [[Device Drivers|/wiki/Category%3AHardware_drivers]]
--   [[Filesystem Drivers|/wiki/Category%3AFilesystem_drivers]]
--   [[Network Interface Drivers|/wiki/Category%3ANetwork_drivers]]
+-   [[Device Drivers|Category_Hardware_drivers]]
+-   [[Filesystem Drivers|Category_Filesystem_drivers]]
+-   [[Network Interface Drivers|Category_Network_drivers]]
 
