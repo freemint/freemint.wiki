@@ -5,7 +5,7 @@ First of all - the keyboard itself doesn't know anything about
 characters, layout or languages. Every key has it's own unique code
 (scancode) in the range from 0 to 127, these are the same regardless of
 your computer's nationality. Converting these
-[[scancodes|scancodes]] to the characters that are printed on
+[scancodes](https://freemint.github.io/tos.hyp/en/scancode.html) to the characters that are printed on
 the keycaps is the task of the operating system. To do this it use a set
 of tables, and keyboard.tbl is nothing but a set of translation tables
 which does exactly this.
@@ -19,7 +19,7 @@ mean ASCII value 0, not the character "0".
 ### Header
 
 The first two bytes will always contain the hexadecimal value 2772. Byte
-three is zero, and byte four is the [[AKP code|AKP_code]] of
+three is zero, and byte four is the [AKP code](https://freemint.github.io/tos.hyp/en/bios_cookiejar.html#Cookie_2C_20_AKP) of
 keyboard language.
 
 ### Standard tables
