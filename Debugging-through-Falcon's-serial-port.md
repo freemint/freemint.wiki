@@ -7,11 +7,11 @@
     chip responsible for serial communication in the Falcon. Computers
     with an MFP chip can use direct MFP debug output. See the [[New debug facilities|FreeMiNT-1.16.0-readme#new-debug-facilities]]
     for more information about it.
-3.  Install [HSMODEM](ftp://kurobox.serveftp.net:3021/telecomm/hsmoda07.lzh).
+3.  Install [HSMODEM](https://sites.google.com/site/stessential/home/all-software/HSMODA07.zip?attredirects=0&d=1).
     Falcon BIOS ROM serial functions are very buggy, if you use these
     functions your system will crash sooner or later after some debug
     messages are sent to the serial port.
-    [HSMODEM](ftp://kurobox.serveftp.net:3021/telecomm/hsmoda07.lzh) replaces
+    [HSMODEM](https://sites.google.com/site/stessential/home/all-software/HSMODA07.zip?attredirects=0&d=1) replaces
     those buggy functions by more reliable ones.
 4.  Default settings are 19200 and 8N1, those have to be configured in
     the terminal program in the computer that is attached to your
@@ -26,5 +26,5 @@ level can be changed also during runtime from the terminal program
 pressing key 2 to increase it and key 1 to decrease it. For more
 information about how to control debug from your terminal or console see
 the file
-[/sys/debug.c](http://sparemint.org/cgi-bin/cvsweb/freemint/sys/debug.c?rev=1.32&content-type=text/x-cvsweb-markup)
+[/sys/debug.c](https://github.com/freemint/freemint/blob/master/sys/debug.c)
 in kernel sources.
