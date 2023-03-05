@@ -1,26 +1,24 @@
-fVDI CVS
-========
+fVDI repo
+=========
 
-[fVDI](http://www.klockars.net/fvdi.html) is natural supplement for
+[fVDI](https://fvdi.sourceforge.io/klockars.net/fvdi.html) is natural supplement for
 [[SpareMiNT|SpareMiNT]] based setups, especially on
-[ARAnyM](http://aranym.sourceforge.net/)/[AFROS](http://aranym.sourceforge.net/afros.html)
+[ARAnyM](https://aranym.github.io/)/[AFROS](https://aranym.github.io/afros.html)
 where it offers accelerated blitting capabilities. It is also the only
 supported and developed [[VDI|VDI]] so far.
 
-How to access the CVS
----------------------
+How to access the repo
+----------------------
 
 ``` bash
-cvs -d :pserver:anoncvs@klockars.net:/home/cvs login
-#(no password)
-cvs -d :pserver:anoncvs@klockars.net:/home/cvs co fvdi
+git clone https://github.com/freemint/fvdi.git
 ```
 
-Browse the CVS repository
+Browse the Git repository
 -------------------------
 
-The CVS repository can be browsed
-[online](http://www.klockars.net/viewvc).
+The Git repository can be browsed
+[online](https://github.com/freemint/fvdi).
 
 Other CVS repositories
 ======================
