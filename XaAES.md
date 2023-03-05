@@ -683,7 +683,7 @@ c:\\teradesk\\desktop.prg
 ### Taskmanager
 
 In addition to the features described in [Unofficial
-XaAES](http://xaaes.atariforge.net/docs.php?chapter=6.htm#6.4) the
+XaAES](http://xaaes.gokmase.com/docs.php?chapter=6.htm#6.4) the
 following has been added:
 
 -   **List** - List is a tree, whereas clients are parent and their
@@ -730,7 +730,7 @@ pressing + + or + + .
 ### System-Window
 
 In addition to the features described in [Unofficial
-XaAES](http://xaaes.atariforge.net/docs.php?chapter=6.htm#6.2.2)
+XaAES](http://xaaes.gokmase.com/docs.php?chapter=6.htm#6.2.2)
 documentation, the following has been added:
 
 -   Alerts have a timestamp and no '|' inside
@@ -756,7 +756,7 @@ Fileselector
 
 Only changes from version 0.998 are described below. For extensive
 documentation of the fileselector see the [Unofficial
-XaAES](http://xaaes.atariforge.net/docs.php?chapter=6.htm#6.3)
+XaAES](http://xaaes.gokmase.com/docs.php?chapter=6.htm#6.3)
 documentation online.
 
 ### Keyboard
@@ -1381,7 +1381,7 @@ When you want all clients to be stopped regardless of the above, set:
 
 The **flags** utility is part of the *mintbin* package, available in the
 [SpareMiNT
-RPM](http://sparemint.org/sparemint/html/packages/mintbin.html).
+RPM](https://freemint.github.io/sparemint/sparemint/html/packages/mintbin.html).
 
 ### Comparison to TOS-AES
 
@@ -1402,4 +1402,4 @@ download
 --------
 
 Find the latest version on the [[FreeMiNT downloads|FreeMiNT_downloads]] page, or a daily cvs build
-available from [FreeMiNT.org](http://freemint.org/).
+available from [freemint.github.io](https://freemint.github.io/).
