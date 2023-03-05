@@ -46,6 +46,8 @@
   * [[Downloads]]
   * [[Install|Installing_SpareMiNT]]
   * [[Next Steps|Next_Steps]]
+  * [[Packages|SpareMiNT_packages]]
+  * [[Derivates|SpareMiNT_derivates]]
 * Community
   * [[Mailing list|FreeMiNT_mailing_list]]
   * [[IRC Server|IRC-Server]]
