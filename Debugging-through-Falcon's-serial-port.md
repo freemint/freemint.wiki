@@ -7,11 +7,11 @@
     chip responsible for serial communication in the Falcon. Computers
     with an MFP chip can use direct MFP debug output. See the [[New debug facilities|FreeMiNT-1.16.0-readme#new-debug-facilities]]
     for more information about it.
-3.  Install [HSMODEM](https://sites.google.com/site/stessential/home/all-software/HSMODA07.zip).
+3.  Install [HSMODEM](https://ftp.funet.fi/pub/atari/comm/hsmoda07.lzh).
     Falcon BIOS ROM serial functions are very buggy, if you use these
     functions your system will crash sooner or later after some debug
     messages are sent to the serial port.
-    [HSMODEM](https://sites.google.com/site/stessential/home/all-software/HSMODA07.zip) replaces
+    [HSMODEM](https://ftp.funet.fi/pub/atari/comm/hsmoda07.lzh) replaces
     those buggy functions by more reliable ones.
 4.  Default settings are 19200 and 8N1, those have to be configured in
     the terminal program in the computer that is attached to your
