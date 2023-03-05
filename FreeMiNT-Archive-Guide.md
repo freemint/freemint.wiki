@@ -1,8 +1,8 @@
 Welcome to the FreeMiNT installation guide. The files for specific
-platforms are [[listed below|FreeMiNT Archive Guide#specific_installation_files]] and
+platforms are [[listed below|FreeMiNT Archive Guide#specific-installation-files]] and
 those looking to use alternate AES should [[look here|Other-AES-replacements]]. For those of you wanting a change of
 pace or for development and testing purposes, you can get the latest
-[cvs kernel builds here](http://freemint.org/) (Note: if you are new to
+[kernel builds here](https://freemint.github.io/) (Note: if you are new to
 MiNT, they are considered Development Only, and therefore may not be
 stable).
 
@@ -17,7 +17,7 @@ System Requirements
 ### Emulators and Setups
 
 -   For those of you without the appropriate hardware, the emulators
-    [ARAnyM](http://aranym.org) and [Hatari](http://hatari.berlios.de/)
+    [ARAnyM](https://aranym.github.io/) and [Hatari](https://hatari.tuxfamily.org/)
     maybe used on Windows, Mac OSX and Linux, as well as various other
     platforms (AmigaOS, Haiku, Darwin, etc).
     -   ARAnyM is better for everyday MiNT use as it supports TT-RAM,
@@ -94,7 +94,7 @@ kernel to the desktop using XaAES:
 -   C:\\mint\\1-17-cur\\xaaes\\moose.adi - the XaAES mouse driver with
     wheel support
 
-Scroll down to see a list of [[Specific Installation Files|FreeMiNT Archive Guide#specific_installation_files]] for your supported
+Scroll down to see a list of [[Specific Installation Files|FreeMiNT Archive Guide#specific-installation-files]] for your supported
 platform.
 
 Using other AES
