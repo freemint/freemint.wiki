@@ -14,9 +14,7 @@ In short:
 If you're not a registered user of the bugtracker, you will be asked to
 create an account before you can create or edit any issues.
 
--   [FreeMiNT bugtracker](http://sparemint.org/bugtracker/)
+-   [FreeMiNT repository](https://github.com/freemint/freemint)
 -   [Current bugtracker
-    items](http://sparemint.org/bugtracker/my_view_page.php)
--   [Bugtracker RSS
-    feed](http://sparemint.org/bugtracker/issues_rss.php?project_id=0)
+    items](https://github.com/freemint/freemint/issues)
 
