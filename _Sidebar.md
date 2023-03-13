@@ -50,7 +50,7 @@
   * [[Derivates|SpareMiNT_derivates]]
 * Community
   * [[Mailing list|FreeMiNT_mailing_list]]
-  * [[IRC Server|IRC-Server]]
+  * [[Discord Server|Discord-Server]]
   * [[List of Current MiNT Users|List_of_Current_MiNT_Users]]
   * [[Other projects|Other_projects]]
   * [[Links]]
