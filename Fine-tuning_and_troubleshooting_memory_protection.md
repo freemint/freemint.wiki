@@ -56,3 +56,7 @@ in memory protected mode (unless it is completely unacceptable for you).
 Running programs that doesn't work with memory protection means that you
 are using a program that access memory it doesn't own. This may cause
 problems for other applications, or the system might crash.
+
+**Compatibility list**
+
+-   [[FreeMiNT Memory Protection Compatibility list|Memory_Protection]]
