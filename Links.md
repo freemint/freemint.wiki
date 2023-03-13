@@ -27,6 +27,7 @@ and not apps here) out there, please expand this list.
     Forum Wiki](http://temlib.org/AtariForumWiki/index.php/Main_Page)
 -   [atari-home.de](http://www.atari-home.de/) (german)
 -   [Forum Atari - yAronet](https://www.yaronet.com/forums/9) (french)
+-   [Atariportal.cz](http://www.atariportal.cz/) (czech) 
 -   [comp.sys.atari.st](http://groups.google.com/group/comp.sys.atari.st/)
 -   [The unofficial XaAES page](http://xaaes.gokmase.com/)
 
