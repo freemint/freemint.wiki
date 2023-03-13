@@ -1,4 +1,4 @@
-The sources for FreeMiNT can be checked out from the [[CVS repository|CVS]].
+The sources for FreeMiNT can be checked out from the [[GitHub repository|GitHub]].
 
 Binary downloads
 ----------------
