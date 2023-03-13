@@ -47,6 +47,7 @@ Independent distributions
 | AFROS LiveCD|AtariST Free OS, free and open source GEM applications, with mininal SpareMiNT (SLAX-based bootable CD)| [AFROS LiveCD](https://aranym.github.io/livecd.html)|
 | Amitari     |No information available||
 | ARAnymmulti |ARAnyM on your computer, with pre-configured ARAnyM archives|[Homepage](http://aranym.lutece.net/)|
+| Atari V4SA  |EmuTOS, FreeMiNT + XaAES/MyAES on Apollo Vampire V4 Standalone|[Atari V4SA by OL](http://v4sa-atari.lutece.net/)|
 | BeeKey      |ARAnyM + EasyAraMint that boots from an USB key|[BeeKey](https://sites.google.com/site/beebox68k/news/beekeyupdate1andharddriveinstallation)|
 | BeePi       |Complete system disk-image for Raspberry Pi with ARAnyM + EasyAraMinT and Hatari.|[BeePi](https://sites.google.com/site/beebox68k/news/2021-07-07-beepi-2-0)|
 | CrippleMiNT | A **very** minimal distribution that fits on a single floppy.| [CrippleMint website](https://atari.grossmaggul.de/home.php?lang=en&headline=CrippleMiNT&texte=cripple)|
