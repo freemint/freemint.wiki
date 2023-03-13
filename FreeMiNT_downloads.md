@@ -51,7 +51,7 @@ Independent distributions
 | BeePi       |Complete system disk-image for Raspberry Pi with ARAnyM + EasyAraMinT and Hatari.|[BeePi](https://sites.google.com/site/beebox68k/news/2021-07-07-beepi-2-0)|
 | CrippleMiNT | A **very** minimal distribution that fits on a single floppy.| [CrippleMint website](https://atari.grossmaggul.de/home.php?lang=en&headline=CrippleMiNT&texte=cripple)|
 | EasyARAMiNT |EasyMiNT based operating system optimized for ARAnyM, 68020-060.| [EasyARAMiNT website](https://sites.google.com/site/beebox68k/operating-system/os/easyaramintbeta2operatingsystemimagesforaranym)|
-| Firebee setup| Official FreeMiNT setup for the FireBee|[FreeMiNT setup](https://atari.joska.no/firebee-mint/)|
+| FireBee FreeMiNT Setup| Official FreeMiNT setup for the FireBee|[The FireBee FreeMiNT Setup](http://firebee.org/fb-bin/page?label=freemint_setup&lng=EN)|
 | KrapMiNT    | Hyper minimalistic MiNT distro with only networking and TOSWIN2. | [KrapMiNT website](https://ae.dhs.nu/krapmint/)|
 | miniPack ARAnyM |No information available||
 | myhatari    | No information available||
