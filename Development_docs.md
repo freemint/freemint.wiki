@@ -42,7 +42,7 @@ CrossCompiling the kernel
 -------------------------
 
 To compile the kernel and XaAES using the
-[[CrossCompiler|Development_tools#cross-compiler]] do the
+[[CrossCompiler|Development_tools#cross-compilers]] do the
 following steps
 
 1.  Get the kernel sources ( via [[git|GitHub_repository]] access
