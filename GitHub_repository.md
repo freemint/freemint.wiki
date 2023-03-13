@@ -54,4 +54,4 @@ git clone https://github.com/freemint/<projectname>.git
 See Also
 --------
 
-The wiki [[CVS|CVS]] page.
+The wiki [[GitHub]] page.
