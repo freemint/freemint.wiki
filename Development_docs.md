@@ -88,7 +88,7 @@ The structure of the MiNT Kernel ... (TODO: find and read docs)
 
 ### Kernel sourcetree
 
-FreeMiNT kernel sources are stored in a [[CVS database|CVS#freemint-cvs]].
+FreeMiNT kernel sources are stored in a [[GitHub repository|GitHub#freemint-on-github]].
 
 Kernel modules
 --------------
@@ -199,10 +199,10 @@ communications, which may be done much more efficiently in other ways,
 specifically if XaAES AND fVDI are both kernel modules.
 
 Some information and documentation written by Frank Naumann, detailing
-kernel module specifics, can be found in various text files in the CVS.
+kernel module specifics, can be found in various text files in the repository.
 (TODO: which ones?)
 
-*Note*: some information within text files in the CVS source tree may be
+*Note*: some information within text files in the Git source tree may be
 out of date. Please use the MiNT Mailing List if you have questions or
 want clarification. This will also help is updating the documentation
 and specifications.
