@@ -10,6 +10,7 @@
   * [[Downloads|FreeMiNT_downloads]]
   * [[Installation|Installation_guide]]
   * [[Installing FreeMiNT by hand|Installing_FreeMiNT_by_hand]]
+  * [[Networking|Category_Networking]]
 * [[User Guide|User_manual]]
   * [[XaAES]]
     * [[xaaes.cnf (example)|Example-Xaaes.cnf]]
