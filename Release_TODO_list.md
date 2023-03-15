@@ -6,8 +6,8 @@ The FreeMiNT 1.18 release is planned for early 2013.
 Already done since previous release
 -----------------------------------
 
--   Fix open("/") for tar [(Bug
-    \#194)](http://sparemint.atariforge.net/bugtracker/view.php?id=194)
+-   Fix open("/") for tar (Bug
+    \#194)
     \[alanh\]
 -   Fix EmuTOS / FreeMiNT initial key repeat \[vriviere\]
 -   Fix the "make" assert bug \[alanh\]
@@ -21,8 +21,8 @@ Already done since previous release
     \[hek\]
 -   Provide sane clwtna defaults for all applications \[hek\]
 -   On plain TOS, stat() succeeds on non-existent path terminated by a
-    backslash [(Bug
-    \#191)](http://sparemint.org/bugtracker/view.php?id=191) \[alanh\]
+    backslash (Bug
+    \#191) \[alanh\]
 -   Fix startup copyright banners \[alanh\]
 -   mintv4e.prg: Add FPU support in context switch \[vriviere\]
 -   Use FireTOS internal PureC patcher \[joska\]
@@ -30,8 +30,7 @@ Already done since previous release
 -   Fix XaAES for EmuTOS and GEM=ROM \[vriviere\]
 -   Fix reentrant\_trap for ColdFire FPU \[vriviere\]
 -   background-jobs cause a shell in toswin2 to exit when they finish
-    and no keystroke was done since they started
-    [1](http://sparemint.org/mailinglist/Mailing-Lists/MiNT-List.201210/op.wlh80ddxofd6j1@nebbiolo.text)
+    and no keystroke was done since they started    
 -   Fix wrong XaAES logo colors in ARAnyM/fVDI \[hek\]
 
 Will be done for the release
