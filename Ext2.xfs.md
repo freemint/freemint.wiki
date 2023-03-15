@@ -30,8 +30,7 @@ better performance of the *ext2.xfs* increase the buffer cache (it is
 suggest at least a size of 500kb as minimum - this may no longer be
 relevant). Also the use of latest *e2fsprogs* may cause problems on some
 systems (eg. FireBee), in which case you can use the [older
-package](http://sparemint.org/sparemint/mint/kernel/xfs/ext2fs/e2fsprogs-1.19-1.m68kmint.tar.gz)
-(version 1.19 - 2000).
+package](https://github.com/freemint/sparemint/blob/master/mint/kernel/xfs/ext2fs/e2fsprogs-1.19-1.m68kmint.tar.gz) (version 1.19 - 2000).
 
 Installation
 ============
