@@ -197,7 +197,7 @@ rpm -e foobar
 but if you like it and you want to install the brand-new update, do
 
 ``` bash
-rpm -Uvh ftp://sparemint.org/pub/sparemint/sparemint/RPMS/m68kmint/rpm-3.0.6-4.m68kmint.rpm
+rpm -Uvh https://github.com/freemint/sparemint/blob/master/sparemint/RPMS/m68kmint/rpm-3.0.6-4.m68kmint.rpm
 ```
 
 This will update your current installation of the foobar package (and
