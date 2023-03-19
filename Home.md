@@ -1,27 +1,29 @@
-Welcome to the FreeMiNT wiki! It's a work in progress, here are some interesting starting points:
+### Welcome to the FreeMiNT wiki! ###
 
-[freemint.github.io](https://freemint.github.io/)
+It's a work in progress, here are some interesting starting points: 
 
-[[Newcomer's corner]]
+| What is FreeMiNT      |Requirements|Installation|User guide       |
+| --------------------- | ---------- | ---------- | --------------- |
+| [[FreeMiNT]]          | [Platforms](FreeMiNT-Platforms) |[Downloads](FreeMiNT_downloads) | [User manual](User_manual) |
+| [[Newcomer's corner]] | [Archive Guide](FreeMiNT-Archive-Guide)|[Installation](Installation_guide)| [[XaAES]]       |
 
-[[FreeMiNT Platforms]]
+## Other ##
 
-[[FreeMiNT User Manual|User_manual]]
+| Advanced        |Troubleshooting|SpareMiNT      | Other projects       |
+| --------------- | ------------- | ------------- | --------------- |
+| [[Drivers]]     |[[Troubleshooting]]| [[SpareMiNT]] | [List](Other_projects)  |
+| [Other AES](Other-AES-replacements)     |[Memory protection](Fine-tuning_and_troubleshooting_memory_protection)|[[Downloads]]|  [Git for m68k/m68020-60/5475 CPUs](https://github.com/freemint/git/releases)|
+|                 |[[Compatibility]]|[Installation](Installing_SpareMiNT)| |
 
-[[FreeMiNT Archive Guide]]
+## Contributors ##
 
-[[Github basics and guidelines]]
+| Developper's corner |Contribute     |Community |
+| ------------------- | ------------- | ------------- |
+|[Documentation](Programming_Documentation)|[Git intro](Git-introduction-by-Vincent-Rivière)| [Discord](Discord-Server)|
+|[Tools](Development_tools)|[Git basics](Github-basics-and-guidelines)|[Forum](https://www.atari-forum.com/viewforum.php?f=126)|
+|[Coding](Category_Coding)|[Git CI](FreeMiNT-builds-and-continuous-integration-explained)|[Mailing list](FreeMiNT_mailing_list)|
 
-[[Git introduction by Vincent Rivière]]
+[FreeMiNT Project homepage](https://freemint.github.io/) - [SpareMiNT homepage](https://freemint.github.io/sparemint/sparemint/)
 
-[Releases for m68k/m68020-60/5475 CPUs](https://github.com/freemint/git/releases)
 
-[[FreeMiNT builds and continuous integration explained]]
 
-and
-
-[[Original FreeMiNT wiki from SpareMiNT|FreeMiNT]]
-
-More or less translated from MediaWiki, most of the links and anchors should work but it's possible here and there something is broken. And of course, many things need to be updated (CVS, bug reporting, contributing, links, etc).
-
-These will be eventually merged into one so we can have a proper main page here.
