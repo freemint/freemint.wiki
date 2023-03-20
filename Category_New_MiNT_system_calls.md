@@ -1,5 +1,5 @@
 
-Description of the new MiNT system calls
+Description of the new MiNT system calls. Latest version can be found at https://freemint.github.io/freemint.
 
 ### Date and time functions
 
