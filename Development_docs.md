@@ -7,7 +7,7 @@ are supported. See [[here|Development_tools]] for details.**
 Compiling a kernel for a specific machine is actually pretty easy!
 
 1.  Get the kernel sources ( via [[git|GitHub_repository]] access
-    or from [nightly builds](https://freemint.github.io/)).
+    or from [nightly builds](https://freemint.github.io/#snapshots)).
 2.  Unpack the sources and change into directory "sys".
 3.  If you want to compile a kernel for Milan, type: "make mil".
 4.  The compilation should start right now.
