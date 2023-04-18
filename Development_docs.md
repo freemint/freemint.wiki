@@ -86,10 +86,11 @@ Kernel
 
 The structure of the MiNT Kernel ... (TODO: find and read docs)
 
+[[FreeMiNT-kernel-map]]
+
 ### Kernel sourcetree
 
 FreeMiNT kernel sources are stored in a [[GitHub repository|GitHub#freemint-on-github]].
-[[FreeMiNT-kernel-map]]
 
 Kernel modules
 --------------
