@@ -1,1 +1,1 @@
-![kernel-20230418](https://user-images.githubusercontent.com/4384945/232731766-44754798-3bfa-476d-9a51-da2d1f94e375.svg)
+![kernel-20230418](https://user-images.githubusercontent.com/4384945/232871419-ab28e55b-06a8-41f4-914c-8bbdfcfd800b.svg)
