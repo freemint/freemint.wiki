@@ -18,7 +18,7 @@ Browse the Git repository
 -------------------------
 
 The Git repository can be browsed
-[online](https://github.com/freemint/fvdi).
+[online](https://github.com/freemint/fvdi). See the [[fVDI map]]
 
 Other CVS repositories
 ======================
