@@ -87,7 +87,7 @@ Debugging Tools
 Resource Editors
 ----------------
 
--   [Fashion](http://www.ataricq.org/index.php?option=com_content&view=article&id=203:fashion&catid=51:programming&Itemid=82)
+-   [Fashion](https://docs.dev-docs.org/htm/search.php?find=fashion)
     Open Source Resource Editor ( written in 68030 Assembler )
 -   [ResourceMaster 3.65](https://freeshell.de/~ragnar76/pearls/) The
     latest version of ResourceMaster. Released as Freeware
