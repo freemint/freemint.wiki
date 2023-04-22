@@ -47,3 +47,17 @@ used to work pretty well with 1.15.x.
 ### [oAESis](http://atari-forum.com/viewtopic.php?f=14&t=37345&p=383341&hilit=oAESis#p383341)
 
 Untested, may work with modern FreeMiNT kernels.
+
+---
+
+### Out-of-the-box setups
+
+|        |XaAES      |MyAES      |N.AES      |MagiC     |Geneva     |oAESis   |MultiGEM  |
+|--------|-----------|-----------|-----------|----------|-----------|---------|----------|
+|Emulator|ARAnyM     |ARAnyM     |ARAnyM     |          |Hatari     |         |          |
+|ROM     |1.2.1      |1.2.1      |1.2.1      |          |1.2.1      |         |          |
+|Kernel  |1.19       |1.19       |1.19       |          |N/A        |         |          |
+|VDI     |fVDI       |fVDI       |fVDI       |          |ROM        |         |          |
+|HostFS  |Yes        |Yes        |Yes        |          |Yes        |         |          |
+|Download|[Webpage](https://freemint.github.io/#snapshots)|              |                |            |[Webpage](https://blog.xdelatour.fr/en/gem/systemes-complets/geneva)|           |                 |
+
