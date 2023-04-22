@@ -59,5 +59,5 @@ Untested, may work with modern FreeMiNT kernels.
 |Kernel  |1.19       |1.19       |1.19       |          |N/A        |         |          |          |
 |VDI     |fVDI       |fVDI       |fVDI       |          |ROM        |         |          |          |
 |HostFS  |Yes        |Yes        |Yes        |          |Yes        |         |          |          |
-|Download|[Webpage](https://freemint.github.io/#snapshots)|              |                |            |[Webpage](https://blog.xdelatour.fr/en/gem/systemes-complets/geneva)|           |                 |                 |
+|Download|[Webpage](https://freemint.github.io/#snapshots)|[Webpage](https://blog.xdelatour.fr/en/gem/les-composants/aes/myaes)|                |            |[Webpage](https://blog.xdelatour.fr/en/gem/systemes-complets/geneva)|           |                 |                 |
 
