@@ -18,7 +18,7 @@ following file structure is needed to get to the desktop.
 -   C:\\gemsys\\myaes - the default path for the MyAES package
 -   C:\\gemsys\\myaes\\myaes.tos - the MyAES loader set in *mint.cnf* or
     */etc/getty*
--   C:\\gemsys\\myaes\\myaes.cnf - the MyAES configuaration file
+-   C:\\gemsys\\myaes\\myaes.cnf - the MyAES configuration file
 -   C:\\gemsys\\myaes\\skins\\default - folder containing the default
     theme used by MyAES
 
@@ -52,12 +52,12 @@ Untested, may work with modern FreeMiNT kernels.
 
 ### Out-of-the-box setups
 
-|        |XaAES      |MyAES      |N.AES      |MagiC     |Geneva     |oAESis   |MultiGEM  |
-|--------|-----------|-----------|-----------|----------|-----------|---------|----------|
-|Emulator|ARAnyM     |ARAnyM     |ARAnyM     |          |Hatari     |         |          |
-|ROM     |1.2.1      |1.2.1      |1.2.1      |          |1.2.1      |         |          |
-|Kernel  |1.19       |1.19       |1.19       |          |N/A        |         |          |
-|VDI     |fVDI       |fVDI       |fVDI       |          |ROM        |         |          |
-|HostFS  |Yes        |Yes        |Yes        |          |Yes        |         |          |
-|Download|[Webpage](https://freemint.github.io/#snapshots)|              |                |            |[Webpage](https://blog.xdelatour.fr/en/gem/systemes-complets/geneva)|           |                 |
+|        |XaAES      |MyAES      |N.AES      |MagiC     |Geneva     |oAESis   |MultiTOS  |MultiGEM  |
+|--------|-----------|-----------|-----------|----------|-----------|---------|----------|----------|
+|Emulator|ARAnyM     |ARAnyM     |ARAnyM     |          |Hatari     |         |          |          |
+|ROM     |1.2.1      |1.2.1      |1.2.1      |          |1.2.1      |         |          |          |
+|Kernel  |1.19       |1.19       |1.19       |          |N/A        |         |          |          |
+|VDI     |fVDI       |fVDI       |fVDI       |          |ROM        |         |          |          |
+|HostFS  |Yes        |Yes        |Yes        |          |Yes        |         |          |          |
+|Download|[Webpage](https://freemint.github.io/#snapshots)|              |                |            |[Webpage](https://blog.xdelatour.fr/en/gem/systemes-complets/geneva)|           |                 |                 |
 
