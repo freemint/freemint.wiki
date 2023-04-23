@@ -54,10 +54,10 @@ Untested, may work with modern FreeMiNT kernels.
 
 |        |XaAES      |MyAES      |N.AES      |MagiC     |Geneva     |oAESis   |MultiTOS  |MultiGEM  |
 |--------|-----------|-----------|-----------|----------|-----------|---------|----------|----------|
-|Emulator|ARAnyM     |ARAnyM     |ARAnyM     |          |Hatari     |ARAnyM   |          |          |
-|ROM     |1.2.1      |1.2.1      |1.2.1      |          |1.2.1      |1.2.1    |          |          |
-|Kernel  |1.19       |1.19       |1.19       |          |N/A        |1.19     |          |          |
-|VDI     |fVDI       |fVDI       |fVDI       |          |ROM        |fVDI     |          |          |
-|HostFS  |Yes        |Yes        |Yes        |          |Yes        |Yes      |          |          |
-|Download|[Webpage](https://freemint.github.io/#snapshots)|[Webpage](https://blog.xdelatour.fr/en/gem/les-composants/aes/myaes)|[Webpage](https://blog.xdelatour.fr/en/gem/systemes-complets/n-aes)|            |[Webpage](https://blog.xdelatour.fr/en/gem/systemes-complets/geneva)|[Webpage](https://blog.xdelatour.fr/en/gem/les-composants/aes/oaesis)|                 |                 |
+|Emulator|ARAnyM     |ARAnyM     |ARAnyM     |          |Hatari     |ARAnyM   |ARAnyM    |          |
+|ROM     |1.2.1      |1.2.1      |1.2.1      |          |1.2.1      |1.2.1    |1.2.1     |          |
+|Kernel  |1.19       |1.19       |1.19       |          |N/A        |1.19     |1.19      |          |
+|VDI     |fVDI       |fVDI       |fVDI       |          |ROM        |fVDI     |fVDI (16b)|          |
+|HostFS  |Yes        |Yes        |Yes        |          |Yes        |Yes      |Yes       |          |
+|Download|[Webpage](https://freemint.github.io/#snapshots)|[Webpage](https://blog.xdelatour.fr/en/gem/les-composants/aes/myaes)|[Webpage](https://blog.xdelatour.fr/en/gem/systemes-complets/n-aes)|            |[Webpage](https://blog.xdelatour.fr/en/gem/systemes-complets/geneva)|[Webpage](https://blog.xdelatour.fr/en/gem/les-composants/aes/oaesis)|[Webpage](https://blog.xdelatour.fr/en/gem/systemes-complets/multitos)|                 |
 
