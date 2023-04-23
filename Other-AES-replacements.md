@@ -54,10 +54,10 @@ Untested, may work with modern FreeMiNT kernels.
 
 |        |XaAES      |MyAES      |N.AES      |MagiC     |Geneva     |oAESis   |MultiTOS  |MultiGEM  |
 |--------|-----------|-----------|-----------|----------|-----------|---------|----------|----------|
-|Emulator|ARAnyM     |ARAnyM     |ARAnyM     |          |Hatari     |ARAnyM   |ARAnyM    |Hatari    |
-|ROM     |1.2.1      |1.2.1      |1.2.1      |          |1.2.1      |1.2.1    |1.2.1     |TOS 1.02  |
-|Kernel  |1.19       |1.19       |1.19       |          |N/A        |1.19     |1.19      |N/A       |
-|VDI     |fVDI       |fVDI       |fVDI       |          |ROM        |fVDI     |fVDI (16b)|ROM       |
-|HostFS  |Yes        |Yes        |Yes        |          |Yes        |Yes      |Yes       |No        |
-|Download|[Webpage](https://freemint.github.io/#snapshots)|[Webpage](https://blog.xdelatour.fr/en/gem/les-composants/aes/myaes)|[Webpage](https://blog.xdelatour.fr/en/gem/systemes-complets/n-aes)|            |[Webpage](https://blog.xdelatour.fr/en/gem/systemes-complets/geneva)|[Webpage](https://blog.xdelatour.fr/en/gem/les-composants/aes/oaesis)|[Webpage](https://blog.xdelatour.fr/en/gem/systemes-complets/multitos)|[Webpage](https://blog.xdelatour.fr/en/gem/systemes-complets/multigem)|
+|Emulator|ARAnyM     |ARAnyM     |ARAnyM     |Hatari    |Hatari     |ARAnyM   |ARAnyM    |Hatari    |
+|ROM     |1.2.1      |1.2.1      |1.2.1      |1.2.1     |1.2.1      |1.2.1    |1.2.1     |TOS 1.02  |
+|Kernel  |1.19       |1.19       |1.19       |N/A       |N/A        |1.19     |1.19      |N/A       |
+|VDI     |fVDI       |fVDI       |fVDI       |ROM       |ROM        |fVDI     |fVDI (16b)|ROM       |
+|HostFS  |Yes        |Yes        |Yes        |No        |Yes        |Yes      |Yes       |No        |
+|Download|[Webpage](https://freemint.github.io/#snapshots)|[Webpage](https://blog.xdelatour.fr/en/gem/les-composants/aes/myaes)|[Webpage](https://blog.xdelatour.fr/en/gem/systemes-complets/n-aes)|[Webpage](https://blog.xdelatour.fr/en/gem/systemes-complets/magic)|[Webpage](https://blog.xdelatour.fr/en/gem/systemes-complets/geneva)|[Webpage](https://blog.xdelatour.fr/en/gem/les-composants/aes/oaesis)|[Webpage](https://blog.xdelatour.fr/en/gem/systemes-complets/multitos)|[Webpage](https://blog.xdelatour.fr/en/gem/systemes-complets/multigem)|
 
