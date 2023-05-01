@@ -1,6 +1,6 @@
 XaAES is the default Application Environment Service (AES) provided with 
 each FreeMiNT kernel package, but it is not required. By setting 
-**GEM=TOS** in *mint.cnf*, you can use the ROM AES. It will however still 
+**GEM=ROM** in *mint.cnf*, you can use the ROM AES. It will however still 
 only run one GEM application at a time, unless it is multi-tasking aware.
 
 ### Using [MyAES](http://myaes.lutece.net/)
@@ -13,8 +13,8 @@ following file structure is needed to get to the desktop.
 
 -   C:\\auto\\mint.prg - the chosen kernel placed last in your *auto*
     folder
--   C:\\mint\\1-17-cur - the default path of a 1.17 kernel distribution
--   C:\\mint\\1-17-cur\\mint.cnf - the FreeMiNT configuaration file
+-   C:\\mint\\1-18-cur - the default path of a 1.18 kernel distribution
+-   C:\\mint\\1-18-cur\\mint.cnf - the FreeMiNT configuration file
 -   C:\\gemsys\\myaes - the default path for the MyAES package
 -   C:\\gemsys\\myaes\\myaes.tos - the MyAES loader set in *mint.cnf* or
     */etc/getty*
@@ -32,19 +32,19 @@ to get to the desktop.
 
 -   C:\\auto\\mint.prg - the chosen kernel placed last in your *auto*
     folder
--   C:\\mint\\1-17-cur - the default path of a 1.17 kernel distribution
--   C:\\mint\\1-17-cur\\mint.cnf - the FreeMiNT configuaration file
+-   C:\\mint\\1-18-cur - the default path of a 1.18 kernel distribution
+-   C:\\mint\\1-18-cur\\mint.cnf - the FreeMiNT configuration file
 -   C:\\n\_aes - the default path for the N.AES package (???)
 -   C:\\n\_aes\\naes.prg - the N.AES loader set in *mint.cnf* or
     */etc/getty*
--   C:\\n\_aes\\naes.cnf - the N.AES configuaration file (???)
+-   C:\\n\_aes\\naes.cnf - the N.AES configuration file (???)
 
 ### Using [Geneva](http://www4.pair.com/gribnif/downloads/geneva/)
 
 Does anyone have experience with using Geneva with recent kernels? It
 used to work pretty well with 1.15.x.
 
-### [oAESis](http://atari-forum.com/viewtopic.php?f=14&t=37345&p=383341&hilit=oAESis#p383341)
+### Using [oAESis](http://atari-forum.com/viewtopic.php?f=14&t=37345&p=383341&hilit=oAESis#p383341)
 
 Untested, may work with modern FreeMiNT kernels.
 
