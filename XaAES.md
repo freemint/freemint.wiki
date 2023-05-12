@@ -330,6 +330,8 @@ setting in XaAES. For more detailed information see the section on
     font (for window titles, etc) in low resolution
 -   **SMALL\_POINT <number> (default 8)** - Size of the 'small' AES
     font.
+-   **INFOLINE\_POINT <number> (default -1, same as STANDARD\_POINT)** - Define font-size for window
+    infoline in points.
 -   **XAW\_POINT <number> (default 10)** - Define font-size for XaAES
     windows in points.
 
@@ -495,8 +497,6 @@ for the aessys's windows, like taskmanager, etc.
     that requires a setting of *true*.
 -   **standard\_font\_point <number> (default 10)** - Set standard
     font-size, in points. This is set on every main menu switch.
--   **infoline\_point <number> (default 10)** - Size of the infoline in
-    windows, in points.
 -   **noleft <bool> (default false)** - Windows can not be moved off
     screen to the left.
 -   **nolive <bool> (default false)** - Disables live window move,
@@ -539,6 +539,14 @@ for the aessys's windows, like taskmanager, etc.
     -   **2** - This will top the previously topped client, regardless
         of windows. Even when the previously active client dont have any
         windows, it will get topped.
+-   **icn_pal_name <string>** - (Set mapping-palette for icons) Icon-
+    colours for the app will be mapped according to the specified palette.
+    The global command palette has to be set. To remap widgets set
+    icn_pal_name for aessys. This only has an effect if icn_pal_name and
+    pal differ. The palette specified by icn_pal_name has to be in the
+    pal-dir. Currently only 8bit-icons are supported. The palette given in
+    the rsc-file precedes the palette set by icn_pal. remap_cicons must be
+    true.
 -   **alt\_shortcuts <number> (default 3)** - Controls how XaAES handles
     Alt-shortcuts. Since version 0.999 every standard GEM-application
     gets ALT-shortcuts for dialogs that use *form\_do*, even when there
@@ -549,6 +557,13 @@ for the aessys's windows, like taskmanager, etc.
     -   **1** - shortcuts for alerts
     -   **2** - shortcuts for dialogs
     -   **3** - shortcuts for dialogs and alerts.
+-   **rsc_lang <value> (default 0)** - If set XaAES creates or uses a
+    translation file (.rsl) for this application.
+    -   **0** - no translation
+    -   **1** - read an existing translation file (or create, if not present)
+    -   **2** - always create a translation file (overwrite existing one)
+-   **ignore_rsc_size <bool> (default false)** - If true difference between
+    resource-filesize and size given in rsc-header is no error.
 
 ### Client Examples
 
