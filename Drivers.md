@@ -8,7 +8,7 @@ FreeMiNT Hardware Compatibility List
 
 |Device driver                  |All     |ST |STe|MegaST|MegaSTe|TT |Falcon|Milan  |Hades|CT2|CT60  |Firebee|ARAnyM  |
 |:------------------------------|:-------|:--|:--|:-----|:------|:--|:-----|:------|:----|:--|:-----|:------|:-------|
-|[Audio|Audiodev.xdd]       |audiodev|   |   |      |       |   |      |       |     |   |      |       |        |
+|[[Audio|Audiodev.xdd]]       |audiodev|   |   |      |       |   |      |       |     |   |      |       |        |
 |[DSP 56k](../Dsp56k.xdd)       |        |   |   |      |       |   |dsp56k|       |     |   |dsp56k|       |        |
 |[Floppy drive](../Flop_raw.xdd)|flop_raw|   |   |      |       |   |      |       |     |   |      |       |        |
 |[IPv4 stack](../Inet4.xdd)     |inet4   |   |   |      |       |   |      |       |     |   |      |       |        |
