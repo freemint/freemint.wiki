@@ -7,7 +7,7 @@ FreeMiNT runs on anything from a 4Mb ST and upwards, but 14Mb should be
 considered the minimal memory requirements for a usable system. A
 harddrive isn't required but highly recommended. There are some
 distributions which aim to fit on one floppy like
-[CrippleMiNT](http://atari.st-katharina-apotheke.de/home.php?lang=en&headline=CrippleMiNT&texte=cripple).
+[CrippleMiNT](https://atari.grossmaggul.de/home.php?lang=en&headline=CrippleMiNT&texte=cripple) (see https://github.com/freemint/freemint/issues/315 for proper download links).
 
 Depending on your needs, FreeMiNT can be set up in many different ways.
 There are three common FreeMiNT setups:
