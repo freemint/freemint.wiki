@@ -50,7 +50,7 @@ Independent distributions
 | Atari V4SA  |EmuTOS, FreeMiNT + XaAES/MyAES on Apollo Vampire V4 Standalone|[Atari V4SA by OL](http://v4sa-atari.lutece.net/)|
 | BeeKey      |ARAnyM + EasyAraMint that boots from an USB key|[BeeKey](https://sites.google.com/site/beebox68k/news/beekeyupdate1andharddriveinstallation)|
 | BeePi       |Complete system disk-image for Raspberry Pi with ARAnyM + EasyAraMinT and Hatari.|[BeePi](https://sites.google.com/site/beebox68k/news/2021-07-07-beepi-2-0)|
-| CrippleMiNT | A **very** minimal distribution that fits on a single floppy.| [CrippleMint website](https://atari.grossmaggul.de/home.php?lang=en&headline=CrippleMiNT&texte=cripple)|
+| CrippleMiNT | A **very** minimal distribution that fits on a single floppy.| [CrippleMint website](https://atari.grossmaggul.de/home.php?lang=en&headline=CrippleMiNT&texte=cripple) (see https://github.com/freemint/freemint/issues/315 for proper download links)|
 | EasyARAMiNT |EasyMiNT based operating system optimized for ARAnyM, 68020-060.| [EasyARAMiNT website](https://sites.google.com/site/beebox68k/operating-system/os/easyaramintbeta2operatingsystemimagesforaranym)|
 | FireBee FreeMiNT Setup| Official FreeMiNT setup for the FireBee|[The FireBee FreeMiNT Setup](http://firebee.org/fb-bin/page?label=freemint_setup&lng=EN)|
 | KrapMiNT    | Hyper minimalistic MiNT distro with only networking and TOSWIN2. | [KrapMiNT website](https://ae.dhs.nu/krapmint/)|
