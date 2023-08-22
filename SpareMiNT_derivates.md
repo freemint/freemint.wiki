@@ -30,8 +30,8 @@ describes installation of EasyMiNT using CBHD driver:
 
 -   Create an partition of type **LNX** or **RAW**.
 -   Boot
-    [CrippleMint](http://atari.st-katharina-apotheke.de/home.php?lang=en&headline=CrippleMiNT&texte=cripple)
-    with *ext2* support.
+    [CrippleMint](https://atari.grossmaggul.de/home.php?lang=en&headline=CrippleMiNT&texte=cripple)
+    with *ext2* support (see https://github.com/freemint/freemint/issues/315 for proper download links).
 -   Create an *ext2* filesystem on the **LNX** or **RAW** partition (You
     will need the tool [[mke2fs|mke2fs]] for that, [available
     here](http://freemint.de/en/?utl)).
