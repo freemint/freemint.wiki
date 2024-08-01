@@ -281,7 +281,7 @@ this can lead to filesystem corruption.
 similar to FAT (FAT12/FAT16), but can handle much bigger files and
 partitions. You need to initialize at least one partition using
 [[mkfatfs|mkfatfs]] or
-[HD-Driver](http://www.seimet.de/atari/en/hddriver.html). The partition
+[HD-Driver](https://www.hddriver.net). The partition
 type must be set to **F32** using a partitioning tool to use this
 filesystem. FAT32 partitions can not be accessed from TOS.
 
