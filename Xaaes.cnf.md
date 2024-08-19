@@ -235,7 +235,7 @@ ctrl-alt-shift-a.
 The following will keep the desktop, taskbar and toswin2 running after a
 ctrl-alt-a action:
 
-`cltalta_survivors = "_aes_shell_", "taskbar ", "toswin2 "`
+`ctlalta_survivors = "_aes_shell_", "taskbar ", "toswin2 "`
 
 Applications that do not act on AP\_TERM will also survive.
 
