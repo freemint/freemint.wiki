@@ -743,7 +743,7 @@ app_options = jaygrpii, alt_shortcuts = 0 
 # The following will keep the desktop, taskbar and toswin2 running after   
 # a ctrl-alt-a action;   
 #   
-#cltalta_survivors = "_aes_shell_", "taskbar ", "toswin2 "   
+#ctlalta_survivors = "_aes_shell_", "taskbar ", "toswin2 "   
 #   
 #ctlalta_survivors = "toswin2 ", "strngsrv", "_aes_shell_", "taskbar "   
    

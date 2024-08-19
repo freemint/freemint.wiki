@@ -361,7 +361,7 @@ setting in XaAES. For more detailed information see the section on
 
 <tt>
 
-    cltalta_survivors = "_aes_shell_", "taskbar ", "toswin2 "
+    ctlalta_survivors = "_aes_shell_", "taskbar ", "toswin2 "
 
 </tt>
 
