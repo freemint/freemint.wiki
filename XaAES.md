@@ -1429,8 +1429,10 @@ XaAES defines some special events which can be handled by Programs.
 | MU\_MX          | 0x0080             | Mouse movement events      |
 | MU\_NORM\_KEYBD | 0x0100             | Normalized keyboard events |
 
-download
+Download
 --------
 
 Find the latest version on the [[FreeMiNT downloads|FreeMiNT_downloads]] page, or a daily cvs build
 available from [freemint.github.io](https://freemint.github.io/).
+
+See also https://github.com/freemint/freemint/issues/241.
