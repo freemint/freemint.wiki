@@ -12,6 +12,22 @@ You may find additional information here:
 
 -   [Unofficial XaAES](http://xaaes.gokmase.com/docs.php)
 
+Quick XaAES history
+-------------------
+
+- 1.16.1 beta (released): 11.10.2004
+- 1.16.2 beta (never released): 23.01.2005
+- last commit to branch-1_16 (which is also the start of 1.17.0 development): 29.06.2007; Ozk was active about a month after this date
+- a few sporadic commits to XaAES in 2008 by various people
+- first Helmut's commits (committed by Frank, one of his last contributions): 18.06.2009 - 13.08.2009
+- sudden reappearance of Ozk (gcc 4.4.2 fixes, the "XAM" stuff): 01.01.2010 - 03.01.2010
+- creation of `ozk-enhancements`: 04.01.2010; Alan reverted Ozk's changes and put it here. Ozk continued until 01.05.2010.
+- creation of `helmut-enhancements`: 04.01.2010; for about a month it was just Alan committing Helmut's changes, on 10.02.2010 Helmut took over
+- re-applying some of the Ozk's changes back to master by Alan: 13.01.2010
+- branching for my `before_helmut` branch: 05.04.2010 (basically the last commit to XaAES before Helmut's takeover)
+- Helmut's XaAES era: 02.06.2010 ([63da70b](https://github.com/freemint/freemint/commit/63da70ba59baaa1389b707b32c1580b736dcaa18)) - 12.10.2013 ([8307236c](https://github.com/freemint/freemint/commit/8307236c828fa8e3bf19827c731dffac46979286))
+- Last (meaningful) commit to XaAES in `helmut-enhancements`: 10.01.2017 (after that Helmut was around for about two years but did just some basic git experiments in his branch)
+
 Installation
 ------------
 
