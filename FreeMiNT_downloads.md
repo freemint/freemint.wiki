@@ -78,3 +78,4 @@ Independent distributions (deprecated)
 | OSMD        | Olomouc SpareMiNT Distribution              |[Homepage](https://1-2-8.net/mwva/milarb/Atari/atari_e.html)|
 | Pack 3D     | Based on AFROS, Atari Falcon 030 style distibution, includes Atari ST OpenGL applications, 68020-060.|[Pack 3D website](http://helijah.free.fr/Pack_3D/Pack_3D.html)|
 | TAF Internet Kit | MINT, X Window, SLIP/PPP, Chimera, Telnet, FTP|[FTP](https://ftp.lip6.fr/pub/atari/Mint/Chimera/)|
+| uMiNT       | Simple FreeMiNT archive for CT60+EtherNAT | [Download](https://mikro.atari.org/files/uMiNT.zip)
