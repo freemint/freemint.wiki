@@ -57,6 +57,7 @@ Independent distributions
 | miniPack ARAnyM |No information available||
 | myhatari    | No information available||
 | Pack 3D     | Based on AFROS, Atari Falcon 030 style distibution, includes Atari ST OpenGL applications, 68020-060.|[Pack 3D website](http://helijah.free.fr/Pack_3D/Pack_3D.html)|
+| ST Mint     | Opensource Unix for Atari ST|[Homepage](https://subsole.org/st_mint)|
 | VanillaMiNT | A simple GEM-oriented MiNT-distribution for the Falcon and TT. Easy to install and setup. Networking with DHCP and a GEM-based configuration tool.| [VanillaMiNT website](https://atari.joska.no/VanillaMiNT/)|
 | Xa-My-AES   | No information available||
 
@@ -66,7 +67,7 @@ Independent distributions (deprecated)
 | Name        | Description                                                  | Link |
 | ----------- | ------------------------------------------------------------ | ---- |
 | Debian GNU/MiNT| MiNT version of Debian GNU/Linux by NoCrew|[Repository (archive)](https://web.archive.org/web/20140714172711/http://ftp.nocrew.org/pub/debian-mint/)|
-| GentooMiNT  | Distribution based on packaging system used by Gentoo, 68020-060.| [GentooMiNT website (archive)](https://web.archive.org/web/20170223144141/http://gentoo.atariforge.org/)|
+| GentooMiNT  | Distribution based on packaging system used by Gentoo, 68020-060.| [GentooMiNT website (mirror)](https://mikro.naprvyraz.sk/gentoo.atariforge.org/)|
 | JAY Soft Ext2 KGMD|KGMD installer with ext2 support by JAY Soft|[Homepage](https://1-2-8.net/mwva/milarb/Unix/PoPIUS_3.html)|
 | KGMD|Knarfs German MiNT Distribution|[Homepage](https://www.knarf.de/MiNT.html)|
 | Kit Unix    | Unix environment on your Atari|[Download](https://ftp.lip6.fr/pub/atari/Mint/Kit_Unix/)|
@@ -76,5 +77,4 @@ Independent distributions (deprecated)
 | MINTOS      | Package of utilities which run under the MiNT operating system extension for the Atari ST, TT and Falcon ranges of computers|[MINTOS website](https://www.earth.ox.ac.uk/~steve/mintos.html)|
 | MKMD        | ManuKa's Mint Distribution (deprecated)     |[Homepage](https://subsole.org/mkmd)|
 | OSMD        | Olomouc SpareMiNT Distribution              |[Homepage](https://1-2-8.net/mwva/milarb/Atari/atari_e.html)|
-| ST Mint     | Opensource Unix for Atari ST|[Homepage](https://subsole.org/st_mint)|
 | TAF Internet Kit | MINT, X Window, SLIP/PPP, Chimera, Telnet, FTP|[FTP](https://ftp.lip6.fr/pub/atari/Mint/Chimera/)|
