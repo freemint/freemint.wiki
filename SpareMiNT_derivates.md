@@ -3,8 +3,7 @@ FreeMiNT distributions derived from SpareMiNT.
 EasyMiNT
 --------
 
--   [EasyMiNT
-    Website](http://atari.st-katharina-apotheke.de/home.php?lang=en&headline=EasyMiNT&texte=easymint)
+-   [EasyMiNT Website](https://atari.grossmaggul.de/home.php?lang=en&headline=EasyMiNT&texte=easymint)
 
 *EasyMiNT* is a GEM based installer for
 [[SpareMiNT|Main_Page]]. It installs a folder system that is
