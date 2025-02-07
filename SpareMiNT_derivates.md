@@ -6,7 +6,7 @@ EasyMiNT
 -   [EasyMiNT Website](https://atari.grossmaggul.de/home.php?lang=en&headline=EasyMiNT&texte=easymint)
 
 *EasyMiNT* is a GEM based installer for
-[[SpareMiNT|Main_Page]]. It installs a folder system that is
+[SpareMiNT](https://freemint.github.io/sparemint/sparemint/). It installs a folder system that is
 nearly conforming to the *UNIX Filesystem Hierarchy Standard*. It also
 installs many tools known from UNIX systems, so you get an system that
 is capable of doing the same things that can be done with other UNIX
@@ -23,7 +23,7 @@ but it has it's problems when installing EasyMiNT on an system that uses
 the CBHD hard disk driver (the installer always complaints about the
 missing LNX partition and aborts, probably of an bug in CBHD), it seems
 to work best with
-[HDDriver](http://www.seimet.de/atari/en/hddriver.html). However, there
+[HDDriver](https://www.hddriver.net). However, there
 is a woraround solution to this problem. The following procedure
 describes installation of EasyMiNT using CBHD driver:
 
