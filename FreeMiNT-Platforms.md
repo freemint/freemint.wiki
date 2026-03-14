@@ -9,8 +9,8 @@ FreeMiNT runs on these Atari ST based systems with a minimum of 4Mb and 3Mb disk
 
 Some other platforms FreeMiNT is also known to run on successfully:
 -  [[ARAnyM]] - 68040 virtual machine
--  [[Afterburner]] - 68040 accelerator borad for Atari Falcon
--  [[CT60 and CT63]] - 68060 accelerator borad for Atari Falcon
+-  [[Afterburner]] - 68040 accelerator board for Atari Falcon
+-  [[CT60 and CT63]] - 68060 accelerator board for Atari Falcon
 -  [[FireBee]] - FreeScale ColdFire MC5474 Atari Falcon clone
 -  [[Hades 040|Hades]] - 68040 Atari TT clone with PCI bus
 -  [[Hades 060|Hades]] - 68060 Atari TT clone with PCI bus
